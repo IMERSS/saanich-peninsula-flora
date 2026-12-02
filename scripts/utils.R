@@ -243,3 +243,28 @@ working_list_restored <- function () {
     !is.na(working[[name]]) & working[[name]] != ""
   setdiff(working[[name]][carried], listed[[name]])
 }
+
+# The probability that a taxon is extirpated, from the years of its records, by Solow's (1993) method, as the site
+# computes it for a population - see bioreportr.solowBayesFactor in static/bioreportr/js/solow.js - over the period from
+# baseline_year to analysis_year, those of the earliest and latest dated records of the catalogue. It reproduces the
+# solow_EP of checklist-catalogue-alignment-workflow's ultimate list. Used by scripts/apply_record_annotations.R and
+# scripts/assign_reporting_status.R
+solow_ep <- function (years, baseline_year, analysis_year) {
+  years <- sort(years)
+  T <- analysis_year - baseline_year
+  n <- length(years)
+  tn <- years[n] - baseline_year
+  B <- if (n == 0 || tn <= 0) {
+    0
+  } else if (n == 1) {
+    # The limit of the general factor below as n tends to 1, unbounded as the last record approaches the end of the
+    # period - a record in the analysis year itself, or after it, is the strongest evidence that the taxon persists
+    ln_ratio <- log(T / tn)
+    if (ln_ratio <= 0) Inf else 1 / ln_ratio
+  } else {
+    denominator <- (T / tn) ^ (n - 1) - 1
+    if (denominator <= 0) Inf else (n - 1) / denominator
+  }
+  pp <- if (is.infinite(B)) 1 else B / (1 + B)
+  1 - pp
+}

@@ -49,12 +49,33 @@ project <- list(
       MF = "Matt Fairbarns",
       DG = "David Giblin",
       FL = "Frank Lomer",
+      HJ = "Harvey Janszen",
+      # Reviewers known so far by their initials alone - to be given their names
+      RAM = "Randal Adam Martin",
+      IC = "Ian Cruickshank",
       KM = "Kristen Miskelly",
       AJW = "Alexander J. Wright",
       PD = "Peter Dunwiddie"
     ),
     # An automatic review, credited to its reviewer by name as their own reviews are
     automatic = c("Automatic (EM)" = "EM"),
+    # The field whose notes reviewers have added one after another to a single cell, each signed with their initials,
+    # which scripts/prepare_curation_history.R splits into notes of their own, written as curationNotes of
+    # bioreportr.yaml, so that each is cited to its author. A note signed by no one is credited to the taxon's one
+    # reviewer, if it has only one, or else to `unattributed`
+    splitField = "critical",
+    unattributed = "Reviewers",
+    # The kinds of note other than assessments, each by the pattern its text matches, which the story page may leave out
+    # of the history it shows - see hiddenNoteKinds in bioreportr-storyPageCuration.vue:
+    #   gloss   - the expansion of an abbreviation, and nothing more - no second sentence, e.g.
+    #             "Note: FSP = Flora of the Saanich Peninsula", but not "TCB = T.C. Brayshaw. Should be a period after 1978"
+    #   working  - a note of the review's own progress, e.g. "Will ask Frank", "Run by Frank"
+    #   fragment - a note without a word, e.g. a lone "?"
+    noteKinds = c(
+      gloss = "^(Note:\\s*)?\\(?[A-Z][A-Za-z.&-]{0,10}\\)?\\s*=\\s*(?:(?![a-z0-9]{2,}\\.\\s+\\S)[^;=]){1,120}$",
+      working = "^(Will ask|Ask|Run by|Check with|To check|EM check)\\b[^.]{0,60}\\.?$",
+      fragment = "^([^A-Za-z]*|\\w+,)$"
+    ),
     # The flags of the working list by which curators exclude a taxon, each with the label shown for it
     flags = c(is_doubtful = "doubtful", is_persisting_or_waif = "persisting or waif", is_planted = "planted")
   ),

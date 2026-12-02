@@ -26,7 +26,6 @@ Campanula poscharskyana,Campanula poscharskyana,336005,species,exotic,excluded,T
 Pyrus communis,Pyrus communis,63951,species,exotic,excluded,Tracheophyta,63951
 Leucanthemum maximum,Leucanthemum maximum,77719,species,exotic,excluded,Tracheophyta,77719
 Acer campestre,Acer campestre,56193,species,unknown,excluded,Tracheophyta,56193
-Aphanes occidentalis,Alchemilla occidentalis,1452907,species,native,excluded,Tracheophyta,1452907
 Matthiola incana,Matthiola incana,77966,species,exotic,excluded,Tracheophyta,77966
 Rhus typhina,Rhus typhina,167829,species,exotic,excluded,Tracheophyta,167829
 Anthriscus sylvestris,Anthriscus sylvestris,124544,species,exotic,excluded,Tracheophyta,124544
@@ -53,9 +52,11 @@ Dianthus barbatus ssp. barbatus,Dianthus barbatus,60015,subspecies,exotic,exclud
 Matricaria chamomilla,Matricaria chamomilla,77965,species,exotic,excluded,Tracheophyta,77965
 Petasites japonicus,Petasites japonicus,129038,species,exotic,excluded,Tracheophyta,129038
 Lobelia pedunculata,Lobelia pedunculata,245731,species,exotic,excluded,Tracheophyta,245731
+Aurinia saxatilis,Aurinia saxatilis,64616,species,exotic,excluded,Tracheophyta,64616
 Berberis repens,Berberis repens,133104,species,unknown,excluded,Tracheophyta,133104
 Phacelia tanacetifolia,Phacelia tanacetifolia,58185,species,exotic,excluded,Tracheophyta,58185
 Allium schoenoprasum,Allium schoenoprasum,59254,species,native,excluded,Tracheophyta,59254
+Calendula arvensis,Calendula arvensis,59260,species,exotic,excluded,Tracheophyta,59260
 Pastinaca sativa,Pastinaca sativa,59778,species,exotic,excluded,Tracheophyta,59778
 Hedera colchica,Hedera colchica,163548,species,unknown,excluded,Tracheophyta,163548
 Petasites hybridus,Petasites hybridus,55850,species,exotic,excluded,Tracheophyta,55850
@@ -86,6 +87,7 @@ Carex aurea,Carex garberi; Carex hassei; Carex aurea,"",species,native,excluded,
 Carpinus betulus,Carpinus betulus,55801,species,exotic,excluded,Tracheophyta,55801
 Genista monspessulana,Genista monspessulana,53403,species,exotic,excluded,Tracheophyta,53403
 Juncus interior,Juncus interior,77576,species,native,excluded,Tracheophyta,77576
+Leontodon crispus,Leontodon crispus,60972,species,exotic,excluded,Tracheophyta,60972
 Polypodium virginianum,Polypodium vulgare; Polypodium virginianum,"",species,unknown,excluded,Tracheophyta,""
 Quercus rubra,Quercus rubra,49005,species,unknown,excluded,Tracheophyta,49005
 Stachys mexicana,Stachys mexicana,79191,species,native,excluded,Tracheophyta,79191
@@ -124,7 +126,6 @@ Buglossoides arvensis,Buglossoides arvensis,135229,species,exotic,excluded,Trach
 Caltha leptosepala,Caltha leptosepala,64445,species,native,excluded,Tracheophyta,64445
 Carex foenea,Carex foenea,204268,species,native,excluded,Tracheophyta,204268
 Carex inops ssp. heliophila,Carex inops heliophila,234876,subspecies,native,excluded,Tracheophyta,234876
-Clinopodium vulgare,Clinopodium vulgare,84281,species,exotic,excluded,Tracheophyta,84281
 Collomia linearis,Collomia linearis,76416,species,native,excluded,Tracheophyta,76416
 Filipendula vulgaris,Filipendula vulgaris,62020,species,exotic,excluded,Tracheophyta,62020
 Phaseolus vulgaris,Phaseolus vulgaris,122850,species,unknown,excluded,Tracheophyta,122850
@@ -132,6 +133,7 @@ Prosartes smithii,Prosartes smithii,57506,species,native,excluded,Tracheophyta,5
 Rhododendron menziesii,Rhododendron menziesii,553849,species,native,excluded,Tracheophyta,553849
 Rorippa austriaca,Rorippa austriaca,78874,species,unknown,excluded,Tracheophyta,78874
 Salix boothii,Salix boothii,78934,species,native,excluded,Tracheophyta,78934
+Scilla sardensis,Scilla sardensis,371533,species,exotic,excluded,Tracheophyta,371533
 Sequoiadendron giganteum,Sequoiadendron giganteum,59567,species,unknown,excluded,Tracheophyta,59567
 Sorbus intermedia,Scandosorbus intermedia,1277895,species,exotic,excluded,Tracheophyta,1277895
 Symphyotrichum bracteolatum,Symphyotrichum bracteolatum,79295,species,native,excluded,Tracheophyta,79295
@@ -145,6 +147,7 @@ Euthamia graminifolia,Euthamia graminifolia,130989,species,exotic,excluded,Trach
 Glyceria fluitans,Glyceria fluitans,77290,species,native,excluded,Tracheophyta,77290
 Glyceria septentrionalis,Glyceria septentrionalis,140117,species,unknown,excluded,Tracheophyta,140117
 Hordeum pusillum,Hordeum pusillum,129018,species,native,excluded,Tracheophyta,129018
+Lepidium sativum,Lepidium sativum,164527,species,exotic,excluded,Tracheophyta,164527
 Lupinus nanus,Lupinus nanus,50612,species,native,excluded,Tracheophyta,50612
 Schedonorus pratensis,Lolium pratense,866252,species,exotic,excluded,Tracheophyta,866252
 Setaria pumila ssp. pumila,Setaria pumila; Setaria pumila pumila,80195,subspecies,exotic,excluded,Tracheophyta,80195
@@ -162,17 +165,15 @@ Linum narbonense,Linum narbonense,209478,species,exotic,excluded,Tracheophyta,20
 Lolium temulentum,Lolium temulentum,164712,species,exotic,excluded,Tracheophyta,164712
 Malva parviflora,Malva parviflora,58202,species,exotic,excluded,Tracheophyta,58202
 Plagiobothrys cusickii,Plagiobothrys scouleri cusickii,242276,species,native,excluded,Tracheophyta,242276
-Platanthera dilatata,Platanthera dilatata,78623,species,native,excluded,Tracheophyta,78623
 Prunus hortulana,Prunus hortulana,167464,species,unknown,excluded,Tracheophyta,167464
 Sagina saginoides,Sagina saginoides,78923,species,native,excluded,Tracheophyta,78923
+Salix fragilis,Salix × fragilis,495238,species,unknown,excluded,Tracheophyta,495238
 Salix pseudomonticola,Salix pseudomonticola,168352,species,native,excluded,Tracheophyta,168352
 Sedum stenopetalum,Sedum stenopetalum,79033,species,native,excluded,Tracheophyta,79033
 Silene noctiflora,Silene noctiflora,79112,species,exotic,excluded,Tracheophyta,79112
 Sisymbrium loeselii,Sisymbrium loeselii,79125,species,exotic,excluded,Tracheophyta,79125
 Stellaria longipes ssp. longipes,Stellaria longipes,79203,subspecies,native,excluded,Tracheophyta,79203
 Trisetum flavescens,Trisetum flavescens,170025,species,unknown,excluded,Tracheophyta,170025
-Veratrum viride var. eschscholzianum,Veratrum viride,79484,variety,native,excluded,Tracheophyta,79484
-Achnatherum nelsonii ssp. nelsonii,Eriocoma nelsonii nelsonii,1221600,subspecies,native,excluded,Tracheophyta,1221600
 Aconitum columbianum ssp. columbianum,Aconitum columbianum,60522,subspecies,native,excluded,Tracheophyta,60522
 Alopecurus saccatus,Alopecurus saccatus,58364,species,native,excluded,Tracheophyta,58364
 Arnica cordifolia,Arnica cordifolia,75569,species,native,excluded,Tracheophyta,75569
@@ -184,12 +185,15 @@ Centaurea jacea,Centaurea jacea,55713,species,exotic,excluded,Tracheophyta,55713
 Cornus canadensis,Cornus canadensis,47192,species,native,excluded,Tracheophyta,47192
 Corydalis scouleri,Corydalis scouleri,153412,species,native,excluded,Tracheophyta,153412
 Cuscuta pentagona,Cuscuta pentagona,161280,species,native,excluded,Tracheophyta,161280
+Cynodon dactylon var. dactylon,Cynodon dactylon,58371,variety,exotic,excluded,Tracheophyta,58371
 Eriophorum chamissonis,Eriophorum chamissonis,162678,species,native,excluded,Tracheophyta,162678
 Fritillaria camschatcensis,Fritillaria camschatcensis,128770,species,native,excluded,Tracheophyta,128770
 Gaillardia aristata,Gaillardia aristata,77183,species,native,excluded,Tracheophyta,77183
 Gentianella amarella ssp. acuta,Gentianella amarella,60389,subspecies,native,excluded,Tracheophyta,60389
 Heuchera chlorantha,Heuchera chlorantha,163733,species,native,excluded,Tracheophyta,163733
 Lactuca biennis,Lactuca biennis,77616,species,native,excluded,Tracheophyta,77616
+Lepidium strictum,Lepidium strictum,58865,species,unknown,excluded,Tracheophyta,58865
+Mentha gracilis,Mentha × gracilis,181919,species,exotic,excluded,Tracheophyta,181919
 Mentha rotundifolia,Mentha × rotundifolia,181920,species,exotic,excluded,Tracheophyta,181920
 Nuphar variegata,Nuphar variegata,204164,species,native,excluded,Tracheophyta,204164
 Nymphaea mexicana,Nymphaea mexicana,78236,species,exotic,excluded,Tracheophyta,78236
@@ -283,7 +287,6 @@ Ulmus alata,Ulmus alata,84292,species,unknown,excluded,Tracheophyta,84292
 Viola canadensis var. rugulosa,Viola canadensis rugulosa,243368,variety,native,excluded,Tracheophyta,243368
 Viola nephrophylla,Viola nephrophylla,79513,species,native,excluded,Tracheophyta,79513
 Zeltnera exaltata,Zeltnera exaltata,79549,species,native,excluded,Tracheophyta,79549
-Aesculus hippocastanum,Aesculus hippocastanum,84298,species,exotic,underReview,Tracheophyta,84298
 Grindelia integrifolia,Grindelia integrifolia,124526,species,native,underReview,Tracheophyta,124526
 Calystegia silvatica ssp. silvatica,Calystegia silvatica,75968,subspecies,exotic,underReview,Tracheophyta,75968
 Crocus vernus,Crocus vernus,55769,species,exotic,underReview,Tracheophyta,55769
@@ -308,18 +311,13 @@ Alisma triviale,Alisma triviale,61167,species,native,underReview,Tracheophyta,61
 Armeria maritima ssp. californica,Armeria maritima californica,60739,subspecies,native,underReview,Tracheophyta,60739
 Tamarix ramosissima,Tamarix ramosissima,56015,species,exotic,underReview,Tracheophyta,56015
 Euphorbia cyparissias,Euphorbia cyparissias,55766,species,exotic,underReview,Tracheophyta,55766
-Aurinia saxatilis,Aurinia saxatilis,64616,species,exotic,underReview,Tracheophyta,64616
-Calendula arvensis,Calendula arvensis,59260,species,exotic,underReview,Tracheophyta,59260
 Euonymus europaeus,Euonymus europaeus,55847,species,exotic,underReview,Tracheophyta,55847
 Salix alba,Salix alba,54841,species,exotic,underReview,Tracheophyta,54841
-Allium triquetrum,Allium triquetrum,55505,species,exotic,underReview,Tracheophyta,55505
-Artemisia absinthium,Artemisia absinthium,60350,species,exotic,underReview,Tracheophyta,60350
 Galium spurium,Galium spurium,208784,species,exotic,underReview,Tracheophyta,208784
 Parthenocissus tricuspidata,Parthenocissus tricuspidata,166162,species,exotic,underReview,Tracheophyta,166162
 Solidago elongata,Solidago elongata,79150,species,native,underReview,Tracheophyta,79150
 Aphanes australis,Alchemilla australis,1363874,species,exotic,underReview,Tracheophyta,1363874
 Myosotis stricta,Myosotis stricta,127196,species,exotic,underReview,Tracheophyta,127196
-Brassica napus,Brassica napus,75869,species,exotic,underReview,Tracheophyta,75869
 Humulus lupulus var. neomexicanus,Humulus neomexicanus,1527029,variety,exotic,underReview,Tracheophyta,1527029
 Prunus serotina var. serotina,Prunus serotina,54834,variety,exotic,underReview,Tracheophyta,54834
 Rorippa sylvestris,Rorippa sylvestris,167973,species,exotic,underReview,Tracheophyta,167973
@@ -330,9 +328,7 @@ Myriophyllum aquaticum,Myriophyllum aquaticum,60202,species,exotic,underReview,T
 Myrrhis odorata,Myrrhis odorata,51618,species,exotic,underReview,Tracheophyta,51618
 Scandix pecten-veneris,Scandix pecten-veneris,56843,species,exotic,underReview,Tracheophyta,56843
 Hordeum vulgare,Hordeum vulgare,57182,species,exotic,underReview,Tracheophyta,57182
-Brassica juncea,Brassica juncea,64241,species,exotic,underReview,Tracheophyta,64241
 Cotoneaster dammeri,Cotoneaster dammeri,160946,species,exotic,underReview,Tracheophyta,160946
-Leontodon crispus,Leontodon crispus,60972,species,exotic,underReview,Tracheophyta,60972
 Vallisneria americana,Vallisneria americana,123050,species,exotic,underReview,Tracheophyta,123050
 Ammophila breviligulata ssp. breviligulata,Calamagrostis breviligulata,1510826,subspecies,exotic,underReview,Tracheophyta,1510826
 Nasturtium microphyllum,Nasturtium microphyllum,204362,species,exotic,underReview,Tracheophyta,204362
@@ -340,7 +336,6 @@ Silene dioica,Silene dioica,55759,species,exotic,underReview,Tracheophyta,55759
 Thinopyrum intermedium,Thinopyrum intermedium,155848,species,exotic,underReview,Tracheophyta,155848
 Centaurea paniculata,Centaurea paniculata,160278,species,exotic,underReview,Tracheophyta,160278
 Festuca idahoensis,Festuca idahoensis,61200,species,native,underReview,Tracheophyta,61200
-Glyceria striata,Glyceria striata,77293,species,native,underReview,Tracheophyta,77293
 Juncus gerardii ssp. gerardii,Juncus gerardi,320881,subspecies,exotic,underReview,Tracheophyta,320881
 Oxalis stricta,Oxalis stricta,53183,species,exotic,underReview,Tracheophyta,53183
 Securigera varia,Securigera varia,127186,species,exotic,underReview,Tracheophyta,127186
@@ -348,7 +343,6 @@ Epilobium ciliatum ssp. ciliatum,Epilobium ciliatum ciliatum,53045,subspecies,na
 Euphorbia virgata,Euphorbia virgata,77120,species,exotic,underReview,Tracheophyta,77120
 Geum aleppicum,Geum aleppicum,77265,species,native,underReview,Tracheophyta,77265
 Glechoma hederacea,Glechoma hederacea,55830,species,exotic,underReview,Tracheophyta,55830
-Holcus mollis,Holcus mollis,77427,species,exotic,underReview,Tracheophyta,77427
 Holosteum umbellatum ssp. umbellatum,Holosteum umbellatum,77429,subspecies,exotic,underReview,Tracheophyta,77429
 Isoetes tenella,Isoetes tenella; Isoetes echinospora,77513,species,native,underReview,Tracheophyta,77513
 Lupinus polyphyllus var. polyphyllus,Lupinus polyphyllus polyphyllus,61016,variety,native,underReview,Tracheophyta,61016
@@ -395,7 +389,6 @@ Polystichum andersonii,Polystichum andersonii,143678,species,native,underReview,
 Potamogeton crispus,Potamogeton crispus,78707,species,exotic,underReview,Tracheophyta,78707
 Puccinellia pumila,Puccinellia pumila,78785,species,native,underReview,Tracheophyta,78785
 Ranunculus flammula var. reptans,Ranunculus reptans,517683,variety,native,underReview,Tracheophyta,517683
-Scilla sardensis,Scilla sardensis,371533,species,exotic,underReview,Tracheophyta,371533
 Sorghum bicolor ssp. bicolor,Sorghum bicolor,58389,subspecies,exotic,underReview,Tracheophyta,58389
 Spiraea douglasii var. menziesii,Spiraea douglasii menziesii,243049,variety,native,underReview,Tracheophyta,243049
 Verbascum phlomoides,Verbascum phlomoides,170140,species,exotic,underReview,Tracheophyta,170140
@@ -409,7 +402,6 @@ Euphorbia exigua,Euphorbia exigua,162822,species,exotic,underReview,Tracheophyta
 Hordeum jubatum ssp. intermedium,Hordeum jubatum intermedium,236440,subspecies,native,underReview,Tracheophyta,236440
 Juncus alpinoarticulatus,Juncus alpinoarticulatus,164252,species,native,underReview,Tracheophyta,164252
 Juniperus communis var. kelleyi,Juniperus communis kelleyi,873482,variety,native,underReview,Tracheophyta,873482
-Lepidium sativum,Lepidium sativum,164527,species,exotic,underReview,Tracheophyta,164527
 Potamogeton berchtoldii,Potamogeton berchtoldii,78706,species,native,underReview,Tracheophyta,78706
 Potamogeton friesii,Potamogeton friesii,167322,species,native,underReview,Tracheophyta,167322
 Potamogeton obtusifolius,Potamogeton obtusifolius,167326,species,native,underReview,Tracheophyta,167326
@@ -451,7 +443,6 @@ Ranunculus aquatilis var. diffusus,Ranunculus trichophyllus,486980,variety,nativ
 Ranunculus gmelinii,Ranunculus gmelinii,167724,species,native,underReview,Tracheophyta,167724
 Rhinanthus minor ssp. groenlandicus,Rhinanthus groenlandicus,1047010,subspecies,native,underReview,Tracheophyta,1047010
 Salix candida,Salix candida,168322,species,native,underReview,Tracheophyta,168322
-Salix fragilis,Salix × fragilis,495238,species,unknown,underReview,Tracheophyta,495238
 Sparganium angustifolium,Sparganium angustifolium,79161,species,native,underReview,Tracheophyta,79161
 Agrostis idahoensis,Agrostis idahoensis,75317,species,native,underReview,Tracheophyta,75317
 Antennaria anaphaloides,Antennaria anaphaloides,158406,species,native,underReview,Tracheophyta,158406
@@ -460,16 +451,13 @@ Carex vesicaria,Carex vesicaria,76127,species,native,underReview,Tracheophyta,76
 Carex vulpinoidea,Carex vulpinoidea,68052,species,native,underReview,Tracheophyta,68052
 Cerastium brachypodum,Cerastium brachypodum,160333,species,unknown,underReview,Tracheophyta,160333
 Cinna latifolia,Cinna latifolia,76340,species,native,underReview,Tracheophyta,76340
-Cynodon dactylon var. dactylon,Cynodon dactylon,58371,variety,exotic,underReview,Tracheophyta,58371
 Danthonia intermedia ssp. intermedia,Danthonia intermedia,76604,subspecies,native,underReview,Tracheophyta,76604
 Eucephalus engelmannii,Eucephalus engelmannii,"",species,native,underReview,Tracheophyta,""
 Hordeum jubatum ssp. jubatum,Hordeum jubatum jubatum,79941,subspecies,native,underReview,Tracheophyta,79941
 Isatis tinctoria,Isatis tinctoria,77509,species,exotic,underReview,Tracheophyta,77509
 Juncus filiformis,Juncus filiformis,164262,species,native,underReview,Tracheophyta,164262
 Lathyrus palustris,Lathyrus palustris,77642,species,native,underReview,Tracheophyta,77642
-Lepidium strictum,Lepidium strictum,58865,species,unknown,underReview,Tracheophyta,58865
 Linum lewisii,Linum lewisii,60490,species,native,underReview,Tracheophyta,60490
-Mentha gracilis,Mentha × gracilis,181919,species,exotic,underReview,Tracheophyta,181919
 Phalaris aquatica,Phalaris aquatica,57188,species,exotic,underReview,Tracheophyta,57188
 Potamogeton foliosus,Potamogeton foliosus,59107,species,native,underReview,Tracheophyta,59107
 Potamogeton pusillus,Potamogeton pusillus,78714,species,native,underReview,Tracheophyta,78714
@@ -1245,3 +1233,15 @@ Viola septentrionalis,Viola septentrionalis,170262,species,"",underReview,Trache
 Vitis riparia,Vitis riparia,119936,species,"",underReview,Tracheophyta,119936
 Yucca gigantea,Yucca gigantea,201452,species,"",underReview,Tracheophyta,201452
 Zannichellia palustris,Zannichellia palustris,79546,species,"",underReview,Tracheophyta,79546
+Allium triquetrum,Allium triquetrum,55505,species,exotic,listed,Tracheophyta,55505
+Brassica juncea,Brassica juncea,64241,species,exotic,listed,Tracheophyta,64241
+Clinopodium vulgare,Clinopodium vulgare,84281,species,exotic,listed,Tracheophyta,84281
+Aesculus hippocastanum,Aesculus hippocastanum,84298,species,exotic,listed,Tracheophyta,84298
+Artemisia absinthium,Artemisia absinthium,60350,species,exotic,listed,Tracheophyta,60350
+Brassica napus,Brassica napus,75869,species,exotic,listed,Tracheophyta,75869
+Glyceria striata,Glyceria striata,77293,species,native,listed,Tracheophyta,77293
+Holcus mollis,Holcus mollis,77427,species,exotic,listed,Tracheophyta,77427
+Achnatherum nelsonii ssp. nelsonii,Eriocoma nelsonii nelsonii,"",subspecies,native,listed,Tracheophyta,1221600
+Aphanes occidentalis,Alchemilla occidentalis,1452907,species,native,listed,Tracheophyta,1452907
+Platanthera dilatata,Platanthera dilatata,78623,species,native,listed,Tracheophyta,78623
+Veratrum viride var. eschscholzianum,Veratrum viride,79484,variety,native,listed,Tracheophyta,79484

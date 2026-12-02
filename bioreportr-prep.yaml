@@ -7,9 +7,19 @@ data:
   # The ultimate checklist, read by scripts/prepare_summary.R and scripts/prepare_curation_history.R
   list: Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
   # The working list of the workflow, holding every row under review with its flags - doubtful, persisting or planted -
-  # read by scripts/prepare_curation_history.R and scripts/prepare_excluded_taxa.R for the taxa which didn't reach the
-  # ultimate list
-  workingList: Saanich_Tracheophyta_working-list_2026-08-20.csv
+  # as the workflow wrote it, read by scripts/apply_curatorial_notes.R
+  workingListOrig: Saanich_Tracheophyta_working-list_2026-08-20.csv
+  # The verdicts of curators reviewing outside the workflow, each file kept by hand, applied to the working list by
+  # scripts/apply_curatorial_notes.R in this order, a later verdict on a taxon overriding an earlier:
+  #   Frank Lomer's verdicts on 30 taxa under review or excluded, received 2026-11-27: each with his comment verbatim,
+  #   the id by which the site knows the taxon (from excludedTaxa), its status before his review, and the working list's
+  #   flags his verdict raises
+  curatorialNotes:
+    - curatorial-notes-lomer_2026-11-27.csv
+  # The working list with those verdicts applied, written by scripts/apply_curatorial_notes.R and read by
+  # scripts/prepare_curation_history.R, scripts/prepare_excluded_taxa.R and scripts/prepare_set_aside_taxa.R for the
+  # taxa which didn't reach the ultimate list
+  workingList: Saanich_Tracheophyta_working-list_2026-08-20-curated.csv
   # The BC Conservation Data Centre's table of rankings, assigned to the iNaturalist taxonomy, a file of big_data (not
   # checked in), from adfsimon-bioinfo/Howe_Sound/2026_synthesis/rankings, read by scripts/assign_conservation_status.R
   conservationRanks: bc-cdc_full_2026-04-10-assigned.csv

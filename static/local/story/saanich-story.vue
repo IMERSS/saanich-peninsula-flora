@@ -179,8 +179,11 @@ fluid.def("saanich.story", {
             year: "1973–2017", description: "His revision of the Flora", abbreviation: "HJ"},
         {field: "fpnw", source: "Flora of the Pacific Northwest", label: "Remarks", cite: "Flora of the Pacific Northwest",
             year: "2018", description: "Remarks on the peninsula's plants", abbreviation: "FPNW"},
+        // Its notes given one by one, each cited to its reviewer, from those written one after another into one field - see
+        // curationNotesFile and scripts/prepare_curation_history.R
         {field: "critical", source: "Reviewers", label: "Critical notes", cite: "",
-            year: "Today", description: "Critical review of each account", abbreviation: "Rev"}
+            year: "Today", description: "Critical review of each account", abbreviation: "Rev", oneByOne: true,
+            noteLabel: "Critical note"}
     ],
     // The extirpation risk pane opens on whichever species is at the top of its list, with the map fitted to its records
     solowShown: "$compute:bioreportr.storyPage.isActive({self}.activePaneKey, Solow)",

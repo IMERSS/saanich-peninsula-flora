@@ -16,6 +16,10 @@ source("scripts/project.R")
 # bioreportr.traces.buildEvents. A record annotated as excluded from the calculation of extirpation probability, e.g.
 # of a planted population, in the file named as recordAnnotations in bioreportr.yaml, is not counted, as the story page
 # doesn't count it as a sighting. A taxon none of whose records is dated keeps the status it had.
+# A taxon of the checklist without an extirpation probability, solow_EP - one restored to the list from the working list,
+# which the ultimate list, where the EP is computed, lacks, see scripts/prepare_set_aside.R - is given one from the same
+# records, by solow_ep in scripts/utils.R, over the period of every dated record of the catalogue, as the workflow
+# computes it.
 # Run after scripts/prepare_set_aside.R, which adds the records of the taxa restored to the list, and before
 # scripts/intersectShapes.R. This script is shared between the projects by copyFrameworkOut.sh
 
@@ -24,6 +28,10 @@ recent_year <- yaml::read_yaml("bioreportr.yaml")$settings$recentYear %||% 2000
 summary <- timedFread(project$summaryFile)
 records <- readr::read_csv(project$obsFile, col_types = readr::cols(.default = readr::col_character()), na = character(),
                            progress = FALSE)
+# The period of the EP - from the earliest dated record of the catalogue to the latest, those set aside included
+all_years <- suppressWarnings(as.integer(substr(records$eventDate, 1, 4)))
+baseline_year <- min(all_years, na.rm = TRUE)
+analysis_year <- max(all_years, na.rm = TRUE)
 if ("checklist" %in% names(records)) {
   records <- records %>% filter(checklist %in% c("", "listed"))
 }
@@ -54,6 +62,22 @@ message("Reporting status changed for ", nrow(changes), " taxa",
 
 out <- out %>%
   mutate(reportingStatus = ifelse(listed & !is.na(fresh), fresh, reportingStatus)) %>%
-  select(-fresh, -listed, -changed)
+  select(-fresh, -changed)
+
+# The EP of each listed taxon which lacks one, from the years of its records
+if ("solow_EP" %in% names(out)) {
+  years_of <- records %>%
+    transmute(id = iNaturalistTaxonId, year = suppressWarnings(as.integer(substr(eventDate, 1, 4)))) %>%
+    filter(!is.na(year))
+  years_of <- split(years_of$year, years_of$id)
+  lacking <- which(out$listed & (is.na(out$solow_EP) | trimws(as.character(out$solow_EP)) == "") & out$id %in% names(years_of))
+  out$solow_EP <- as.character(out$solow_EP)
+  for (r in lacking) {
+    out$solow_EP[r] <- as.character(round(solow_ep(years_of[[out$id[r]]], baseline_year, analysis_year), 3))
+  }
+  message("EP computed for ", length(lacking), " listed taxa which lacked one",
+          if (length(lacking)) paste0(": ", paste0(out$scientificName[lacking], " (", out$solow_EP[lacking], ")", collapse = ", ")) else "")
+}
+out <- out %>% select(-listed)
 
 timedWrite(out, project$summaryFile)

@@ -1,0 +1,31 @@
+taxon_name,id,supplied_name,verdict,is_doubtful,is_persisting_or_waif,is_planted,follow_up,status_before,comment,reviewed_by,recorded_on
+Linum perenne,name:Linum perenne,Linum perenne,exclude for now,yes,"","",needs confirmation,excluded: doubtful,Exclude for now.  Needs confirmation.,FL,2026-11-27
+Abutilon theophrasti,60214,Abutilon theophrasti,waif,"",yes,"","",excluded: persisting or waif,Waif; confirmed.,FL,2026-11-27
+Allium triquetrum,55505,Allium triquetrum,include,"","","","",under review,Include. Confirmed established.  We added it to the BC Flora this year.,FL,2026-11-27
+Ribes rubrum,54431,Ribes rubrum,exclude,yes,"",yes,"",excluded: persisting or waif; planted,Exclude.  Probably wild on the Saanich Peninsula but no herbarium records and iNat photos are from gardens or unconvincing.,FL,2026-11-27
+Aurinia saxatilis,64616,Aurinia saxatilis,exclude,"","",yes,"",under review,Exclude. Plenty of iNat photos but without checking every one I would say they are from plantings on rocky gardens along roads.,FL,2026-11-27
+Lepidium strictum,58865,Lepidium strictum,exclude,yes,"","","",under review,Exclude.  This name was likely misapplied to Lepidium virginicum. No records.,FL,2026-11-27
+Agropyron cristatum ssp. pectinatum,75309,Agropyron cristatum ssp. pectinatum,undecided,"","","",taxonomy: now simply Agropyron cristatum; decide whether the iNat record is wild,under review,"This is now simply A. cristatum. The herbarium record was from cultivation; iNat record may be wild, but...",FL,2026-11-27
+Anemone apennina,950619,Anemone apennina,exclude,"","",yes,"",excluded: planted,Exclude.  All iNat records appear to be plantings.,FL,2026-11-27
+Brassica juncea,64241,Brassica juncea,include,"","","","",under review,Include.  Assumed to be established through frequent introductions and not persisting.,FL,2026-11-27
+Butomus umbellatus,60462,Butomus umbellatus,exclude,"","",yes,"",excluded: planted,Exclude.  The two iNat sites are from plantings in parks.,FL,2026-11-27
+Campanula poscharskyana,336005,Campanula poscharskyana,undecided,"","","",confirm wild plants with a few verifications,excluded: planted,??? Plenty of iNat records and some seem to have escaped.  You need to confirm it is wild with a few verifications.,FL,2026-11-27
+Carex acutiformis,159858,Carex acutiformis,exclude,yes,"","","",excluded: doubtful,Exclude.  Seems to be no records.  It is sometimes planted and is expected to escape.  It grows by the firehall pond near me.,FL,2026-11-27
+Carpinus betulus,55801,Carpinus betulus,exclude,"","",yes,"",excluded: planted,Exclude.  A common street tree and not likely to escape.,FL,2026-11-27
+Castilleja exserta var. exserta,59012,Castilleja exserta var. exserta,exclude,yes,"","",source of the record unknown,excluded: doubtful,Exclude. Where did this record come from?,FL,2026-11-27
+Clinopodium vulgare,84281,Clinopodium vulgare,include,"","","",curators' call,excluded: planted,Include.  The single record is an iNat photo but it seems to be a weed and prob. not planted.  It tends to persist.  Your call.,FL,2026-11-27
+Cynodon dactylon var. dactylon,58371,Cynodon dactylon,waif,"",yes,"","",under review,"Waif.  The J.R. Anderson record from the Outer Wharf, Victoria is the only one.",FL,2026-11-27
+Leontodon crispus,60972,Leontodon crispus,exclude,yes,"","",source of the record unknown,under review,Exclude.  Where did this record come from?,FL,2026-11-27
+Lepidium sativum,164527,Lepidium sativum,waif,"",yes,"","",under review,Waif.  A garden escape that does not persist.,FL,2026-11-27
+Malva parviflora,58202,Malva parviflora,exclude,yes,"","","",excluded: doubtful,Exclude.  No herbarium or iNat records.  The lone iNat photo is Malva sylvestris.,FL,2026-11-27
+Mentha gracilis,181919,Mentha x gracilis,exclude,yes,"","",awaiting confirmation; expected to be present,under review,Exclude.  No records. It is a hybrid Mentha arvensis x spicata.  It should be present though you have to wait for confirmation.,FL,2026-11-27
+Puccinellia lemmonii,78782,Puccinellia lemmonii,exclude,yes,"","","",excluded: doubtful,Exclude.  Not in BC.,FL,2026-11-27
+Salix fragilis,495238,Salix fragilis,exclude for now,yes,"","",needs a specimen and a confirming ground observation,under review,Exclude for now.  Probably present but you need a specimen and a confirming ground observation.,FL,2026-11-27
+Scilla sardensis,371533,Scilla sardensis,exclude,"",yes,yes,"",under review,Exclude.  Persisting from plantings at Beacon Hill Park but not seen recently.  No other records I know of.,FL,2026-11-27
+Solanum triflorum,79144,Solanum triflorum,undecided,"","","",source of the record unknown,under review,???  Where did this record come from?,FL,2026-11-27
+Aesculus hippocastanum,84298,Aesculus hippocastanum,include,"","","","",under review,Include.  It is in the BC Flora and reseeds in the Saanich Peninsula.,FL,2026-11-27
+Alchemilla mollis,56022,Alchemilla mollis,undecided,"","","",needs confirmation of wild plants,excluded: planted,???  Often planted and probably escaped but nothing I see on iNat convinces me there are wild plants.  Needs confirmation.,FL,2026-11-27
+Anethum graveolens,75445,Anethum graveolens,waif,"",yes,"",identification of the lone herbarium record uncertain,excluded: planted,Waif.  Though I cannot be sure the lone herbarium record is correctly identified.,FL,2026-11-27
+Artemisia absinthium,60350,Artemisia absinthium,include,"","","","",under review,Include.  iNat photos are not great but I assume some are correct and I would expect it as a wild plant.,FL,2026-11-27
+Brassica napus,75869,Brassica napus,include,"","","",herbarium records not yet confirmed,under review,Include.  Herbarium records are probably correct but I have not confirmed that.,FL,2026-11-27
+Calendula arvensis,59260,Calendula arvensis,exclude for now,yes,"","",identification of the herbarium specimens doubted,under review,Exclude for now.  I have doubts whether the herbarium specimens are correctly identified.,FL,2026-11-27

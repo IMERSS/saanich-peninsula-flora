@@ -496,7 +496,9 @@ bioreportr.lostPlants.backMarkup = function (plant, {historyById, sources, byTax
  * Render a plant's curatorial notes simply, as the back of its card has room for - each note a paragraph, oldest first,
  * followed by its source in parentheses, and then the notes added through the site, by their authors. A note repeated
  * word for word by a later source is shown once, citing both. A source's citation is its `cite`, if it gives one -
- * empty for a source whose notes are signed already, e.g. the reviewers' - or else its name. The curation pane's History
+ * empty for a source whose notes are signed already, e.g. the reviewers' - or else its name. A source whose `oneByOne` is
+ * true, and whose notes the history gives one by one, is shown as those notes, each cited to its author, as the notes
+ * added through the site are - see bioreportr.curation.loadHistory. The curation pane's History
  * tab shows the same notes in full, with their sources as headings - see bioreportr.curationForm.historyMarkup.
  * @param {TaxonRow} taxon - The plant
  * @param {Object<String, Object>} historyById - The history of the curatorial notes on each taxon, by id
@@ -509,7 +511,12 @@ bioreportr.lostPlants.notesMarkup = function (taxon, historyById, sources, byTax
     const linkify = bioreportr.curationForm?.linkify || encode;
     const history = historyById[taxon.id] || {};
     const notes = [];
-    sources.filter(({field}) => history[field]).forEach(({field, source, cite}) => {
+    sources.filter(({field}) => history[field]).forEach(({field, source, cite, oneByOne}) => {
+        // A source whose notes are given one by one is shown as they are, each cited to its author
+        if (oneByOne && history.splitNotes) {
+            history.splitNotes.forEach(note => notes.push({text: String(note.comment).trim(), cites: [note.author]}));
+            return;
+        }
         const text = String(history[field]).trim();
         const citation = cite ?? source;
         const same = notes.find(note => note.text === text);

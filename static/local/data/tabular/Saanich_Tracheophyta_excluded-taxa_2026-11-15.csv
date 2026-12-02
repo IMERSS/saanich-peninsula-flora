@@ -52,13 +52,15 @@ excluded,60015,Dianthus barbatus ssp. barbatus,Sweet-William,Caryophyllaceae,exo
 excluded,77965,Matricaria chamomilla,German Chamomile,Asteraceae,exotic,persisting or waif,medium-low,20,4,2024-09-06,2024-12-08
 excluded,129038,Petasites japonicus,Giant Butterbur,Asteraceae,exotic,planted,medium-high,20,17,2021-08-01,2025-04-13
 excluded,245731,Lobelia pedunculata,Matted Pratia,Campanulaceae,exotic,planted,medium-low,19,9,2019-08-13,2024-08-20
+excluded,64616,Aurinia saxatilis,Gold-Dust,Brassicaceae,exotic,planted,low,18,3,2020-11-22,2021-11-19
 excluded,133104,Berberis repens,Creeping Mahonia,Berberidaceae,unknown,planted,medium-high,18,11,2023-12-06,2025-03-29
 excluded,58185,Phacelia tanacetifolia,Lacy Phacelia,Boraginaceae,exotic,persisting or waif,medium-high,18,8,2006-06-13,2024-09-23
 excluded,59254,Allium schoenoprasum,Chives,Amaryllidaceae,native,planted,medium-high,17,5,2023-05-19,2025-03-10
+excluded,59260,Calendula arvensis,Field Marigold,Asteraceae,exotic,doubtful,medium-high,17,5,2006-03-13,2021-03-15
 excluded,59778,Pastinaca sativa,Wild Parsnip,Apiaceae,exotic,persisting or waif,high,17,10,1913-06-13,2023-11-20
 excluded,163548,Hedera colchica,Persian Ivy,Araliaceae,unknown,persisting or waif,medium-low,16,,2007-10-13,2007-10-21
 excluded,55850,Petasites hybridus,Common Butterbur,Asteraceae,exotic,planted,medium-high,16,12,2020-04-06,2024-04-06
-excluded,54431,Ribes rubrum,Red Currant,Grossulariaceae,exotic,persisting or waif; planted,medium-low,16,4,2021-05-01,2022-10-31
+excluded,54431,Ribes rubrum,Red Currant,Grossulariaceae,exotic,doubtful; persisting or waif; planted,medium-low,16,4,2021-05-01,2022-10-31
 excluded,62741,Rudbeckia hirta var. pulcherrima,Black-Eyed Susan,Asteraceae,exotic,planted,medium-high,16,7,2022-08-12,2023-08-27
 excluded,57092,Erodium moschatum,Musk Stork's-Bill,Geraniaceae,exotic,persisting or waif,high,15,8,2018-09-13,2025-02-10
 excluded,50628,Erysimum capitatum var. purshii,Western Wallflower,Brassicaceae,native,doubtful,medium-low,15,0,No known research grade record,No known research grade record
@@ -85,12 +87,13 @@ excluded,159956; 76017,Carex aurea,Golden Sedge,Cyperaceae,native,doubtful,mediu
 excluded,55801,Carpinus betulus,European Hornbeam,Betulaceae,exotic,planted,medium-low,9,5,2023-06-22,2024-05-28
 excluded,53403,Genista monspessulana,French Broom,Fabaceae,exotic,persisting or waif,medium-high,9,3,2012-04-13,2012-04-25
 excluded,77576,Juncus interior,,Juncaceae,native,doubtful,medium-high,9,9,1914-07-13,1991-09-15
+excluded,60972,Leontodon crispus,,Asteraceae,exotic,doubtful,medium-low,9,9,1938-07-13,1995-07-01
 excluded,127079; 54411,Polypodium virginianum,,Polypodiaceae,unknown,doubtful,medium-low,8,8,1964-04-13,1967-06-01
 excluded,49005,Quercus rubra,Northern Red Oak,Fagaceae,unknown,planted,medium-low,8,4,1968-07-13,2023-10-18
 excluded,79191,Stachys mexicana,Mexican Hedgenettle,Lamiaceae,native,doubtful,medium-high,8,3,1883-07-01,1883-07-01
 excluded,79519,Vitis vinifera,Wine Grape,Vitaceae,exotic,doubtful,medium-low,8,3,2020-09-04,2023-09-30
 excluded,75377,Alnus incana ssp. tenuifolia,Grey Alder,Betulaceae,native,doubtful,medium-high,7,4,1989-09-13,2021-06-26
-excluded,75445,Anethum graveolens,Dill,Apiaceae,exotic,planted,medium-high,7,4,2007-06-13,2024-02-07
+excluded,75445,Anethum graveolens,Dill,Apiaceae,exotic,persisting or waif; planted,medium-high,7,4,2007-06-13,2024-02-07
 excluded,76606,Dasiphora fruticosa,,Rosaceae,native,doubtful,medium-low,7,7,2020-06-13,2022-08-11
 excluded,164955,Lycium chinense,Chinese Teaplant,Solanaceae,exotic,persisting or waif; planted,medium-high,7,3,2007-07-13,2007-07-20
 excluded,62441,Lysimachia ciliata,,Primulaceae,native,persisting or waif,medium-low,7,7,2021-05-13,2022-07-13
@@ -123,7 +126,6 @@ excluded,135229,Buglossoides arvensis,Corn Gromwell,Boraginaceae,exotic,persisti
 excluded,64445,Caltha leptosepala,,Ranunculaceae,native,doubtful,medium-low,4,4,2019-07-13,2019-07-24
 excluded,204268,Carex foenea,,Cyperaceae,native,doubtful,medium-high,4,4,1969-06-14,2001-06-13
 excluded,234876,Carex inops ssp. heliophila,,Cyperaceae,native,doubtful,medium-high,4,4,1950-05-13,1967-05-31
-excluded,84281,Clinopodium vulgare,Wild Basil,Lamiaceae,exotic,planted,medium-low,4,4,2020-07-13,2022-07-22
 excluded,76416,Collomia linearis,,Polemoniaceae,native,doubtful,medium-high,4,4,1931-05-03,1973-05-01
 excluded,62020,Filipendula vulgaris,,Rosaceae,exotic,persisting or waif,medium-low,4,4,1976-07-13,2007-06-17
 excluded,122850,Phaseolus vulgaris,Common Bean,Fabaceae,unknown,doubtful,medium-low,4,3,2018-11-13,2018-11-13
@@ -131,6 +133,7 @@ excluded,57506,Prosartes smithii,Largeflower Fairybells,Liliaceae,native,planted
 excluded,553849,Rhododendron menziesii,Mock Azalea,Ericaceae,native,planted,medium-low,4,2,2025-04-26,2025-04-26
 excluded,78874,Rorippa austriaca,Austrian Field-Cress,Brassicaceae,unknown,persisting or waif,medium-low,4,3,2007-05-13,2007-05-13
 excluded,78934,Salix boothii,,Salicaceae,native,doubtful,medium-high,4,4,1908-04-13,1908-05-02
+excluded,371533,Scilla sardensis,,Asparagaceae,exotic,persisting or waif; planted,medium-low,4,4,2006-03-13,2011-03-31
 excluded,59567,Sequoiadendron giganteum,,Cupressaceae,unknown,planted,medium-low,4,4,1968-08-13,1968-08-13
 excluded,1277895,Sorbus intermedia,Swedish Whitebeam,Rosaceae,exotic,doubtful,medium-high,4,3,1986-09-13,1986-09-15
 excluded,79295,Symphyotrichum bracteolatum,,Asteraceae,native,doubtful,medium-high,4,4,1966-08-23,1966-08-26
@@ -144,6 +147,7 @@ excluded,130989,Euthamia graminifolia,,Asteraceae,exotic,doubtful,medium-low,3,3
 excluded,77290,Glyceria fluitans,,Poaceae,native,persisting or waif,medium-high,3,3,2005-07-13,2005-07-17
 excluded,140117,Glyceria septentrionalis,,Poaceae,unknown,doubtful,medium-low,3,3,1887-05-13,1887-05-31
 excluded,129018,Hordeum pusillum,,Poaceae,native,doubtful,low,3,3,1976-05-30,1981-05-22
+excluded,164527,Lepidium sativum,,Brassicaceae,exotic,persisting or waif,medium-low,3,3,1913-07-22,1913-07-22
 excluded,50612,Lupinus nanus,,Fabaceae,native,doubtful,medium-low,3,3,1990-05-13,1990-05-26
 excluded,866252,Schedonorus pratensis,Meadow Fescue,Poaceae,exotic,doubtful,medium-high,3,2,1997-06-12,1997-06-12
 excluded,80195,Setaria pumila ssp. pumila,,Poaceae,exotic,persisting or waif,medium-low,3,3,2007-11-01,2007-11-01
@@ -163,6 +167,7 @@ excluded,58202,Malva parviflora,Cheeseweed Mallow,Malvaceae,exotic,doubtful,medi
 excluded,242276,Plagiobothrys cusickii,Cusick's Popcornflower,Boraginaceae,native,doubtful,medium-low,2,1,1913-06-28,1913-06-28
 excluded,167464,Prunus hortulana,,Rosaceae,unknown,doubtful; planted,low,2,2,1997-07-13,1997-07-13
 excluded,78923,Sagina saginoides,Alpine Pearlwort,Caryophyllaceae,native,doubtful,low,2,0,No known research grade record,No known research grade record
+excluded,495238,Salix fragilis,Hybrid Crack Willow,Salicaceae,unknown,doubtful,medium-low,2,1,1981-07-11,1981-07-11
 excluded,168352,Salix pseudomonticola,,Salicaceae,native,doubtful,medium-high,2,2,1980-09-24,1980-09-24
 excluded,79033,Sedum stenopetalum,,Crassulaceae,native,doubtful,medium-high,2,2,1997-06-04,1997-06-04
 excluded,79112,Silene noctiflora,,Caryophyllaceae,exotic,persisting or waif,medium-high,2,2,1917-06-11,1917-06-11
@@ -180,12 +185,15 @@ excluded,55713,Centaurea jacea,Brown Knapweed,Asteraceae,exotic,doubtful,low,1,0
 excluded,47192,Cornus canadensis,,Cornaceae,native,doubtful; planted,medium-low,1,1,2021-05-21,2021-05-21
 excluded,153412,Corydalis scouleri,,Papaveraceae,native,doubtful,medium-low,1,1,1959,1959
 excluded,161280,Cuscuta pentagona,,Convolvulaceae,native,doubtful,low,1,1,1940-07-04,1940-07-04
+excluded,58371,Cynodon dactylon var. dactylon,,Poaceae,exotic,persisting or waif,medium-low,1,1,1898-07-24,1898-07-24
 excluded,162678,Eriophorum chamissonis,,Cyperaceae,native,doubtful,medium-low,1,1,1897-06-01,1897-06-01
 excluded,128770,Fritillaria camschatcensis,Rice Root,Liliaceae,native,planted,low,1,0,No known research grade record,No known research grade record
 excluded,77183,Gaillardia aristata,Great Blanketflower,Asteraceae,native,doubtful,low,1,0,No known research grade record,No known research grade record
 excluded,60389,Gentianella amarella ssp. acuta,,Gentianaceae,native,doubtful,medium-low,1,1,1903-07-18,1903-07-18
 excluded,163733,Heuchera chlorantha,,Saxifragaceae,native,doubtful,medium-low,1,1,1960-06-28,1960-06-28
 excluded,77616,Lactuca biennis,Tall Blue Lettuce,Asteraceae,native,doubtful,low,1,0,No known research grade record,No known research grade record
+excluded,58865,Lepidium strictum,,Brassicaceae,unknown,doubtful,low,1,1,1921,1921
+excluded,181919,Mentha gracilis,,Lamiaceae,exotic,doubtful,medium-low,1,1,1989-09-02,1989-09-02
 excluded,181920,Mentha rotundifolia,,Lamiaceae,exotic,planted,low,1,1,1993-09-24,1993-09-24
 excluded,204164,Nuphar variegata,,Nymphaeaceae,native,doubtful,medium-low,1,1,1969,1969
 excluded,78236,Nymphaea mexicana,Yellow Waterlily,Nymphaeaceae,exotic,doubtful; planted,low,1,0,No known research grade record,No known research grade record
@@ -279,7 +287,6 @@ excluded,84292,Ulmus alata,,Ulmaceae,unknown,doubtful; planted,low,,,,
 excluded,243368,Viola canadensis var. rugulosa,,Violaceae,native,doubtful,low,,,,
 excluded,79513,Viola nephrophylla,,Violaceae,native,doubtful,low,,,,
 excluded,79549,Zeltnera exaltata,,Gentianaceae,native,doubtful,low,,,,
-underReview,84298,Aesculus hippocastanum,Horse-Chestnut,Sapindaceae,exotic,review in progress,medium-high,375,250,2017-04-10,2025-04-30
 underReview,124526,Grindelia integrifolia,Puget Sound Gumweed,Asteraceae,native,review in progress,medium-low,353,50,1915-07-18,2024-12-04
 underReview,75968,Calystegia silvatica ssp. silvatica,Large Bindweed,Convolvulaceae,exotic,review in progress,medium-high,351,111,2014-08-13,2024-12-11
 underReview,55769,Crocus vernus,Spring Crocus,Iridaceae,exotic,review remaining,medium-low,120,34,2019-03-13,2025-02-26
@@ -304,18 +311,13 @@ underReview,61167,Alisma triviale,Northern Water-Plantain,Alismataceae,native,re
 underReview,60739,Armeria maritima ssp. californica,California Thrift,Plumbaginaceae,native,review in progress,high,20,19,1896-05-09,1990-06-07
 underReview,56015,Tamarix ramosissima,Saltcedar,Tamaricaceae,exotic,review remaining,medium-low,20,5,2021-05-12,2022-07-31
 underReview,55766,Euphorbia cyparissias,Cypress Spurge,Euphorbiaceae,exotic,review remaining,medium-high,19,6,2019-06-23,2025-04-15
-underReview,64616,Aurinia saxatilis,Gold-Dust,Brassicaceae,exotic,review in progress,low,18,3,2020-11-22,2021-11-19
-underReview,59260,Calendula arvensis,Field Marigold,Asteraceae,exotic,review in progress,medium-high,17,5,2006-03-13,2021-03-15
 underReview,55847,Euonymus europaeus,Spindle,Celastraceae,exotic,review remaining,medium-low,17,8,2023-10-24,2024-11-11
 underReview,54841,Salix alba,White Willow,Salicaceae,exotic,review remaining,medium-high,17,5,2019-10-29,2020-11-10
-underReview,55505,Allium triquetrum,Three-Cornered Garlic,Amaryllidaceae,exotic,review in progress,medium-low,16,10,2021-04-13,2025-04-26
-underReview,60350,Artemisia absinthium,Absinthe Wormwood,Asteraceae,exotic,review in progress,medium-high,15,6,2019-04-23,2021-02-18
 underReview,208784,Galium spurium,False Cleavers,Rubiaceae,exotic,review in progress,high,15,4,2007-06-27,2024-02-22
 underReview,166162,Parthenocissus tricuspidata,Japanese Creeper,Vitaceae,exotic,review remaining,medium-low,15,7,2019-04-13,2023-08-10
 underReview,79150,Solidago elongata,West Coast Canada Goldenrod,Asteraceae,native,review in progress,medium-high,15,5,2022-10-13,2023-10-01
 underReview,1363874,Aphanes australis,Slender Parsley-Piert,Rosaceae,exotic,review in progress,high,14,6,1977-05-20,2022-04-29
 underReview,127196,Myosotis stricta,Blue Forget-Me-Not,Boraginaceae,exotic,review in progress,high,14,10,1908-05-01,1995-05-11
-underReview,75869,Brassica napus,Rapeseed,Brassicaceae,exotic,review in progress,medium-high,13,6,1976-05-13,2007-06-19
 underReview,1527029,Humulus lupulus var. neomexicanus,Western Hop,Cannabaceae,exotic,review remaining,medium-high,13,10,2019-09-30,2023-10-17
 underReview,54834,Prunus serotina var. serotina,Black Cherry,Rosaceae,exotic,review remaining,medium-low,13,2,2021-07-25,2021-07-25
 underReview,167973,Rorippa sylvestris,Creeping Yellowcress,Brassicaceae,exotic,review in progress,high,13,9,1937-07-03,1970-07-24
@@ -326,9 +328,7 @@ underReview,60202,Myriophyllum aquaticum,Parrot's Feather,Haloragaceae,exotic,re
 underReview,51618,Myrrhis odorata,Sweet Cicely,Apiaceae,exotic,review in progress,medium-high,11,7,2020-05-13,2023-05-26
 underReview,56843,Scandix pecten-veneris,Shepherd's-Needle,Apiaceae,exotic,review in progress,high,11,11,1944-05-13,2025-04-15
 underReview,57182,Hordeum vulgare,Common Barley,Poaceae,exotic,review remaining,medium-high,10,8,2020-08-13,2025-04-26
-underReview,64241,Brassica juncea,Brown Mustard,Brassicaceae,exotic,review in progress,medium-low,9,6,1934-04-29,1966-06-29
 underReview,160946,Cotoneaster dammeri,Bearberry Cotoneaster,Rosaceae,exotic,review remaining,medium-high,9,9,1993-07-13,2023-01-16
-underReview,60972,Leontodon crispus,,Asteraceae,exotic,review in progress,medium-low,9,9,1938-07-13,1995-07-01
 underReview,123050,Vallisneria americana,American Eelgrass,Hydrocharitaceae,exotic,review in progress,medium-high,9,7,1971-08-13,2023-08-16
 underReview,1510826,Ammophila breviligulata ssp. breviligulata,American Marram Grass,Poaceae,exotic,review remaining,medium-low,8,4,2023-01-28,2025-02-06
 underReview,204362,Nasturtium microphyllum,,Brassicaceae,exotic,review in progress,medium-high,8,6,1947-06-05,1992-05-16
@@ -389,7 +389,6 @@ underReview,143678,Polystichum andersonii,,Dryopteridaceae,native,review remaini
 underReview,78707,Potamogeton crispus,Curly-Leaf Pondweed,Potamogetonaceae,exotic,review remaining,medium-low,4,4,2022-08-13,2023-07-01
 underReview,78785,Puccinellia pumila,,Poaceae,native,review remaining,medium-high,4,4,1939,1983
 underReview,517683,Ranunculus flammula var. reptans,,Ranunculaceae,native,review remaining,medium-high,4,4,1961-05-13,1992-05-16
-underReview,371533,Scilla sardensis,,Asparagaceae,exotic,review in progress,medium-low,4,4,2006-03-13,2011-03-31
 underReview,58389,Sorghum bicolor ssp. bicolor,Sorghums,Poaceae,exotic,review remaining,medium-low,4,4,2020-10-13,2021-09-13
 underReview,243049,Spiraea douglasii var. menziesii,,Rosaceae,native,review in progress,medium-high,4,4,1905-08-13,1973-06-22
 underReview,170140,Verbascum phlomoides,Orange Mullein,Scrophulariaceae,exotic,review remaining,medium-low,4,2,2023-07-15,2023-07-15
@@ -403,7 +402,6 @@ underReview,162822,Euphorbia exigua,,Euphorbiaceae,exotic,review remaining,mediu
 underReview,236440,Hordeum jubatum ssp. intermedium,,Poaceae,native,review in progress,medium-low,3,3,1965-08-13,1976-08-02
 underReview,164252,Juncus alpinoarticulatus,,Juncaceae,native,review remaining,medium-high,3,3,1961-06-03,1961-06-23
 underReview,873482,Juniperus communis var. kelleyi,,Cupressaceae,native,review remaining,medium-high,3,3,1920-07-24,1920-07-24
-underReview,164527,Lepidium sativum,,Brassicaceae,exotic,review in progress,medium-low,3,3,1913-07-22,1913-07-22
 underReview,78706,Potamogeton berchtoldii,,Potamogetonaceae,native,review remaining,medium-high,3,3,1980-06-11,1980-06-19
 underReview,167322,Potamogeton friesii,,Potamogetonaceae,native,review remaining,medium-high,3,3,1971-08-23,1977-06-20
 underReview,167326,Potamogeton obtusifolius,,Potamogetonaceae,native,review remaining,medium-high,3,3,1979-06-19,1979-06-20
@@ -445,7 +443,6 @@ underReview,486980,Ranunculus aquatilis var. diffusus,,Ranunculaceae,native,revi
 underReview,167724,Ranunculus gmelinii,,Ranunculaceae,native,review remaining,medium-high,2,2,1991-05-26,1991-05-26
 underReview,1047010,Rhinanthus minor ssp. groenlandicus,Little Yellow Rattle,Orobanchaceae,native,review in progress,medium-low,2,1,2023-06-13,2023-06-13
 underReview,168322,Salix candida,,Salicaceae,native,review in progress,medium-high,2,2,1971-08-19,1971-08-19
-underReview,495238,Salix fragilis,Hybrid Crack Willow,Salicaceae,unknown,review in progress,medium-low,2,1,1981-07-11,1981-07-11
 underReview,79161,Sparganium angustifolium,,Typhaceae,native,review in progress,medium-high,2,2,1979-05-31,1979-05-31
 underReview,75317,Agrostis idahoensis,,Poaceae,native,review in progress,medium-low,1,1,1921,1921
 underReview,158406,Antennaria anaphaloides,,Asteraceae,native,review in progress,medium-low,1,1,1972,1972
@@ -454,16 +451,13 @@ underReview,76127,Carex vesicaria,,Cyperaceae,native,review in progress,medium-l
 underReview,68052,Carex vulpinoidea,,Cyperaceae,native,review in progress,medium-low,1,1,1920-06-01,1920-06-01
 underReview,160333,Cerastium brachypodum,,Caryophyllaceae,unknown,review in progress,low,1,1,1992-04-18,1992-04-18
 underReview,76340,Cinna latifolia,,Poaceae,native,review in progress,medium-low,1,1,1900-08-18,1900-08-18
-underReview,58371,Cynodon dactylon var. dactylon,,Poaceae,exotic,review in progress,medium-low,1,1,1898-07-24,1898-07-24
 underReview,76604,Danthonia intermedia ssp. intermedia,,Poaceae,native,review in progress,medium-low,1,1,1996-06-20,1996-06-20
 underReview,name:Eucephalus engelmannii,Eucephalus engelmannii,,Asteraceae,native,review in progress,medium-low,1,1,1915,1915
 underReview,79941,Hordeum jubatum ssp. jubatum,,Poaceae,native,review in progress,medium-low,1,1,1972,1972
 underReview,77509,Isatis tinctoria,,Brassicaceae,exotic,review remaining,medium-low,1,1,1928-07-01,1928-07-01
 underReview,164262,Juncus filiformis,,Juncaceae,native,review in progress,medium-low,1,1,1955-06-08,1955-06-08
 underReview,77642,Lathyrus palustris,,Fabaceae,native,review in progress,medium-low,1,1,1972,1972
-underReview,58865,Lepidium strictum,,Brassicaceae,unknown,review in progress,low,1,1,1921,1921
 underReview,60490,Linum lewisii,,Linaceae,native,review in progress,low,1,1,2006-05-17,2006-05-17
-underReview,181919,Mentha gracilis,,Lamiaceae,exotic,review in progress,medium-low,1,1,1989-09-02,1989-09-02
 underReview,57188,Phalaris aquatica,,Poaceae,exotic,review remaining,low,1,1,1939-06-20,1939-06-20
 underReview,59107,Potamogeton foliosus,,Potamogetonaceae,native,review in progress,medium-low,1,1,1992-08-03,1992-08-03
 underReview,78714,Potamogeton pusillus,,Potamogetonaceae,native,review in progress,medium-low,1,1,1988-08-14,1988-08-14

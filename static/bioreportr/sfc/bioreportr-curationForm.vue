@@ -276,11 +276,16 @@ bioreportr.curationForm.historyMarkup = function (taxon, historyById, sources, b
     let togo = "";
     if (taxon) {
         const history = historyById?.[taxon.id] || {};
+        const entry = (author, detail, text) => `<li class="mxcw-curation-history-entry">
+                <div class="mxcw-curation-history-head"><b>${encode(author)}</b> <span>${encode(detail)}</span></div>
+                <div class="mxcw-curation-history-text">${bioreportr.curationForm.linkify(text)}</div>
+            </li>`;
+        // A source whose notes the history gives one by one is shown as those notes, each headed by its author, as the
+        // notes added through the site are - see bioreportr.curation.loadHistory
         const entries = (sources || []).filter(({field}) => history[field])
-            .map(({field, source, label}) => `<li class="mxcw-curation-history-entry">
-                <div class="mxcw-curation-history-head"><b>${encode(source)}</b> <span>${encode(label)}</span></div>
-                <div class="mxcw-curation-history-text">${bioreportr.curationForm.linkify(history[field])}</div>
-            </li>`);
+            .flatMap(({field, source, label, noteLabel, oneByOne}) => oneByOne && history.splitNotes ?
+                history.splitNotes.map(note => entry(note.author, bioreportr.curationForm.noteDetail(noteLabel || label, note), note.comment)) :
+                [entry(source, label, history[field])]);
         const reviewed = history.reviewedBy ? `<p class="mxcw-curation-history-reviewed">Reviewed by ${encode(history.reviewedBy)}</p>` : "";
         // The notes added through the site, oldest first, follow - so that the history grows with each
         const site = (byTaxon[taxon.id] || []).slice().reverse().map(note => `<li class="mxcw-curation-history-entry mxcw-curation-history-site">
@@ -292,6 +297,17 @@ bioreportr.curationForm.historyMarkup = function (taxon, historyById, sources, b
             `<p class="mxcw-curation-none">No curatorial notes have been recorded on this taxon yet.</p>`;
     }
     return togo;
+};
+
+/**
+ * The detail beside the author of a note given one by one - the label of one note of its source, its `noteLabel`, or else
+ * its `label`, with its verdict and date if it has them, e.g. "Critical note · include · 2026-11-27"
+ * @param {String} label - The label of a note of the note's source
+ * @param {Object} note - The note, with any `verdict` and `date`
+ * @return {String} The detail
+ */
+bioreportr.curationForm.noteDetail = function (label, note) {
+    return [label, note.verdict, note.date].filter(Boolean).join(" \u00b7 ");
 };
 
 // How many of a taxon's records the Location tab lists - the rest are found on the map or in the table of records
