@@ -23,7 +23,9 @@ source("scripts/project.R")
 #                        for a taxon on BC's Red or Blue list, or assessed by COSEWIC or listed under SARA as at risk;
 #                        "secure" for one on the Yellow list; "unknown" for any other, e.g. an exotic or unranked taxon.
 #                        Derived afresh from the statuses, rather than kept from the checklist, so that it follows the
-#                        CDC's current ranks - a rank of S3S4 is on the Yellow list, and not of concern
+#                        CDC's current ranks - a rank of S3S4 is on the Yellow list, and not of concern. A taxon with no
+#                        BC list, since the table doesn't have it, is judged by the rank its checklist gives it: of
+#                        concern if S3 or rarer across its whole range, and secure if it reaches S4 or S5
 # A taxon the table doesn't rank keeps any provincial or national status its checklist gives it, in the columns
 # provincial_conservation_status and national_conservation_status, or as project$conservation names them. conservation_source says which was used. Run after
 # scripts/prepare_summary_final.R, whose output it extends in place; the output is copied into the site by R/build.R.
@@ -102,7 +104,7 @@ summary <- timedFread(project$summaryFile) %>%
 # The summary's own taxa, and any taxa kept off the list which scripts/prepare_set_aside.R has added, marked by their
 # checklist_status - so that it may run before or after that step
 taxa <- summary %>% filter(inSummary %in% c(1, "1") |
-                             ("checklist_status" %in% names(summary) & coalesce(as.character(checklist_status), "") != ""))
+                             if_any(any_of("checklist_status"), ~ coalesce(as.character(.x), "") != ""))
 match_by <- function (values, keys) {
   counts <- table(keys[keys != ""])
   unique_keys <- names(counts)[counts == 1]
@@ -163,12 +165,18 @@ ranked <- ranked %>%
   select(id, all_of(status_columns))
 
 # Whether a taxon is of conservation concern, from its BC list and its national statuses - "Data Deficient" is no
-# assessment of risk, and "Not at Risk" is already left out
-concern_of <- function (bc_list, national_status, sara_status) {
+# assessment of risk, and "Not at Risk" is already left out. A taxon with no BC list is judged by its provincial rank, as the
+# lists are: S1 to S3 are those of the Red and Blue lists, and a rank which reaches S4 or S5, e.g. S3S4, of the Yellow
+concern_of <- function (bc_list, national_status, sara_status, provincial_status) {
+  rank <- str_remove(provincial_status, "\\s*\\(.*$")
+  commonest <- suppressWarnings(as.integer(str_extract(rank, "(?<=S)[1-5](?=[^1-5]*$)")))
+  unlisted <- bc_list == "" & !is.na(commonest)
   national_risk <- national_status != "" & !str_detect(national_status, "^Data Deficient")
   sara_risk <- sara_status != "" & !str_detect(sara_status, "Data Deficient|Not at Risk")
   case_when(bc_list %in% c("Red", "Blue") | national_risk | sara_risk ~ "concern",
             bc_list == "Yellow" ~ "secure",
+            unlisted & commonest <= 3 ~ "concern",
+            unlisted ~ "secure",
             TRUE ~ "unknown")
 }
 
@@ -176,6 +184,6 @@ out <- summary %>%
   select(-any_of("provincial_concern")) %>%
   left_join(ranked, by = "id") %>%
   mutate(across(all_of(status_columns), ~ coalesce(.x, "")),
-         provincial_concern = concern_of(bc_list, national_status, sara_status))
+         provincial_concern = concern_of(bc_list, national_status, sara_status, provincial_status))
 
 timedWrite(out, project$summaryFile)

@@ -145,6 +145,13 @@ if ("checklist" %in% names(obs)) {
 # The records of the taxa restored to the list, which the list itself lacks, are those an earlier run added - removed,
 # as the others it added are, so that they are added afresh
 obs <- obs %>% filter(!(iNaturalistTaxonId %in% restored_ids))
+# The records of a taxon which has left the checklist since scripts/prepare_obs.R wrote them are no longer the list's. They are
+# removed, so that those of a taxon kept off the list are added below with the others, marked by its status
+left <- !(obs$iNaturalistTaxonId %in% listed_ids)
+if (any(left)) {
+  message("Removed ", sum(left), " records of taxa no longer on the checklist: ", paste(unique(obs$taxon_name[left]), collapse = ", "))
+}
+obs <- obs[!left, ]
 obs$checklist <- "listed"
 
 records <- records %>%

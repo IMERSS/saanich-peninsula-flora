@@ -68,22 +68,8 @@ saanich.annotateGeoref = function (taxaRows, pkg) {
 };
 
 /**
- * Find the first and last years of the records.
- * @param {VizPackage} pkg - The data package
- * @param {Object[]} [listedPredicates] - The predicates of the list's own records, which alone are counted - see
- * bioreportr.storyPage.listedPredicates
- * @return {Object} Members `first` and `last`, Infinity and -Infinity if no record has a year
- */
-saanich.recordPeriod = function (pkg, listedPredicates = []) {
-    const year = {year: "eventDate"};
-    // Of the list's own records alone, not those of the taxa kept off it - see bioreportr.storyPage.listedPredicates
-    const result = hortis.query(pkg, {from: "obs", where: listedPredicates, measures: {first: {min: year}, last: {max: year}}});
-    return {first: isNaN(result.first) ? Infinity : result.first, last: isNaN(result.last) ? -Infinity : result.last};
-};
-
-/**
  * The period of the extirpation risk analysis, which always runs over the period of the records.
- * @param {Object} period - The period of the records, as returned by `saanich.recordPeriod`
+ * @param {Object} period - The period of the records, as returned by `bioreportr.storyPage.recordPeriod`
  * @return {Object} The analysis's `baselineYear` and `analysisYear`, as for `bioreportr.solowBayesFactor`
  */
 saanich.solowParams = period => ({baselineYear: period.first, analysisYear: period.last});

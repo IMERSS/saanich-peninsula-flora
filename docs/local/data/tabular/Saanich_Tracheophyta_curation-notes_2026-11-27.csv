@@ -122,7 +122,7 @@ id,scientificName,seq,author,attribution,kind,date,verdict,comment
 75501,Arctium lappa,1,Reviewers,none,assessment,"","",J.R. Anderson Victoria 1897.
 59570,Arctium minus,1,Terry Ludwar,signed,assessment,"","",A.&O. Ceska Blenkinsop Lake 1976. K. Marr Sidney 2007. Only record for A. tomentosum is at RBCM Herbarium located at Cumberland 1976. V186266
 234429,Armeria maritima ssp. sibirica,1,Emma Menchions,signed,assessment,"","","not found in FPNW but in BC Flora. Perhaps misidentified as ssp. californica per Harvey's comment for Armeria maritima ssp. californica. In case, assign this row and the binomial row as taxonName ssp. californica"
-234429,Armeria maritima ssp. sibirica,2,Emma Menchions,inferred,assessment,"","","inat record looks plausible, and reliable id (Barbara Wilson)."
+234429,Armeria maritima ssp. sibirica,2,Reviewers,none,assessment,"","","inat record looks plausible, and reliable id (Barbara Wilson)."
 58798,Artemisia biennis,1,Terry Ludwar,signed,assessment,"","",Period instead of comma after 1934.
 75701,Atriplex dioica,1,Terry Ludwar,signed,assessment,"","","Review records and assess presence of A. patula, etc."
 75701,Atriplex dioica,2,Andrew Simon,signed,assessment,"","","Harvey doesn't recognize Atriplex patula in OGI, Saanich or SSI; synonymizes A. prostrata with A. patula var. hastata (which he only recognizes in SJIs); that Harvey recognized Atriplex dioica but not A. patula in his revised flora suggests to me that he had come to recognize A. dioica as a common species to which the name Atriplex patula may have historically been misapplied?"
@@ -297,12 +297,12 @@ id,scientificName,seq,author,attribution,kind,date,verdict,comment
 77138,Vulpia microstachys,1,Andrew Simon,inferred,assessment,"","",retaining binomial
 1377236,Vulpia microstachys var. pauciflora,1,Emma Menchions,signed,assessment,"","","only one var. found on coast. Not in FPNW, only in BC Flora. No reliable iNat observations, but somewhat recent vouchers"
 63690,Abies grandis,1,Terry Ludwar,signed,gloss,"","",NY = New York Botanical Garden Herbarium
-157924,Achillea filipendulina,1,Terry Ludwar,inferred,assessment,"","","powerlineR/W, Francis-King P"
+157924,Achillea filipendulina,1,Reviewers,none,assessment,"","","powerlineR/W, Francis-King P"
 52821,Achillea millefolium complex,1,Reviewers,none,assessment,"","",listed as Achillea millefolium complex
 57048,Acmispon parviflorus,1,Terry Ludwar,signed,gloss,"","","Note: MACF = MacFadden Herbarium, California State University Fullerton"
 56859,Agoseris heterophylla var. heterophylla,1,Reviewers,none,assessment,"","","Note: ALTA-VP = University of Alberta Museums K.I. Beamish Victoria, Mill Hill 1966. A. Ceska Mount Work 1978. H. Roemer Mount Work near summit 1996."
 59088,Agrostis exarata,1,Terry Ludwar,signed,assessment,"","",Note: Agrostis inflata Scribn. synonym = Agrostis exarata. (Holotype)
-60277,Agrostis microphylla,1,Andrew Simon,inferred,gloss,"","",Note: CMN = Canadian Museum of Nature
+60277,Agrostis microphylla,1,Reviewers,none,gloss,"","",Note: CMN = Canadian Museum of Nature
 52694,Aira caryophyllea,1,Terry Ludwar,signed,assessment,"","","Note: CM = Carnegie Museum of Natural History; Pittsburgh, Pennsylvania"
 56061,Alliaria petiolata,1,Terry Ludwar,signed,assessment,"","",RBCM V021119A G. Carl Oak Bay: Gonzales District 1948. (First record for Vancouver Island.)
 59782,Allium acuminatum,1,Andrew Simon,inferred,gloss,"","","Note: WS = Washington University at Pullman, Marion Owenby Herbarium"
@@ -348,9 +348,11 @@ id,scientificName,seq,author,attribution,kind,date,verdict,comment
 159233,Bidens amplissima,1,Terry Ludwar,signed,assessment,"","",J. Penny Tod (not Todd) Creek 2014. McCoy Colwood Lake. N.B.: Colqiitz River = Colquitz River NOTICE 3 MISTAKES.
 53271,Brassica rapa,1,Terry Ludwar,inferred,assessment,"","",BRASSICA RAPA = retaining binomial; BRASSICA RAPA VAR. RAPA = retaining binomial
 57126,Brodiaea coronaria,1,Terry Ludwar,signed,assessment,"","",UBC V24820 A.L. Hill Victoria 1898. W. Taylor Victoria 1913. G.V. Copley Beacon Hill 1920. J.W. Eastham Victoria 1938. J.A. Calder Colwood 1961. J. Hett Trial Island 1964. P. Nagy Langford 1995. (Select which ones we want?)
-75912,Bromus sitchensis complex,1,James Miskelly,signed,assessment,"","","BROMUS ALEUTENSIS = not found in FPNW but found in BC Flora. Mapping to Bromus sitchensis var. aleutensis; BROMUS SITCHENSIS VAR. ALEUTENSIS = Some uncertainty about varieties vs species level when they occur in same habitats. Messy taxonomically. Retaining for now. (AM, JM, AS, KM, EM); BROMUS SITCHENSIS VAR. MARGINATUS = Some uncertainty about varieties vs species level when they occur in same habitats. Messy taxonomically. Retaining for now. (AM, JM, AS, KM, EM); BROMUS SITCHENSIS VAR. SITCHENSIS = Reasonable"
-75912,Bromus sitchensis complex,2,Andrew Simon,signed,assessment,"","",BROMUS SITCHENSIS ALEUTENSIS; BROMUS SITCHENSIS; BROMUS SITCHENSIS VAR. CARINATUS = Lumping Bromus carinatus observations into B. sitchensis to follow flora of the pacific northwest standard.
-75912,Bromus sitchensis complex,3,Emma Menchions,signed,assessment,"","",Treating as a complex?
+75912,Bromus sitchensis complex,1,"AM, James Miskelly, Andrew Simon, Kristen Miskelly, Emma Menchions",signed,assessment,"","",BROMUS ALEUTENSIS = not found in FPNW but found in BC Flora. Mapping to Bromus sitchensis var. aleutensis; BROMUS SITCHENSIS VAR. ALEUTENSIS = Some uncertainty about varieties vs species level when they occur in same habitats. Messy taxonomically. Retaining for now.
+75912,Bromus sitchensis complex,2,"AM, James Miskelly, Andrew Simon, Kristen Miskelly, Emma Menchions",signed,assessment,"","",BROMUS SITCHENSIS VAR. MARGINATUS = Some uncertainty about varieties vs species level when they occur in same habitats. Messy taxonomically. Retaining for now.
+75912,Bromus sitchensis complex,3,James Miskelly,signed,assessment,"","",BROMUS SITCHENSIS VAR. SITCHENSIS = Reasonable
+75912,Bromus sitchensis complex,4,Andrew Simon,signed,assessment,"","",BROMUS SITCHENSIS ALEUTENSIS; BROMUS SITCHENSIS; BROMUS SITCHENSIS VAR. CARINATUS = Lumping Bromus carinatus observations into B. sitchensis to follow flora of the pacific northwest standard.
+75912,Bromus sitchensis complex,5,Emma Menchions,signed,assessment,"","",Treating as a complex?
 75925,Calamagrostis canadensis,1,Terry Ludwar,signed,assessment,"","",Note: This occurrence is C. canadensis var. langsdorfii.
 75925,Calamagrostis canadensis,2,Emma Menchions,signed,assessment,"","",retain binomial. Convincing iNat obs by James Miskelly
 234790,Camassia quamash ssp. maxima,1,Terry Ludwar,signed,assessment,"","","WS = Washington State University Marion Ownbey Herbarium, Pullman. TL J. Davidson Islands south of Victoria 1912. J.W. Eastham Beacon Hill Park 1938. N.J. Turner Langford, Mill Hill 1972. E.R. Manton Uplands Park 2012. More upon request."
@@ -509,7 +511,7 @@ id,scientificName,seq,author,attribution,kind,date,verdict,comment
 78636,Poa compressa,1,Terry Ludwar,signed,gloss,"","",Note: NY = The New York Botanical Garden Herbarium
 78637,Poa confinis,1,Terry Ludwar,signed,gloss,"","","Note: CMN = Canadian Museum of Nature Herbarium, Ottawa"
 60307,Poa pratensis,1,Terry Ludwar,signed,gloss,"","",Note: NY = The New York Botanical Garden Herbarium
-60307,Poa pratensis,2,Reviewers,none,assessment,"","",Retain binomial; too many ssp to sort out
+60307,Poa pratensis,2,AM,inferred,assessment,"","",Retain binomial; too many ssp to sort out
 53179,Polygonum arenastrum,1,Emma Menchions,inferred,assessment,"","",consider removing. Some iNat observations but not in FPNW or BC Flora
 78692,Polygonum spergulariiforme,1,Terry Ludwar,signed,gloss,"","","Note: F = Field Museum of Natural History, Chicago."
 54840,Populus tremuloides,1,Andrew Simon,signed,assessment,"","",Populus tremuloides var. vancouveriana?
@@ -740,7 +742,7 @@ name:Utricularia minor,Utricularia minor,1,Terry Ludwar,inferred,assessment,"","
 59260,Calendula arvensis,1,Emma Menchions,signed,assessment,"","",Potential synonymy with Calendula officianalis but differentiated on iNat
 59260,Calendula arvensis,2,Frank Lomer,signed,assessment,2026-11-27,exclude for now,Exclude for now.  I have doubts whether the herbarium specimens are correctly identified.
 75968,Calystegia silvatica ssp. silvatica,1,Emma Menchions,signed,assessment,"","","likely established given the number of observations, however possible misidentifications of another bindweed like Morning glory?"
-1091404,Carex kelloggii var. kelloggii,1,Reviewers,none,assessment,"","","Examine other potential var (KM, JM,AM, EM)."
+1091404,Carex kelloggii var. kelloggii,1,"Kristen Miskelly, James Miskelly, AM, Emma Menchions",signed,assessment,"","",Examine other potential var
 160070,Carex pluriflora,1,Emma Menchions,signed,assessment,"","","Convincing assessment of single iNat observation by Micheal Stein: https://www.inaturalist.org/observations/120277566, however not yet definitive and requires confirmation upon revisiting the population/ a second opinion. Might be worth tagging another sedge expert on the observation"
 160070,Carex pluriflora,2,James Miskelly,signed,assessment,"","",I've visted the site of the observation and found only C. lyngbyei; that's what I think the inat record is
 121763,Castanea sativa,1,Emma Menchions,signed,assessment,"","","Unsure whether planted, waif, or established"
@@ -759,7 +761,7 @@ name:Utricularia minor,Utricularia minor,1,Terry Ludwar,inferred,assessment,"","
 53045,Epilobium ciliatum ssp. ciliatum,1,Emma Menchions,signed,assessment,"","",subspecies not recognized by FPNW but is in BC Flora. iNat evidence not convincing.
 61200,Festuca idahoensis,1,Emma Menchions,signed,assessment,"","",Assign this row as Festuca roemeri var. roemeri or retain?
 61200,Festuca idahoensis,2,Kristen Miskelly,signed,assessment,"","",Assign as Festuca roemeri var. roemeri
-61200,Festuca idahoensis,3,Emma Menchions,inferred,assessment,"","","Agree, Festuca roemeri var. romeri"
+61200,Festuca idahoensis,3,Reviewers,none,assessment,"","","Agree, Festuca roemeri var. romeri"
 77265,Geum aleppicum,1,James Miskelly,signed,assessment,"","",Note: FSP = Flora of the Saanich Peninsula A.F. Szczawinski & A.S. Harrison 1972. Will ask Adolf
 77292,Glyceria leptostachya,1,Reviewers,none,assessment,"","",One of putative parents of occidentalis that JM hasn't seen but may be out there.
 77293,Glyceria striata,1,Terry Ludwar,signed,gloss,"","","Note: CMN = Canadian Museum of Nature, Ottawa."
@@ -786,7 +788,7 @@ name:Utricularia minor,Utricularia minor,1,Terry Ludwar,inferred,assessment,"","
 79033,Sedum stenopetalum,1,Emma Menchions,signed,assessment,"","",Only one record in catalogue (preserved specimen record duplicated on GBIF). Likely misidentified?
 79125,Sisymbrium loeselii,1,Emma Menchions,signed,assessment,"","",Three records likely duplicates. Therefore only one record. Likely a misidentification?
 79150,Solidago elongata,1,James Miskelly,signed,assessment,"","","Solidago elongata: likely a misidentification of Solidago lepida, although new map includes vancouver island. Need to check whether infloresence is glandular or not"
-333642,Solidago lepida var. lepida,1,Terry Ludwar,inferred,assessment,"","","NY = The New York Botanical Garden Herbarium *NB Taxonomy with related taxa and subtaxa are difficult and under a degree of dispute. Solidago canadensis CAN 101813 J.M. Macoun Beacon Hill, seashore 1887. We should consider Solidago canadensis given their collections, housed in the Canadian Museum of Nature's Herbarium, in the Victoria area. Taxonomy with related taxa and subtaxa are difficult and under a degree of dispute. S. lepida likely, more work to determine the variety and if some records may be S. elongata (AM)"
+333642,Solidago lepida var. lepida,1,AM,signed,assessment,"","","NY = The New York Botanical Garden Herbarium *NB Taxonomy with related taxa and subtaxa are difficult and under a degree of dispute. Solidago canadensis CAN 101813 J.M. Macoun Beacon Hill, seashore 1887. We should consider Solidago canadensis given their collections, housed in the Canadian Museum of Nature's Herbarium, in the Victoria area. Taxonomy with related taxa and subtaxa are difficult and under a degree of dispute. S. lepida likely, more work to determine the variety and if some records may be S. elongata"
 79161,Sparganium angustifolium,1,Emma Menchions,signed,assessment,"","",misidentification of another Sparganium?
 243049,Spiraea douglasii var. menziesii,1,Emma Menchions,signed,assessment,"","","No iNat obs, but plausible in my opinion"
 47553,Taxus baccata,1,Andrew Simon,inferred,assessment,"","",Commonly planted; naturalized in some places? Review
@@ -796,7 +798,8 @@ name:Utricularia minor,Utricularia minor,1,Terry Ludwar,inferred,assessment,"","
 208784,Galium spurium,1,Terry Ludwar,signed,assessment,"","",Note: G.  spurium = G. aparine. Source: CPNWH
 164948,Luzula multiflora,1,Emma Menchions,signed,assessment,"","",retain binomial
 164948,Luzula multiflora,2,James Miskelly,signed,assessment,"","",probably misapplied as it used to be a catch-all; probably refers to various species in the L. comosa complex
-164948,Luzula multiflora,3,Emma Menchions,signed,assessment,"","",There are several iNaturalist records that are possibly identifiable (AM). Reassign to L. comosa?
+164948,Luzula multiflora,3,AM,signed,assessment,"","",There are several iNaturalist records that are possibly identifiable
+164948,Luzula multiflora,4,Emma Menchions,signed,assessment,"","",Reassign to L. comosa?
 127196,Myosotis stricta,1,Terry Ludwar,signed,assessment,"","","Macoun's specimen date 1908 precedes Calder. Note: F =  
  Field Museum of Natural History BCM V045268 J. Calder Victoria: Thetis Lake 1956."
 956480,Potentilla anserina ssp. egedii,1,Emma Menchions,inferred,assessment,"","",Argentina anserina ssp. groenlandica is a heterotypic synonym of Potentilla anserina ssp. egedii used by FPNW according to Kew
@@ -903,7 +906,7 @@ name:Galium mollugo,Galium mollugo,1,James Miskelly,signed,assessment,"","","HJ 
 157659,Hesperostipa comata,1,Terry Ludwar,signed,assessment,"","",DELETE. No records found.
 77403,Heuchera cylindrica,1,Reviewers,none,assessment,"","",retain binomial
 77452,Hornungia procumbens,1,Terry Ludwar,signed,assessment,"","",Listed in A Preliminary Catalogue of the Flora of Vancouver and Queen Charlotte Islands 1921.
-77452,Hornungia procumbens,2,Reviewers,none,assessment,"","","This should be a species to look out for, we have it in a few localities in the San Juans (west side of San Juan Island, south Lopez islands. So while a significant disjunct species, not unheard of and is at least plausible, even if no current documentaiton is present and no voucher present. (AM)"
+77452,Hornungia procumbens,2,AM,signed,assessment,"","","This should be a species to look out for, we have it in a few localities in the San Juans (west side of San Juan Island, south Lopez islands. So while a significant disjunct species, not unheard of and is at least plausible, even if no current documentaiton is present and no voucher present."
 77457,Hosackia pinnata,1,Terry Ludwar,signed,assessment,"","",This red-listed taxon has no records of occurrences on the Saanich Peninsula. Consider deletion.
 71074,Juncus longistylis,1,Harvey Janszen,signed,assessment,"","","""delete"" FL ""Already on excluded list."""
 77588,Juncus oxymeris,1,Harvey Janszen,signed,assessment,"","","""delete"" FL ""Agree"""
@@ -1035,11 +1038,14 @@ name:Podagrostis thurberiana,Podagrostis thurberiana,1,"James Miskelly, Kristen 
 133104,Berberis repens,1,Andrew Simon,inferred,assessment,"","",records appear planted?
 159470,Bromus pacificus,1,James Miskelly,signed,assessment,"","",Haven't seen near Victoria
 159470,Bromus pacificus,2,Reviewers,none,assessment,"","",Likely other things like sitchensis. Unlikely habitat.
-159956; 76017,Carex aurea,1,James Miskelly,signed,assessment,"","","CAREX GARBERI = Doubtful until confirmed? Skeptical of anything collected in May (AS, AM). Setting to Carex aurea until further evidence. ; CAREX HASSEI = 1890s -1920s-07-14. Hard to differentiate with Carex aurea, need to see at full maturity"
-159956; 76017,Carex aurea,2,Reviewers,none,assessment,"","","Doubtful until confirmed. In San Juans, specimens of hassei annotated to aurea (AS, AM). Setting to Carex aurea until further evidence. ; CAREX AUREA = Note: DES stands for Desert Botanical Garden, Arizona"
+159956; 76017,Carex aurea,1,"Andrew Simon, AM",signed,assessment,"","",CAREX GARBERI = Doubtful until confirmed? Skeptical of anything collected in May
+159956; 76017,Carex aurea,2,James Miskelly,signed,assessment,"","","Setting to Carex aurea until further evidence. ; CAREX HASSEI = 1890s -1920s-07-14. Hard to differentiate with Carex aurea, need to see at full maturity"
+159956; 76017,Carex aurea,3,"Andrew Simon, AM",signed,assessment,"","","Doubtful until confirmed. In San Juans, specimens of hassei annotated to aurea"
+159956; 76017,Carex aurea,4,Reviewers,none,assessment,"","","Setting to Carex aurea until further evidence. ; CAREX AUREA = Note: DES stands for Desert Botanical Garden, Arizona"
 204268,Carex foenea,1,Harvey Janszen,signed,assessment,"","","""I would delete these until confirmed. They are all doubtful to me:
  Carex foenea"" FL ""Will recheck Douglas-Penny and Brayshaw colls at V"""
-234876,Carex inops ssp. heliophila,1,Emma Menchions,signed,assessment,"","","Carex inops. ssp inops?  (KM, JM, AM, EM, AS). Assign as Carex inops ssp. heliophila as Carex inops ssp. inops."
+234876,Carex inops ssp. heliophila,1,"Kristen Miskelly, James Miskelly, AM, Emma Menchions, Andrew Simon",signed,assessment,"","",Carex inops. ssp inops?
+234876,Carex inops ssp. heliophila,2,Emma Menchions,signed,assessment,"","",Assign as Carex inops ssp. heliophila as Carex inops ssp. inops.
 76444,Coreopsis lanceolata,1,Emma Menchions,signed,assessment,"","",Convincing iNat observations. Waif? Estalished? Listing as waif for now as it was originally removed from list
 1280108,Crataegus shuswapensis,1,"James Miskelly, Kristen Miskelly",signed,assessment,"","",Endemic to North Okanagan and Shuswap area. Unlikely.
 52671,Dryopteris arguta,1,Terry Ludwar,signed,assessment,"","",Note: Consider deleting this occurrence since no reliable records exist for the Saanich Peninsula.
@@ -1077,7 +1083,7 @@ name:Podagrostis thurberiana,Podagrostis thurberiana,1,"James Miskelly, Kristen 
 168352,Salix pseudomonticola,2,James Miskelly,signed,assessment,"","","Unlikely, only known from sterile collection"
 79112,Silene noctiflora,1,Emma Menchions,signed,assessment,"","",Only a single duplicate record. Likely introduced but not established
 1277895,Sorbus intermedia,1,Emma Menchions,signed,assessment,"","",No convincing iNat observations for the region and only one specimen
-1277895,Sorbus intermedia,2,Emma Menchions,inferred,assessment,"","",Infrequent in San Juans and feel good about that inat record. AM
+1277895,Sorbus intermedia,2,AM,signed,assessment,"","",Infrequent in San Juans and feel good about that inat record.
 48583,Sorbus sitchensis,1,Terry Ludwar,inferred,assessment,"","","retaining binomial, cannot reliably assign to variety. First specimen at V could not be found."
 79191,Stachys mexicana,1,Terry Ludwar,signed,gloss,"","",Note: CM = Carnegie Museum of Natural History Herbarium
 79191,Stachys mexicana,2,"Kristen Miskelly, Kristen Miskelly, Emma Menchions, Andrew Simon",signed,assessment,"","",Not enough evidence on iNaturalist to accept at this point in time
@@ -1095,6 +1101,7 @@ name:Podagrostis thurberiana,Podagrostis thurberiana,1,"James Miskelly, Kristen 
 160005,Carex macloviana,1,Harvey Janszen,signed,assessment,"","","""I would delete these until confirmed. They are all doubtful to me: C. macloviana (northern species and in alpine in extreme SC BC - not the same as C. pachystachya)."" FL ""Will recheck all macloviana vouchers for Saanich at V."""
 57092,Erodium moschatum,1,Reviewers,none,assessment,"","",on JP/MD/FL non-established list
 51606,Galanthus nivalis,1,"Alexander J. Wright, Andrew Simon",signed,assessment,"","","adventive, sometimes spreads, not considered naturalized at this time"
+77666,Lepidium densiflorum,1,AM,signed,assessment,"","","All specimens we looked at from inat in our area have been densiflorum, and we have one errant voucher we haven't been able to review, I am skeptical material on the Saanich peninsula isn't l. virginicum. I looked at the 4 inat records and several are mis-ids and the others don't have enough to positively id. I would put this taxa in doubtful unless there is a solid voucher that has been looked at recently - the differences with L. virginicum are very subtle."
 77966,Matthiola incana,1,Reviewers,none,assessment,"","",on JP/MD/FL non-established list
 59778,Pastinaca sativa,1,Emma Menchions,inferred,assessment,"","",on JP/MD/FL non-established list
 78465,Petroselinum crispum,1,Terry Ludwar,signed,gloss,"","",TCB = T.C. Brayshaw  F. Lomer Victoria 2002

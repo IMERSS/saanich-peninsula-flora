@@ -1,8 +1,6 @@
 <fluid-import src="../../bioreportr/sfc/bioreportr-storyPage.vue"></fluid-import>
 <!-- The story's data files, as its bioreportr.yaml names them - written by src/js/storyBuild.js -->
 <fluid-import src="../../story/bioreportr-storyData.vue"></fluid-import>
-<!-- The Atlas's filters of records by time period - its filter by locality is a collector filter over another field -->
-<fluid-import src="saanich-timePeriodFilter.vue"></fluid-import>
 <!-- The iNaturalist panels of the Top Contributions pane -->
 <script src="%@imerss/inat-components/dist/standalone.min.js" fluid-client data-fl-scope="global"></script>
 <!-- The atlas's panel, tiles and tooltips, and the panes shared with the other bioReportR stories, each rendering its
@@ -40,8 +38,7 @@ fluid.def("saanich.story", {
     // The regions which may filter the records - a category of protected area, or all the KBAs, is matched through rows
     // of the region index giving each area or KBA the label of its group, see GroupField in scripts/intersectShapes.R
     regionFilterFieldNames: ["BEC", "ProtectedArea", "KBA"],
-    // The period of the records, over which the extirpation risk analysis always runs
-    recordPeriod: "$compute:saanich.recordPeriod({self}.pkg, {self}.listedPredicates)",
+    // The extirpation risk analysis always runs over the period of the records - see bioreportr.recordFilters
     solowParams: "$compute:saanich.solowParams({self}.recordPeriod)",
     // The columns of the extirpation risk pane's table of taxa - what a searcher needs to choose a plant to look for: what
     // it is, whether it has been seen recently, its extirpation probability, and how many of its records there are and
@@ -56,39 +53,6 @@ fluid.def("saanich.story", {
         {key: "n_obs", label: "Records"},
         {key: "n_unmapped", label: "Unmapped", formatter: "saanich.formatUnmapped"},
         {key: "commonName", label: "Common name"}
-    ],
-    // In the order in which a search is most often narrowed, each value with the label shown for it. They filter the
-    // records on every pane showing filters, as well as the extirpation risk pane's table of taxa
-    // The filters shown on each pane, by what each is for - the Atlas, for exploring the flora, shows every filter; the
-    // Protected Areas pane, which assesses the checklist's native flora by place, those of its status and concern; and
-    // Living Data, for curating records, those which find the records to be corrected, and the taxa kept off the list.
-    // A filter not shown on a pane is not applied there - see bioreportr.storyPage.filterShown
-    filterPanes: {
-        "Status": ["Status", "Protected", "Curation"],
-        "Checklist": ["Status", "Curation"],
-        "Introduction": ["Status", "Protected", "Curation"],
-        "Conservation": ["Status", "Protected"],
-        "Evidence": ["Status", "Curation"],
-        "Rank": ["Status"],
-        "Graminoid": ["Status"],
-        "Recorder": ["Status", "Curation"],
-        "Locality": ["Status", "Curation"],
-        "Time period": ["Status", "Curation"]
-    },
-    taxaFilterRecords: [
-        // The Protected Areas pane assesses the native flora alone, and shows the filter fixed so - see
-        // bioreportr-taxonAttributeFilter.vue
-        {filterName: "Introduction", fieldName: "introduction_status", fieldValues: ["native", "exotic", "unknown"],
-            fieldLabels: ["Native", "Exotic", "Unknown"], paneValues: {Protected: ["native"]}},
-        {filterName: "Conservation", fieldName: "provincial_concern", fieldValues: ["concern", "secure"],
-            fieldLabels: ["Of concern", "Secure"]},
-        // Named apart from the provenance of the taxon panel, which is whether a plant is native or exotic
-        {filterName: "Evidence", fieldName: "provenance_status", fieldValues: ["voucher", "no_voucher", "unknown"],
-            fieldLabels: ["Vouchered", "Not vouchered", "Unknown"]},
-        {filterName: "Rank", fieldName: "infrataxon_status", fieldValues: ["non-infrataxon", "infrataxon"],
-            fieldLabels: ["Species", "Subspecies or variety"]},
-        {filterName: "Graminoid", fieldName: "graminoid", fieldValues: ["graminoid", "non-graminoid"], valueOf: "hortis.graminoidValue",
-            fieldLabels: ["Graminoid", "Other"]}
     ],
     // The columns of the table of records, ordered to bring forward what helps in finding the plant again and in assessing
     // the record - the rest of each record's fields, e.g. its licence or GBIF id, are in the download of the records.
@@ -125,33 +89,9 @@ fluid.def("saanich.story", {
             }
         }
     },
-    // The Atlas's records may also be narrowed by the places named in them and by a span of years, filters placed by the
-    // slots of the same names in the story page's filter panel
     // The species of the Community Science pane, which open on the Atlas, are those of the taxon and places of its
     // panels - see paneOverrides below
     inatSpeciesQuery: {place_id: "81137,186747,186948,186945,202523,182730", taxon_id: 211194},
-    // The records come from collectors, observers and others alike, so the recorder filter does not call them volunteers
-    collectorFilter: {
-        $component: {
-            placeholder: "Search recorders ..."
-        }
-    },
-    localityFilter: {
-        $component: {
-            $layers: "hortis.collectorFilter",
-            filterName: "Locality",
-            fieldName: "locality",
-            controlId: "fli-saanich-locality",
-            placeholder: "Search localities ...",
-            isActive: "$compute:bioreportr.storyPage.filterShown({storyPage}.filterPanes, {self}.filterName, {storyPage}.activePaneKey, {storyPage}.activePane.visibleFilters)"
-        }
-    },
-    timePeriodFilter: {
-        $component: {
-            $layers: "saanich.timePeriodFilter",
-            isActive: "$compute:bioreportr.storyPage.filterShown({storyPage}.filterPanes, {self}.filterName, {storyPage}.activePaneKey, {storyPage}.activePane.visibleFilters)"
-        }
-    },
     // The Saanich Peninsula's record spans more than 160 years, so the opening timeline's pass is unhurried, and opens on
     // a random year - see bioreportr.traces.pacingDefaults in bioreportr-tracesPane.vue
     traces: {

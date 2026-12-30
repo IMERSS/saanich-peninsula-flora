@@ -87,7 +87,8 @@ has_notes <- function (history) {
   history %>% filter(if_any(all_of(note_fields), ~ .x != ""))
 }
 
-rawList <- timedFread(list_file)
+# The list's taxa which are still on the checklist - see checklist_rows in scripts/utils.R
+rawList <- checklist_rows(timedFread(list_file))
 taxa <- timedFread(project$summaryFile) %>%
   filter(!is.na(scientificName) & scientificName != "") %>%
   select(id, scientificName) %>%
@@ -132,7 +133,9 @@ if (!is.null(notes_file) && !is.null(split_field)) {
   external <- bind_rows(lapply(config$curatorialNotes, function (external_file)
     readr::read_csv(file.path("tabular_data", external_file), col_types = readr::cols(.default = "c"), na = character(),
                     progress = FALSE))) %>%
-    mutate(comment = str_trim(comment))
+    mutate(comment = str_trim(comment)) %>%
+    # A verdict without a comment adds no note
+    filter(comment != "")
   notes <- bind_rows(lapply(seq_len(nrow(cells)), function (i)
     split_text(cells$text[i], cells$reviewed[i], external$comment[external$taxon_name == cells$scientificName[i]]) %>%
       mutate(id = cells$id[i], scientificName = cells$scientificName[i]))) %>%
@@ -141,7 +144,7 @@ if (!is.null(notes_file) && !is.null(split_field)) {
   if (nrow(external)) {
     for (i in seq_len(nrow(external))) {
       match <- which(notes$scientificName == external$taxon_name[i] & notes$comment == external$comment[i] &
-                     notes$author == settings$reviewers[[external$reviewed_by[i]]])
+                     notes$author == paste(settings$reviewers[str_trim(str_split(external$reviewed_by[i], ",")[[1]])], collapse = ", "))
       notes$date[match] <- external$recorded_on[i]
       notes$verdict[match] <- external$verdict[i]
     }

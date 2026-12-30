@@ -5,11 +5,10 @@
 <fluid-import src="bioreportr-storyMap.vue"></fluid-import>
 <fluid-import src="bioreportr-statusFilter.vue"></fluid-import>
 <fluid-import src="bioreportr-checklistStatusFilter.vue"></fluid-import>
-<fluid-import src="bioreportr-taxonAttributeFilter.vue"></fluid-import>
+<fluid-import src="bioreportr-recordFilters.vue"></fluid-import>
 <fluid-import src="bioreportr-recordAndTaxaReporter.vue"></fluid-import>
 <fluid-import src="bioreportr-storyPageCuration.vue"></fluid-import>
 <fluid-import src="%imerss-bioinfo/src/client/sfc/filters/hortis-standardFilterControls.vue"></fluid-import>
-<fluid-import src="%imerss-bioinfo/src/client/sfc/filters/hortis-collectorFilter.vue"></fluid-import>
 <fluid-import src="%imerss-bioinfo/src/client/sfc/core/hortis-standardChecklist.vue"></fluid-import>
 <fluid-import src="%imerss-bioinfo/src/client/sfc/components/hortis-dataTable.vue"></fluid-import>
 <fluid-import src="%imerss-bioinfo/src/client/sfc/components/hortis-resizeBar.vue"></fluid-import>
@@ -41,8 +40,9 @@
 // is decoded before anything is rendered, so that the pane the URL names is the first and only one shown. When the page
 // is rendered statically there is no URL, and nothing depending on the pane is rendered until the page boots
 fluid.def("bioreportr.storyPage", {
-    // Community curation of the taxa and records - see bioreportr.storyPageCuration
-    $layers: ["hortis.vizLoader", "bioreportr.storyPageCuration"],
+    // Community curation of the taxa and records - see bioreportr.storyPageCuration - and the filters of the records which
+    // every story shares - see bioreportr.recordFilters
+    $layers: ["hortis.vizLoader", "bioreportr.storyPageCuration", "bioreportr.recordFilters"],
     // vizFile: String - the story's columnar data package, holding its observations, taxa and region indirection, named
     // in its bioreportr.yaml and supplied by the layer bioreportr.storyData, which src/js/storyBuild.js writes from it
     // The page is rendered statically from its real data, so that its static rendering shows that data, and holds the
@@ -144,27 +144,15 @@ fluid.def("bioreportr.storyPage", {
         }
     },
     filteredObs: "{self}.obsFilters.allOutput",
-    // Whether the story holds the taxa kept off its checklist, with their records - see scripts/prepare_set_aside.R
-    hasSetAside: "$compute:hortis.isValue({self}.excludedTaxaFile)",
+    // Whether the story's records include those of the taxa kept off its checklist - see scripts/prepare_set_aside.R. Told
+    // from the records themselves, rather than from excludedTaxaFile, which a story may name for its Lost Plants gallery alone
+    hasSetAside: "$compute:bioreportr.storyPage.hasSetAside({self}.pkg)",
     // The checklist statuses of the records shown, beside the list's own, held in the URL - see
     // bioreportr.checklistStatusFilter
     checklistStatuses: "{hashManager}.hash.listing",
     checklistStatusFilter: {
         $component: {
             $layers: "bioreportr.checklistStatusFilter"
-        }
-    },
-    // The filters of the records by attributes of their taxa, e.g. their introduction status - one for each record a
-    // story gives, by default its taxaFilterRecords, which define the extirpation risk pane's filters of its taxa too -
-    // see bioreportr-taxonAttributeFilter.vue
-    taxonAttributeFilterRecords: "{self}.taxaFilterRecords",
-    taxonAttributeFilters: {
-        $component: {
-            $layers: "bioreportr.taxonAttributeFilter",
-            $for: {
-                source: "{storyPage}.taxonAttributeFilterRecords",
-                valueAs: "record"
-            }
         }
     },
     // The records of the list's own taxa, from which everything counted of the flora is counted, e.g. the totals of
@@ -178,24 +166,13 @@ fluid.def("bioreportr.storyPage", {
     // chosen on a pane which honours it - the total of which the records shown are counted
     shownStatusObs: "$compute:bioreportr.storyPage.listedObs({self}.pkg, {self}.checklistStatusFilter.predicates)",
     taxaFromObs: "$compute:hortis.taxaFromObs({self}.pkg, {self}.filteredObs, {self}.taxa.rowById)",
-    // The panes on which each filter of the records is shown, and applied, by the filter's name, e.g.
-    // {Rank: ["Status"]} - a filter not named is shown on every pane showing filters - see
-    // bioreportr.storyPage.filterShown
-    filterPanes: {},
     // The classes of the filter panel hiding the filters not shown on the pane shown, whose own templates replace the
     // panel's slots for them - see bioreportr.storyPage.hiddenFilterClasses
-    hiddenFilterClasses: "$compute:bioreportr.storyPage.hiddenFilterClasses({self}.filterPanes, {self}.activePaneKey)",
+    hiddenFilterClasses: "$compute:bioreportr.storyPage.hiddenFilterClasses({self}.paneFilters, {self}.activePaneKey)",
     statusFilter: {
         $component: {
             $layers: "bioreportr.statusFilter",
-            isActive: "$compute:bioreportr.storyPage.filterShown({storyPage}.filterPanes, {self}.filterName, {storyPage}.activePaneKey, {storyPage}.activePane.visibleFilters)"
-        }
-    },
-    collectorFilter: {
-        $component: {
-            $layers: "hortis.collectorFilter",
-            filterName: "Recorder",
-            isActive: "$compute:bioreportr.storyPage.filterShown({storyPage}.filterPanes, {self}.filterName, {storyPage}.activePaneKey, {storyPage}.activePane.visibleFilters)"
+            isActive: "$compute:bioreportr.storyPage.filterShown({storyPage}.paneFilters, {self}.filterName, {storyPage}.activePaneKey, {storyPage}.activePane.visibleFilters)"
         }
     },
     map: {
@@ -289,8 +266,6 @@ fluid.def("bioreportr.storyPage", {
         baselineYear: 1859,
         analysisYear: 2025
     },
-    // The filters of the analysis's table of taxa, each the members of a hortis.valueFilter
-    taxaFilterRecords: [],
     // The columns of the analysis's table of taxa, as for hortis.dataTable
     taxonColumns: [],
     solowTaxa: {
@@ -356,7 +331,7 @@ fluid.def("bioreportr.storyPage", {
     },
     solowRecordsCollapsed: true,
     toggleSolowRecords: "$method:bioreportr.storyPage.toggle({self}, solowRecordsCollapsed)",
-    downloadSolowRecords: "$method:bioreportr.storyPage.downloadTaxonObs({self}.solowTaxa.selectedTaxon, {self}.solowTaxonObs)",
+    downloadSolowRecords: "$method:bioreportr.storyPage.downloadTaxonObs({self}.solowTaxa.selectedTaxon, {self}.solowTaxonObs, {self}.regionIndirectionRows)",
     solowClusters: "$compute:bioreportr.solow.clusters({self}.solowEPObs, {self}.solowRadius.radius, {self}.solowParams)",
     solowMapLayer: {
         $component: {
@@ -422,7 +397,7 @@ fluid.def("bioreportr.storyPage", {
         }
     },
     toggleFilters: "$method:bioreportr.storyPage.toggleFilters({self})",
-    downloadObs: "$method:bioreportr.storyPage.downloadObs({self}.pkg, {self}.finalFilteredObs)",
+    downloadObs: "$method:bioreportr.storyPage.downloadObs({self}.pkg, {self}.finalFilteredObs, {self}.regionIndirectionRows)",
     recordsExpanded: "$compute:hortis.negate({self}.recordsCollapsed)",
     solowRecordsExpanded: "$compute:hortis.negate({self}.solowRecordsCollapsed)",
     solowRecordsSpecies: "$compute:bioreportr.storyPage.taxonLabel({self}.solowTaxa.selectedTaxon)"

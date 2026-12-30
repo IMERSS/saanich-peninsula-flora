@@ -11,16 +11,16 @@
 // other than the list's is honoured only by the panes named in `openPanes` - the Atlas, where the taxa kept off the list
 // may be mapped and browsed, and Living Data, where they may be curated - every other pane keeping to the list's own,
 // whatever is chosen. The filter is always active, since it is what keeps the records of the taxa kept off the list out
-// of every other pane. A story with no taxa kept off the list, which names no excludedTaxaFile, has no such records,
-// and the filter neither shows nor filters. The statuses chosen are held in the URL as `listing`, e.g.
+// of every other pane. A story whose records have no `checklist` holds none of the taxa kept off the list, and the
+// filter neither shows nor filters. The statuses chosen are held in the URL as `listing`, e.g.
 // "listing:excluded+underReview"
 fluid.def("bioreportr.checklistStatusFilter", {
     $layers: "hortis.obsFilter",
     filterName: "Checklist",
     isActive: true,
     // Whether it is shown on the pane shown - it is applied on every pane, whether shown or not, since it keeps the
-    // records of the taxa kept off the list out of every pane which does not honour them - see filterPanes of the story page
-    shownHere: "$compute:bioreportr.storyPage.filterShown({storyPage}.filterPanes, {self}.filterName, {storyPage}.activePaneKey, {storyPage}.activePane.visibleFilters)",
+    // records of the taxa kept off the list out of every pane which does not honour them - see paneFilters of the story page
+    shownHere: "$compute:bioreportr.storyPage.filterShown({storyPage}.paneFilters, {self}.filterName, {storyPage}.activePaneKey, {storyPage}.activePane.visibleFilters)",
     // The statuses, in their order, each with its label
     statuses: [
         {key: "listed", label: "on the checklist"},

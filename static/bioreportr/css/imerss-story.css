@@ -1388,7 +1388,7 @@ body {
 #imerss-main-filters > .imerss-taxon-attribute-filters {
     display: contents;
 }
-/* A filter not shown on the pane shown, as the story's filterPanes says - see bioreportr.storyPage.hiddenFilterClasses */
+/* A filter not shown on the pane shown, as the story's paneFilters says - see bioreportr.storyPage.hiddenFilterClasses */
 #imerss-main-filters.mxcw-hide-status > .imerss-status-filter,
 #imerss-main-filters.mxcw-hide-checklist > .imerss-checklist-status-filter,
 #imerss-main-filters.mxcw-hide-recorder > .imerss-collector-filter,

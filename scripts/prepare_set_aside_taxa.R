@@ -17,8 +17,9 @@ source("scripts/project.R")
 # summary's taxa, writing the same two files: each taxon with its iNaturalist id, and every taxon of the assignment with
 # its parent. A taxon with an iNaturalist id is looked up by it, with its ancestors, through iNaturalist's API; one
 # without by its name, which must match exactly, the words marking its rank, e.g. "ssp.", left out as iNaturalist leaves
-# them out. The API is asked about once a second, as iNaturalist asks, and each answer is kept in big_data/inat-taxa, so
-# that a run again asks only what it has not asked before. Then run scripts/prepare_set_aside.R. The files are named in
+# them out. The API is asked about once a second, as iNaturalist asks, and each answer is kept in big_data/inat-taxa. A run
+# again asks only about the taxa which the last assignment, setAsideAssignedTaxa, lacks, and keeps the rest as it was - delete
+# that file and the answers to ask about them all afresh. Then run scripts/prepare_set_aside.R. The files are named in
 # bioreportr-prep.yaml.
 # This script is shared between the projects by copyFrameworkOut.sh
 
@@ -103,8 +104,13 @@ taxon_row <- function (taxon) {
          rank = taxon$rank, iNaturalistTaxonImage = photo_of(taxon))
 }
 
+# The taxa of the last assignment, which aren't asked about again
+taxa_file <- file.path("tabular_data", config$setAsideAssignedTaxa)
+known <- if (file.exists(taxa_file)) timedFread(taxa_file, colClasses = "character") else NULL
+
 # The taxa with an iNaturalist id, thirty at a time, each with its ancestors
-ids <- unique(setAside$link_taxon_id[setAside$link_taxon_id != ""])
+ids <- setdiff(setAside$link_taxon_id[setAside$link_taxon_id != ""], known$id)
+message("Asking iNaturalist about ", length(ids), " taxa by their ids")
 batches <- split(ids, ceiling(seq_along(ids) / 30))
 found <- list()
 taxa_rows <- list()
@@ -129,7 +135,7 @@ for (i in seq_len(nrow(by_name))) {
   exact <- Filter(function (taxon) identical(taxon$name, sought), results)
   if (length(exact) == 1) {
     named_ids[i] <- as.character(exact[[1]]$id)
-    if (is.null(found[[named_ids[i]]])) {
+    if (is.null(found[[named_ids[i]]]) && !(named_ids[i] %in% known$id)) {
       # The search gives the taxon's ancestors only by id, so it is asked for again by id
       full <- inat_get(paste0("taxa/", named_ids[i]), key = paste0("ids-", named_ids[i]))[[1]]
       found[[named_ids[i]]] <- full
@@ -144,8 +150,16 @@ message("Assigned ", sum(named_ids != ""), " of the ", nrow(by_name), " taxa wit
 
 assigned <- setAside %>%
   mutate(iNaturalistTaxonId = ifelse(link_taxon_id != "", link_taxon_id, named_ids[match(scientificName, by_name$scientificName)])) %>%
-  mutate(iNaturalistTaxonId = ifelse(!is.na(iNaturalistTaxonId) & iNaturalistTaxonId %in% names(found), iNaturalistTaxonId, ""))
+  mutate(iNaturalistTaxonId = ifelse(!is.na(iNaturalistTaxonId) & iNaturalistTaxonId %in% c(known$id, names(found)), iNaturalistTaxonId, ""))
 message("Assigned ", sum(assigned$iNaturalistTaxonId != ""), " of ", nrow(assigned), " taxa kept off the list")
 timedWrite(assigned, file.path("tabular_data", config$setAsideAssigned))
-timedWrite(bind_rows(taxa_rows) %>% distinct(id, .keep_all = TRUE), file.path("tabular_data", config$setAsideAssignedTaxa))
+# Every taxon assigned with its ancestors, leaving out those of the last assignment which are no longer among them
+taxa <- bind_rows(known, taxa_rows) %>% distinct(id, .keep_all = TRUE)
+lineage <- setdiff(assigned$iNaturalistTaxonId, "")
+repeat {
+  parents <- setdiff(taxa$parentId[taxa$id %in% lineage], c(lineage, NA, ""))
+  if (length(parents) == 0) break
+  lineage <- c(lineage, parents)
+}
+timedWrite(taxa %>% filter(id %in% lineage), taxa_file)
 cat("Next: Rscript scripts/prepare_set_aside.R\n")

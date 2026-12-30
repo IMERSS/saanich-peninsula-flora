@@ -320,7 +320,7 @@ is already state of `bioreportr.storyPage`, already held in the URL by `fluid.ha
 | A named area | `selectedRegion`, filtering by `regionFilter` | `region` | `bioreportr-storyPage.vue`, `bioreportr.regionSelectionFilter` in `static/bioreportr/js/story.js` |
 | A drawn shape | `map.polygonDraw.filterState` | `polygon`, as WKT | `hortis.libreMap.polygonFilter` in `static/vendor/imerss-bioinfo/src/client/js/i6/polygonDraw.js` |
 | A taxon or group | `checklist.search.filterState` | `taxon` | `hortis.taxonSearchFilter` |
-| A recorder, locality, period | `collectorFilter`, `localityFilter`, `timePeriodFilter` | by member name | `hortis-collectorFilter.vue`, `saanich-timePeriodFilter.vue` |
+| A recorder, locality, period | `collectorFilter`, `localityFilter`, `timePeriodFilter` | by member name | `hortis-collectorFilter.vue`, `bioreportr-timePeriodFilter.vue` |
 | A map cell | `map.gridSelector.filterState` | `cell` | `libreMap.js` |
 
 `{storyPage}.filteredObs` is the result of all of them, and `{storyPage}.taxaFromObs` the taxa it holds. A list adds

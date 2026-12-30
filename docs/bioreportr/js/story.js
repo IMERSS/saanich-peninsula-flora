@@ -407,12 +407,41 @@ bioreportr.storyMap.opacityProperty = function (layer) {
 };
 
 /**
+ * Give the regions of records by name, in place of the ids which the data holds, for a download.
+ * @param {Object[]} rows - The records
+ * @param {Object[]} indirectionRows - The rows of the region indirection table. A region which belongs to a group, e.g. its
+ *     category of protected area, has a further row for it, after that of its own name - see scripts/intersectShapes.R
+ * @return {Object[]} Copies of the records, each region field holding the region's name, or as it was if it has none
+ */
+bioreportr.storyPage.withRegionNames = function (rows, indirectionRows) {
+    const namesByField = {};
+    indirectionRows.forEach(({regionField, id, label}) => {
+        const names = namesByField[regionField] ??= new Map();
+        if (!names.has(String(id))) {
+            names.set(String(id), label);
+        }
+    });
+    const fields = Object.entries(namesByField);
+    return rows.map(row => {
+        const togo = {...row};
+        fields.forEach(([field, names]) => {
+            if (field in togo) {
+                togo[field] = names.get(String(togo[field])) ?? togo[field];
+            }
+        });
+        return togo;
+    });
+};
+
+/**
  * Download the observations shown, as CSV.
  * @param {VizPackage} pkg - The data package
  * @param {Selection} selection - The observations shown
+ * @param {Object[]} indirectionRows - The rows of the region indirection table
  */
-bioreportr.storyPage.downloadObs = function (pkg, selection) {
-    hortis.triggerDownload(Papa.unparse(hortis.selectionRows(pkg, selection).map(row => ({...row}))), "text/csv;charset=utf-8;", "observations.csv");
+bioreportr.storyPage.downloadObs = function (pkg, selection, indirectionRows) {
+    const rows = bioreportr.storyPage.withRegionNames(hortis.selectionRows(pkg, selection), indirectionRows);
+    hortis.triggerDownload(Papa.unparse(rows), "text/csv;charset=utf-8;", "observations.csv");
 };
 
 /** Regions **/
@@ -929,10 +958,11 @@ bioreportr.storyPage.recordsLabel = function (rowById, search, status, region, r
  * Download the records of the taxon chosen for the extirpation risk analysis as CSV.
  * @param {TaxonRow|null} taxon - The taxon, or null if none is chosen
  * @param {Object[]} rows - Its records
+ * @param {Object[]} indirectionRows - The rows of the region indirection table
  */
-bioreportr.storyPage.downloadTaxonObs = function (taxon, rows) {
+bioreportr.storyPage.downloadTaxonObs = function (taxon, rows, indirectionRows) {
     if (taxon) {
-        hortis.triggerDownload(Papa.unparse(rows), "text/csv;charset=utf-8;", "records-" + taxon.scientificName.replace(/\W+/g, "-") + ".csv");
+        hortis.triggerDownload(Papa.unparse(bioreportr.storyPage.withRegionNames(rows, indirectionRows)), "text/csv;charset=utf-8;", "records-" + taxon.scientificName.replace(/\W+/g, "-") + ".csv");
     }
 };
 
@@ -1051,6 +1081,14 @@ bioreportr.storyMap.untrackSize = function (observer) {
 };
 
 /**
+ * Whether the records include those of the taxa kept off the checklist, each marked by its `checklist` - see
+ * scripts/prepare_set_aside.R. Records without that column are all of the list's own taxa.
+ * @param {VizPackage} pkg - The data package
+ * @return {Boolean} Whether they do
+ */
+bioreportr.storyPage.hasSetAside = pkg => !!fluid.unwrapProxy(pkg)?.tables.obs.columns.checklist;
+
+/**
  * The predicates of the records of the list's own taxa, for a story which holds the taxa kept off its checklist beside
  * them - see bioreportr.checklistStatusFilter - and none for one which doesn't.
  * @param {Boolean} hasSetAside - Whether the story holds the taxa kept off its checklist
@@ -1108,17 +1146,29 @@ bioreportr.storyPage.bindAutocompleteMenus = function (window) {
 
 /**
  * Whether a filter of the records is shown, and applied, on the pane shown - on any pane showing filters, unless the
- * story's filterPanes names the panes on which it is shown, e.g. {Rank: ["Status"]} for a filter of use only on the
- * atlas. A filter not shown is not applied, so that nothing filters the records which can't be seen to.
- * @param {Object<String, String[]>} filterPanes - The panes on which each filter is shown, by its name
+ * story's paneFilters names those the pane shows, e.g. {Protected: ["Status"]}. A filter not shown is not applied, so that
+ * nothing filters the records which can't be seen to.
+ * @param {Object<String, String[]>} paneFilters - The names of the filters shown on each pane which doesn't show them all, by its key
  * @param {String} filterName - The filter's name
  * @param {String} activePaneKey - The key of the pane shown
  * @param {Boolean} visibleFilters - Whether the pane shows filters at all
  * @return {Boolean} Whether the filter is shown
  */
-bioreportr.storyPage.filterShown = function (filterPanes, filterName, activePaneKey, visibleFilters) {
-    const panes = fluid.unwrapProxy(filterPanes)?.[filterName];
-    return !!visibleFilters && (!panes || panes.includes(activePaneKey));
+bioreportr.storyPage.filterShown = function (paneFilters, filterName, activePaneKey, visibleFilters) {
+    const names = fluid.unwrapProxy(paneFilters)?.[activePaneKey];
+    return !!visibleFilters && (!names || names.includes(filterName));
+};
+
+/**
+ * The period of the records of the list's own taxa, not those of the taxa kept off it.
+ * @param {VizPackage} pkg - The data package
+ * @param {Object[]} listedPredicates - The predicates of those records - see bioreportr.storyPage.listedPredicates
+ * @return {{first: Number, last: Number}} Their first and last years
+ */
+bioreportr.storyPage.recordPeriod = function (pkg, listedPredicates) {
+    const year = {year: "eventDate"};
+    const result = hortis.query(pkg, {from: "obs", where: listedPredicates, measures: {first: {min: year}, last: {max: year}}});
+    return {first: isNaN(result.first) ? Infinity : result.first, last: isNaN(result.last) ? -Infinity : result.last};
 };
 
 // The class of the filter panel hiding each filter which a story may show on some panes only, by the filter's name - the
@@ -1132,14 +1182,13 @@ bioreportr.storyPage.filterHidingClasses = {
 };
 
 /**
- * The classes of the filter panel hiding the filters which the story's filterPanes doesn't show on the pane shown.
- * @param {Object<String, String[]>} filterPanes - The panes on which each filter is shown, by its name
+ * The classes of the filter panel hiding the filters which the story's paneFilters doesn't show on the pane shown.
+ * @param {Object<String, String[]>} paneFilters - The names of the filters shown on each pane which doesn't show them all, by its key
  * @param {String} activePaneKey - The key of the pane shown
  * @return {String} The classes
  */
-bioreportr.storyPage.hiddenFilterClasses = function (filterPanes, activePaneKey) {
-    const panes = fluid.unwrapProxy(filterPanes) || {};
+bioreportr.storyPage.hiddenFilterClasses = function (paneFilters, activePaneKey) {
+    const names = fluid.unwrapProxy(paneFilters)?.[activePaneKey];
     return Object.entries(bioreportr.storyPage.filterHidingClasses)
-        .filter(([name]) => panes[name] && !panes[name].includes(activePaneKey)).map(([, hiding]) => hiding).join(" ");
+        .filter(([name]) => names && !names.includes(name)).map(([, hiding]) => hiding).join(" ");
 };
-

@@ -28,8 +28,8 @@ fluid.def("bioreportr.taxonAttributeFilter", {
     urlKey: "$compute:bioreportr.taxonAttributeFilter.urlKey({self}.record)",
     urlCodec: "hortis.urlCodecs.keys",
     filterState: {},
-    // Shown and applied on the panes the story's filterPanes names for it - see bioreportr.storyPage.filterShown
-    isActive: "$compute:bioreportr.storyPage.filterShown({storyPage}.filterPanes, {self}.filterName, {storyPage}.activePaneKey, {storyPage}.activePane.visibleFilters)",
+    // Shown and applied on the panes the story's paneFilters names for it - see bioreportr.storyPage.filterShown
+    isActive: "$compute:bioreportr.storyPage.filterShown({storyPage}.paneFilters, {self}.filterName, {storyPage}.activePaneKey, {storyPage}.activePane.visibleFilters)",
     // The values to which the pane shown fixes the filter, if any
     fixed: "$compute:bioreportr.taxonAttributeFilter.fixed({self}.record, {storyPage}.activePaneKey)",
     chosen: "$compute:bioreportr.taxonAttributeFilter.chosen({self}.filterState, {self}.fixed)",

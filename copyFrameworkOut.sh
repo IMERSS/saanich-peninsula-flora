@@ -63,7 +63,10 @@ FILES=(
     static/bioreportr/sfc/bioreportr-solowTaxonInfo.vue
     static/bioreportr/sfc/bioreportr-statusFilter.vue
     static/bioreportr/sfc/bioreportr-checklistStatusFilter.vue
+    # The filters of the records shown above every checklist, the same in each story
+    static/bioreportr/sfc/bioreportr-recordFilters.vue
     static/bioreportr/sfc/bioreportr-taxonAttributeFilter.vue
+    static/bioreportr/sfc/bioreportr-timePeriodFilter.vue
     static/bioreportr/sfc/bioreportr-storyMap.vue
     static/bioreportr/sfc/bioreportr-storyPage.vue
     static/bioreportr/sfc/bioreportr-storyPane.vue
@@ -166,6 +169,8 @@ FILES=(
     scripts/prepare_rediscovered.R
     # The reporting status of each taxon, assigned afresh from its records
     scripts/assign_reporting_status.R
+    # The columns and terms of the common review key and working list which each project's workflow writes, and their checks
+    scripts/review_key.R
 
     # Lint configuration
     .eslintrc.json

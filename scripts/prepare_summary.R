@@ -8,7 +8,8 @@ source("scripts/project.R")
 
 # Merge together the two summaries, reduce columns ready for assignment
 
-rawList <- timedFread(file.path("tabular_data", config$list))
+# The list's taxa which are still on the checklist - see checklist_rows in scripts/utils.R
+rawList <- checklist_rows(timedFread(file.path("tabular_data", config$list)))
 reducedList <- rawList %>% select(c("taxon_name", "link_name", "link_taxon_id", "taxon_rank", "infrataxon_status",
                                     "provenance_status", "provincial_concern", "introduction_status", "occurrence_status", "solow_EP"))
 

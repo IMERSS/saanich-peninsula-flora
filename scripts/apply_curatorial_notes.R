@@ -14,8 +14,10 @@ source("scripts/project.R")
 #   taxon_name   - the taxon's name as the working list spells it (its nameColumn in scripts/project.R)
 #   verdict      - one of the verdicts below
 #   is_doubtful, is_persisting_or_waif, is_planted - "yes" for each flag the verdict raises, as project$curation$flags names them
-#   comment      - the curator's note, verbatim
-#   reviewed_by  - the curator's initials, as project$curation$reviewers names them
+#   comment      - the curator's note, verbatim - blank for a verdict which only carries out what the reviewers found, whose
+#                  reasons are in the working list already
+#   reviewed_by  - the curator's initials, as project$curation$reviewers names them, or those of each who reached the verdict,
+#                  e.g. "TL, AM"
 # Each verdict is recorded on the taxon's row of the working list:
 #   include                  - review_status "complete", its flags cleared, so that it is carried to the checklist
 #   exclude, exclude for now,
@@ -81,9 +83,10 @@ for (notes_file in config$curatorialNotes) {
   for (i in seq_len(nrow(notes))) {
     note <- notes[i, ]
     row <- which(working[[name_column]] == note$taxon_name)
-    initials <- str_trim(note$reviewed_by)
-    if (!(initials %in% names(settings$reviewers))) {
-      stop("The reviewer ", initials, " of ", notes_file, " is not among project$curation$reviewers in scripts/project.R")
+    initials <- str_trim(str_split(note$reviewed_by, ",")[[1]])
+    unnamed <- setdiff(initials, names(settings$reviewers))
+    if (length(unnamed)) {
+      stop("The reviewer ", paste(unnamed, collapse = ", "), " of ", notes_file, " is not among project$curation$reviewers in scripts/project.R")
     }
     if (note$verdict == "include") {
       working$review_status[row] <- "complete"
@@ -96,8 +99,10 @@ for (notes_file in config$curatorialNotes) {
         if (!blank(note[[flag]]) && note[[flag]] == "yes") working[[flag]][row] <- "yes"
       }
     }
-    working$critical_comments[row] <- append_clause(working$critical_comments[row],
-                                                    paste0(str_trim(note$comment), " (", initials, ")"))
+    if (!blank(note$comment)) {
+      working$critical_comments[row] <- append_clause(working$critical_comments[row],
+                                                      paste0(str_trim(note$comment), " (", paste(initials, collapse = ", "), ")"))
+    }
     working$reviewed_by[row] <- vapply(working$reviewed_by[row], add_initials, character(1), initials = initials)
     applied[[length(applied) + 1]] <- tibble(taxon_name = note$taxon_name, verdict = note$verdict, file = notes_file)
   }

@@ -55,7 +55,12 @@ project <- list(
       IC = "Ian Cruickshank",
       KM = "Kristen Miskelly",
       AJW = "Alexander J. Wright",
-      PD = "Peter Dunwiddie"
+      AW = "Alexander J. Wright",
+      PD = "Peter Dunwiddie",
+      HR = "Hans Roemer",
+      MD = "Marta Donovan",
+      # Known by these initials alone, by which their notes are cited until they are given their name
+      AM = "AM"
     ),
     # An automatic review, credited to its reviewer by name as their own reviews are
     automatic = c("Automatic (EM)" = "EM"),
