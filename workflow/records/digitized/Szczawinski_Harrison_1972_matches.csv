@@ -1,0 +1,29 @@
+entry,taxon_name,also,reason
+37,Alisma triviale,"",The transcription has no account of the entry; original_comment does
+43,Triglochin maritima,"",The accounts differ by a word
+61,Juncus effusus ssp. effusus,Juncus effusus ssp. pacificus,"One entry, whose account is given to both subspecies"
+74,Carex canescens ssp. canescens,"",The accounts are the same but for the synonyms at the end; the published name is not in the taxon's
+128,Agrostis microphylla,"","original_comment holds the account of this entry, which it unites with A. microphylla"
+129,Agrostis microphylla,"","The entry of that name, whose own account original_comment does not hold"
+149,Bromus sitchensis complex,"",The third of the accounts held by the taxon
+154,Bromus hordeaceus,Bromus hordeaceus ssp. hordeaceus,"One entry, whose account is given to the species and its subspecies"
+181,Elymus hirsutus,"",The transcription has no account of the entry; original_comment does
+185,Vulpia myuros,"",One of the two accounts held by the taxon
+192,Festuca subulata,"",Three entries share the same words; matched by name
+193,Festuca subuliflora,"",Three entries share the same words; matched by name
+241,Achnatherum nelsonii ssp. nelsonii,Achnatherum nelsonii; Achnatherum nelsonii ssp. dorei,"One entry, whose account is given to the species and its subspecies"
+449,Boechera pendulocarpa,"",Entries share the same words; the only one of Arabis among them
+531,Potentilla anserina ssp. pacifica,"",One of the two accounts held by the taxon
+555,Poteridium annuum,"",One of the two accounts held by the taxon
+557,Sorbus sitchensis,"",The transcription has no account of the entry; original_comment does
+569,Acmispon parviflorus,Acmispon micranthus,"One entry, whose account is given to two names"
+578,Lupinus bicolor,"",One of the two accounts held by the taxon
+738,Pyrola chlorantha,"",The same account; the published name is a synonym
+771,Leptosiphon bicolor,"",The transcription has no account of the entry; original_comment does
+784,Amsinckia lycopsoides,"",The transcription has no account of the entry; original_comment does
+854,Castilleja victoriae,Castilleja ambigua var. ambigua,"One entry, whose account is given to two taxa, of which C. victoriae is on the checklist"
+855,Castilleja exserta var. exserta,"",The same account; the published name is a synonym
+871,Aphyllon purpureum,"","The taxon holds the account twice, the first naming other hosts; the second is that of the transcription"
+927,Sericocarpus rigidus,"",The accounts differ by a letter
+979,Hieracium umbellatum ssp. umbellatum,"",One of the two accounts held by the taxon
+1002,Psilocarphus oregonus,"","The same account, the name differing by a letter"

@@ -1,0 +1,2 @@
+source,file,rowsRead,rowsLeftOut,reasonLeftOut,identicalRowsMerged,recordsWritten,vascularPlants,madeFrom,replaces
+Szczawinski_Harrison_1972,Szczawinski_Harrison_1972_DwC.csv,1032,0,"",0,1032,1032,Saanich_Tracheophyta_working-list_2026-08-20-curated.csv; raw/Copy_of_OldSaanichFlora.csv,""

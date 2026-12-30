@@ -1,0 +1,54 @@
+entry,scientificName,taxonID,taxonRank,family,reason
+38,Sagittaria cuneata,78925,species,Alismataceae,The name printed is current
+72,Carex aquatilis,76013,species,Cyperaceae,The name printed is current; the working list has only var. dives for the flora's C. sitchensis
+124,Podagrostis aequivalvis,1632128,species,Poaceae,Synonym in iNaturalist
+131,Polypogon viridis,64144,species,Poaceae,Synonym in iNaturalist
+139,Alopecurus myosuroides,"","","",In the working list
+151,Bromus erectus,"","","",In the working list
+178,Distichlis spicata,"","","",Synonym of a subspecies of the working list's taxon in iNaturalist
+213,Mibora minima,165369,species,Poaceae,The name printed is current
+221,Poa secunda,57198,species,Poaceae,Synonym in iNaturalist
+229,Poa secunda ssp. secunda,"","","",Synonym in iNaturalist of the working list's taxon
+230,Poa secunda ssp. scabrella,"","","",Synonym in iNaturalist of the working list's taxon
+238,Torreyochloa pallida var. pauciflora,"","","",Synonym in iNaturalist of the working list's taxon
+277,Toxicoscordion venenosum var. venenosum,"","","","Zigadenus venenosus, misspelled; the working list's taxon"
+298,Populus alba,"","","",In the working list
+312,Corylus cornuta ssp. californica,"","","",In the working list
+316,Comandra umbellata ssp. californica,"","","",The working list's taxon of the species; the account names var. californica
+340,Blitum capitatum,895061,species,Amaranthaceae,Synonym in iNaturalist
+343,Oxybasis rubra var. humilis,"","","",The working list's taxon of the species; the account gives var. humile as a synonym
+344,Oxybasis urbica,896906,species,Amaranthaceae,Synonym in iNaturalist
+346,Suaeda maritima,169432,species,Amaranthaceae,The name printed is current
+361,Agrostemma githago,75310,species,Caryophyllaceae,The name printed is current
+367,Cerastium arvense ssp. strictum,"","","",The working list's taxon of the species
+415,Delphinium menziesii var. menziesii,"","","",The working list's taxon of the species; the account names the variety
+417,Nigella damascena,"","","",In the working list
+425,Ranunculus occidentalis var. occidentalis,"","","",The working list's taxon of the species
+453,Brassica rapa,"","","",Synonym in iNaturalist of the working list's taxon
+471,Matthiola incana,"","","",In the working list
+516,Amelanchier alnifolia var. semiintegrifolia,"","","",The working list's taxon of the species
+579,Lupinus microcarpus,57069,species,Fabaceae,"The species, as printed; the account names var. scopulorum, which the working list doesn't have"
+594,Trifolium fucatum,53901,species,Fabaceae,The name printed is current
+619,Erodium moschatum,"","","",In the working list
+622,Geranium columbinum,"","","","G. columbinum, misspelled; in the working list"
+634,Euphorbia marginata,120507,species,Euphorbiaceae,The name printed is current
+639,Limnanthes douglasii,"","","",In the working list
+672,Elaeagnus multiflora,162213,species,Elaeagnaceae,The name printed is current
+688,Hippuris tetraphylla,163815,species,Plantaginaceae,The name printed is current
+693,Carum carvi,"","","",In the working list
+703,Lomatium macrocarpum,56826,species,Apiaceae,The name printed is current
+709,Pastinaca sativa,"","","",In the working list
+711,Perideridia oregana,78438,species,Apiaceae,The name printed is current
+716,Scandix pecten-veneris,"","","",In the working list
+825,Nicandra physalodes,"","","",In the working list
+826,Salpichroa origanifolia,78954,species,Solanaceae,Synonym in iNaturalist
+861,Veronica beccabunga var. americana,"","","",The working list gives the printed name as a synonym of its taxon
+870,Aphyllon californicum,802458,species,Orobanchaceae,"The species only: iNaturalist gives the name to ssp. grayanum, the working list has only ssp. californicum"
+886,Linnaea borealis ssp. longiflora,"","","",The working list's taxon of the species; the account names var. longiflora
+892,Sambucus racemosa var. arborescens,"","","",The working list's taxon of the species
+909,Ambrosia trifida,53034,species,Asteraceae,The name printed is current
+923,Artemisia canadensis,1677723,species,Asteraceae,The name printed is current; its account refers the plant to A. campestris ssp. pacifica
+944,Centaurea stoebe ssp. australis,"","","",Synonym in iNaturalist of the working list's taxon
+956,Crepis biennis,161116,species,Asteraceae,The name printed is current
+961,Crepis tectorum,76480,species,Asteraceae,The name printed is current
+1000,Petasites frigidus var. palmatus,"","","",The working list's taxon of the species; the account names the variety

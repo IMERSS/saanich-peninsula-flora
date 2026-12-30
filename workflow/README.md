@@ -21,7 +21,35 @@ Rscript workflow/run_workflow.R
 | `working_list/Saanich_Tracheophyta_working_list.csv` | Written by the workflow: every name, its decision, and where it goes. **The site takes from it which taxa are on the checklist, excluded or under review** |
 | `working_list/Saanich_Tracheophyta_unreviewed_names.csv` | Written by the workflow: the names never reviewed, each described by its records |
 
+| `scripts/digitize_Szczawinski_Harrison_1972.R` | Run separately: writes the Darwin Core dataset of the flora of 1972 - see below |
+| `records/raw/` | The sources as received |
+| `records/digitized/DarwinCore/` | The records of each digitized source, as Darwin Core, in the format of Galiano Island's workflow |
+| `records/digitized/DarwinCore_sources.csv` | Written by the workflow: what each of those was made from, and how many rows were read and left out |
+| `records/digitized/source_name_corrections.csv` | Kept by hand: the faults of scanning in a transcription, by its entry, and what was printed |
+
 No file written by the workflow is to be edited by hand.
+
+## The flora of 1972
+
+`records/digitized/DarwinCore/Szczawinski_Harrison_1972_DwC.csv` holds Szczawinski & Harrison's *Flora of the Saanich Peninsula*, one
+record for each of its 1,032 entries:
+
+- 979 are identified by `original_comment` of the working list, which holds the published accounts, as a member of the working group
+  assigned them on revisiting every annotation. Harvey Janszen's annotations, which update them, are not used.
+- The other 53 are in the transcription of 2019, `records/raw/Copy_of_OldSaanichFlora.csv`, but not in `original_comment`. Their
+  `identificationRemarks` say so. `records/digitized/Szczawinski_Harrison_1972_added.csv`, kept by hand, gives the current name of each,
+  from the working list or iNaturalist's taxonomy, and the reason for it.
+- `occurrenceRemarks` is the published account and nothing else. Where a taxon unites several entries, or `original_comment` is cut
+  short, the text is that of the transcription.
+- `verbatimIdentification` is the name printed, from that transcription, with its asterisk if the flora marks the plant as introduced;
+  `scientificName` is the present name for it, and `taxonID` the iNaturalist id which the site uses. The transcription lacks a page of the Cruciferae, *Camelina* to *Draba*,
+  so its 15 entries have no printed name.
+- `catalogNumber` ends in the entry's number in the transcription; those 15 follow its last.
+- `records/digitized/Szczawinski_Harrison_1972_matches.csv`, kept by hand, matches the entries which can't be matched by their account.
+
+An entry reports what the flora lists, not always what its authors saw: many accounts end "specimen not examined". Libraries date the
+flora to 1972 or 1973; the project cites it as 1972. The account of *Festuca myuros* cites a collection of 1974, later than either, so its
+year is to be checked against the book.
 
 ## Changing a decision
 
@@ -43,7 +71,7 @@ follow. Prepare the site's data again with these scripts of `scripts/`, in order
 ## What is not yet joined to it
 
 - **The records are still gathered and their names normalized by `checklist-catalogue-alignment-workflow`**, whose ultimate list and
-  working list are the input here. The site still takes from them what describes a taxon: its statuses, synonyms and the
+  working list are the input here. The site's records don't yet include those of `records/digitized/DarwinCore/`. The site still takes from them what describes a taxon: its statuses, synonyms and the
   naturalists' accounts of it.
 - The records annotated, e.g. as planted, are read from the site's data. They bear on single records, not on what is on the checklist.
 - The counts of sources, cultivated records and records set aside are blank, since that workflow doesn't keep them.
