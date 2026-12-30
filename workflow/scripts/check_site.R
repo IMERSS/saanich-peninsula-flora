@@ -10,7 +10,7 @@ source("scripts/review_key.R")
 # Run from the project's root: Rscript workflow/scripts/check_site.R
 
 working <- check_working_list(read_text(config$commonWorkingList))
-summary <- read_text(project$summaryFile)
+summary <- read_summary(colClasses = "character")
 excluded <- read_text(file.path("tabular_data", config$excludedTaxa))
 
 agree <- function (what, now, site) {

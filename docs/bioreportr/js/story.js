@@ -924,6 +924,31 @@ bioreportr.storyPage.taxonLabel = function (taxon) {
     return taxon ? "— " + (taxon.scientificName || hortis.rowToScientific(taxon)) : "";
 };
 
+/**
+ * Offer the taxa matching a search - those found by the name shown for them, then those found by the name their project's
+ * checklist gives them, where that differs, see checklistName in scripts/assign_accepted_names.R.
+ * @param {TaxonRow[]} rows - The taxa searched
+ * @param {String} query - The text typed
+ * @param {Function} callback - Called with the taxa found
+ * @param {Number} maxSuggestions - The most taxa to offer
+ */
+bioreportr.searchTaxa = function (rows, query, callback, maxSuggestions) {
+    const lowerQuery = query.toLowerCase();
+    const matches = text => (text || "").toLowerCase().includes(lowerQuery);
+    const found = rows.filter(row => matches(hortis.autocompleteInputForTaxonRow(row)));
+    const listed = rows.filter(row => matches(row.checklistName) && !found.includes(row));
+    callback([...found, ...listed].slice(0, maxSuggestions));
+};
+
+/**
+ * A suggestion of a search, giving the name of the project's checklist too where it differs from that shown.
+ * @param {TaxonRow} row - The taxon
+ * @return {String} The suggestion
+ */
+bioreportr.taxonSuggestion = function (row) {
+    return hortis.autocompleteSuggestionForTaxonRow(row) + (row?.checklistName ? ` – listed as ${row.checklistName}` : "");
+};
+
 // Status belongs to a species rather than to any one of its records, whatever its date
 bioreportr.statusRecordLabels = {confirmed: "confirmed species", unconfirmed: "historical species", new: "newly reported species"};
 

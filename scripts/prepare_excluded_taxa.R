@@ -92,7 +92,7 @@ unlisted <- if (!is.null(common)) {
 } else if (!is.null(config$penultimateCatalogue)) {
   # The taxa the site already knows by id, including the parents of the list's infrataxa - the summary's own, not those which
   # scripts/prepare_set_aside.R adds to it, the taxa kept off the list
-  summaryTaxa <- timedFread(project$summaryFile)
+  summaryTaxa <- read_summary()
   if ("set_aside_added" %in% names(summaryTaxa)) {
     summaryTaxa <- summaryTaxa %>% filter(!(set_aside_added %in% c(TRUE, "TRUE")))
   }

@@ -193,6 +193,7 @@ fluid.def("bioreportr.storyPage", {
                 $component: {
                     rows: `$compute:bioreportr.checklistStatusFilter.searchRows({checklist}.idToEntry, {storyPage}.taxa.allRows,
                         {storyPage}.activePaneKey, {storyPage}.checklistStatusFilter.curationPane)`,
+                    queryAutocomplete: "$method:bioreportr.searchTaxa({self}.rows, {0}:query, {1}:callback, {self}.maxSuggestions)",
                     renderSuggestion: "bioreportr.checklistStatusFilter.suggestion"
                 }
             }

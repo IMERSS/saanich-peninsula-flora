@@ -37,7 +37,7 @@ clean <- function (x) {
 
 # What an earlier run added is removed - the rows it added, marked set_aside_added, and its marks on the rows which were
 # there before - so that the step may be run again
-summary <- timedFread(project$summaryFile)
+summary <- read_summary()
 if ("set_aside_added" %in% names(summary)) {
   summary <- summary %>% filter(!(set_aside_added %in% c(TRUE, "TRUE")))
 }
@@ -177,5 +177,5 @@ summaryOut <- summaryOut %>%
          variety = ifelse(restored & rank == "variety" & coalesce(variety, "") == "", iNaturalistTaxonName, variety)) %>%
   select(-restored)
 message("Restored to the checklist: ", paste(summaryOut$scientificName[summaryOut$id %in% restored_ids], collapse = ", "))
-timedWrite(summaryOut, project$summaryFile)
+write_summary(summaryOut)
 cat("Next: Rscript scripts/assign_reporting_status.R, then scripts/intersectShapes.R, then the build - R/build.R packs the records and taxa\n")

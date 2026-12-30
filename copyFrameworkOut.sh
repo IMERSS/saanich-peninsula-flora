@@ -158,8 +158,15 @@ FILES=(
     scripts/prepare_curation_history.R
     scripts/curation_notes.R
     scripts/prepare_excluded_taxa.R
-    # The conservation status of each taxon of the summary, from the BC CDC's rankings, as the Howe Sound synthesis assigns it
+    # The common curatorial rules, which each project's workflow and the preparation of its site share, and the document of them
+    notes/curatorial-rules.md
+    scripts/curatorial_rules.R
+    # The conservation status and origin of each taxon of the summary, from the BC CDC's rankings
     scripts/assign_conservation_status.R
+    # The name of each taxon accepted by all the projects, with the ids corrected and the taxa still in question
+    scripts/assign_accepted_names.R
+    scripts/taxon_id_corrections.csv
+    scripts/taxon_questions.csv
     # The taxa kept off the checklist, and their records, brought into the story's data for the Atlas and Living Data
     scripts/prepare_set_aside_taxa.R
     scripts/prepare_set_aside.R

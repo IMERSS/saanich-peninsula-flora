@@ -4,6 +4,7 @@ library(stringr)
 source("scripts/utils.R")
 source("scripts/project.R")
 source("scripts/review_key.R")
+source("scripts/curatorial_rules.R")
 
 # Pool the decisions and notes of the curators of the Saanich Peninsula's vascular plants into one common review key, one row
 # for each - see scripts/review_key.R for its columns. None of the files it is made from is changed, and a decision is to be
@@ -21,6 +22,9 @@ source("scripts/review_key.R")
 #                      which follows from the site's data, and bears on single records alone, never on what is on the checklist
 #   taxon-swaps.csv    the names given to iNaturalist's taxonomy in place of the checklist's - notes, since each taxon keeps its name
 #   static/curation    the community's notes
+# A name which E-Flora BC lists as not established in the province, in workflow/keys/BC_non_established_plants.csv, is a question for the
+# reviewers unless a verdict has answered it: a taxon of the checklist stays there until it is. Give the reviewers' reason for
+# keeping one in the column Kept.On.Checklist of that file, and it isn't asked again
 # Writes workflow/keys/common_review_key.csv. Run from the project's root, by workflow/run_workflow.R
 
 settings <- project$curation
@@ -93,17 +97,24 @@ for (file in config$curatorialNotes) {
 verdicts <- bind_rows(verdicts) %>% group_by(name) %>%
   mutate(status = ifelse(action != "note" & row_number() < max(c(0, which(action != "note"))), "superseded", "standing")) %>% ungroup()
 settled <- verdicts$name[verdicts$action != "note"]
+# The question which E-Flora BC's list raises of each name accepted or undecided, after any it has already
+ask_if_established <- function (rows) {
+  listed <- ifelse(rows$action %in% c("accept", "undecided"), not_established_in_bc("workflow/keys/BC_non_established_plants.csv", rows$name), "")
+  rows %>% mutate(question = case_when(listed == "" ~ question, action == "undecided" ~ paste0(question, " ", listed, "."),
+                                       TRUE ~ str_remove(paste0(question, "; ", listed, ": keep it on the checklist, or exclude it?"), "^; ")),
+                  status = ifelse(listed == "", status, "open"))
+}
 supersede <- function (rows) {
   rows %>% mutate(superseded = name %in% settled, status = ifelse(superseded, "superseded", status),
                   question = ifelse(superseded, "", question)) %>% select(-superseded)
 }
-from_checklist <- supersede(from_checklist)
-from_review <- supersede(from_review)
+from_checklist <- supersede(ask_if_established(from_checklist))
+from_review <- supersede(ask_if_established(from_review))
 
 # The names which were never reviewed
 from_catalogue <- unreviewed %>% transmute(name = scientificName, taxonID = id, action = "undecided", step = "consolidation", status = "open",
   question = paste0("never reviewed (", n_records, ifelse(n_records == "1", " record", " records"), "): accept, exclude, or another name?"),
-  keptIn = config$penultimateCatalogue)
+  keptIn = config$penultimateCatalogue) %>% ask_if_established()
 
 # The other names under which each taxon was reported. One which has a row of its own is left to the decision on that
 named <- bind_rows(checklist["taxon_name"] %>% mutate(reported = checklist$verbatim_taxon_name),

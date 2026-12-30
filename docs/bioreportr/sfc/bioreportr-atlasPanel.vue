@@ -387,8 +387,7 @@ bioreportr.inatSpecies.atlasRow = function (rowById, taxon) {
         return rowById[taxon.id];
     }
     const named = Object.values(rowById).filter(row => {
-        const scientific = row.scientificName || "";
-        return scientific === taxon.name || scientific.startsWith(taxon.name + " ");
+        return [row.scientificName, row.checklistName].some(name => name && (name === taxon.name || name.startsWith(taxon.name + " ")));
     });
     return named.find(row => row.inSummary) || named[0];
 };
@@ -663,6 +662,7 @@ bioreportr.atlas.panelMarkup = function (taxon, records, historyById, sources, b
     <div class="mxcw-taxon-name">${hortis.dataTable.encode((taxon.scientificName || taxon.iNaturalistTaxonName) + (taxon.commonName ? ` (${taxon.commonName})` : ""))}</div>
     <div class="mxcw-atlas-facts">
       <dl class="mxcw-taxon-fields">
+        ${bioreportr.atlas.field("Listed as", taxon.checklistName)}
         <dt>Date first seen:</dt> <dd>${bioreportr.eventDay(records[0].eventDate)}</dd>
         <dt>Date last seen:</dt> <dd>${bioreportr.eventDay(fluid.peek(records).eventDate)}</dd>
         <dt>Total records:</dt> <dd>${bioreportr.formatCount(records.length)}</dd>

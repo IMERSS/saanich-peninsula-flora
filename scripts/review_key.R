@@ -35,8 +35,11 @@ review_key_record_actions <- c("rename", "reject", "planted", "not planted", "mo
 # Where the working list sends a name of each decision
 working_list_goes_to <- c("accepted" = "checklist", "rejected" = "excluded", "not established" = "excluded",
                           "undecided" = "under review", "held at species" = "records only", "above species" = "records only")
-# The columns of the working list, as every project's has them. A project leaves blank any it doesn't know
+# The columns of the working list, as every project's has them. A project leaves blank any it doesn't know. Those which weigh the
+# evidence for a name - confidence, regionally_confirmed and to_review - are Emma Menchions', from
+# checklist-catalogue-alignment-workflow, and are filled in by weigh_evidence in scripts/curatorial_rules.R
 working_list_columns <- c("Taxon", "ID", "verbatim_taxon_name", "common_name", "family", "introduction_status", "confidence",
+                          "regionally_confirmed", "to_review",
                           "n_total", "n_research_grade", "n_specimens", "n_sources", "first_record_date", "last_record_date",
                           "is_doubtful", "is_persisting_or_waif", "is_planted", "review_status", "decision", "goes_to", "reason",
                           "decided_by", "decided_on", "question", "Notes", "n_cultivated", "n_set_aside", "record_decisions")

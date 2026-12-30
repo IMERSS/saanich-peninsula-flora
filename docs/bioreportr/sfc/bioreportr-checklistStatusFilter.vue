@@ -148,7 +148,7 @@ bioreportr.checklistStatusFilter.searchRows = function (idToEntry, taxaRows, act
  */
 bioreportr.checklistStatusFilter.suggestion = function (row) {
     const label = bioreportr.checklistStatusFilter.suggestionLabels[row?.checklist_status];
-    return hortis.autocompleteSuggestionForTaxonRow(row) + (label ? ` (${label})` : "");
+    return bioreportr.taxonSuggestion(row) + (label ? ` (${label})` : "");
 };
 
 /**

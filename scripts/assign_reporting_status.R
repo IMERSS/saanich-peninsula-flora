@@ -25,7 +25,7 @@ source("scripts/project.R")
 
 recent_year <- yaml::read_yaml("bioreportr.yaml")$settings$recentYear %||% 2000
 
-summary <- timedFread(project$summaryFile)
+summary <- read_summary()
 records <- readr::read_csv(project$obsFile, col_types = readr::cols(.default = readr::col_character()), na = character(),
                            progress = FALSE)
 # The period of the EP - from the earliest dated record of the catalogue to the latest, those set aside included
@@ -80,4 +80,4 @@ if ("solow_EP" %in% names(out)) {
 }
 out <- out %>% select(-listed)
 
-timedWrite(out, project$summaryFile)
+write_summary(out)

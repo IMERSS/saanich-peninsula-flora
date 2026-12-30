@@ -275,6 +275,43 @@ working_list_restored <- function () {
   setdiff(working[[name]][carried], listed[[name]])
 }
 
+# The summary of the project's taxa, each under the name which its own checklist gives it, by which its lists, records and keys are
+# joined to it. Once scripts/assign_accepted_names.R has run, the file has each under the name accepted by all the
+# projects, as the site shows it, and that of the checklist as checklistName: here the two are exchanged, the accepted name
+# becoming acceptedName, in the same place, until write_summary puts them back. So the scripts which prepare the summary may be
+# run again in any order
+read_summary <- function (file = project$summaryFile, ...) {
+  summary <- timedFread(file, ...)
+  if ("checklistName" %in% names(summary)) {
+    accepted <- summary$scientificName
+    own <- !is.na(summary$checklistName) & summary$checklistName != ""
+    summary$scientificName <- ifelse(own, summary$checklistName, accepted)
+    names(summary)[names(summary) == "checklistName"] <- "acceptedName"
+    summary$acceptedName <- ifelse(own, accepted, "")
+  }
+  summary
+}
+
+write_summary <- function (summary, file = project$summaryFile) {
+  if ("acceptedName" %in% names(summary)) {
+    own <- summary$scientificName
+    given <- !is.na(summary$acceptedName) & summary$acceptedName != ""
+    summary$scientificName <- ifelse(given, summary$acceptedName, own)
+    names(summary)[names(summary) == "acceptedName"] <- "checklistName"
+    summary$checklistName <- ifelse(given, own, "")
+  }
+  timedWrite(summary, file)
+}
+
+# Replace the value of one field of each line of a CSV file as written, any quoted field before it being taken whole. The value
+# replaced is itself unquoted
+set_field <- function (line, column, value) {
+  pattern <- paste0("^((?:\"(?:[^\"]|\"\")*\"|[^,]*),){", column - 1, "}")
+  prefix <- str_extract(line, pattern)
+  rest <- substr(line, nchar(prefix) + 1, nchar(line))
+  paste0(prefix, str_replace(rest, "^[^,]*", value))
+}
+
 # The species of a name - its first two words, or three for a hybrid written "Genus × epithet"
 species_of <- function (name) {
   stringr::str_extract(name, "^\\S+ (× )?\\S+")
@@ -306,6 +343,8 @@ unlisted_names <- function (catalogue, workingList, rawList, known_ids) {
       family = first(na.omit(family[family != ""])),
       n_records = n(),
       n_research_grade = sum(quality_grade == "research", na.rm = TRUE),
+      n_specimens = sum(basisOfRecord == "PreservedSpecimen", na.rm = TRUE),
+      n_need_id = sum(quality_grade %in% c("needs_id", "casual")),
       first_record_date = suppressWarnings(min(date, na.rm = TRUE)),
       last_record_date = suppressWarnings(max(date, na.rm = TRUE)),
       .groups = "drop"

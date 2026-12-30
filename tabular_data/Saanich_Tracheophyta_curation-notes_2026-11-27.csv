@@ -224,7 +224,7 @@ id,scientificName,seq,author,attribution,kind,date,verdict,comment
 204175,Lysimachia maritima,1,Terry Ludwar,signed,gloss,"","",Note: MSU = Herbarium - Moscow State University.
 51809,Lysimachia nummularia,1,Terry Ludwar,signed,gloss,"","",Note: FSP = Flora of the Saanich Peninsula A.F. Szczawinski and A.S. Harrison 1972
 56971,Madia exigua,1,Terry Ludwar,signed,assessment,"","",RBCM V185021 A.&O. Ceska Spectacle Lake 1976.
-360186,Mentha piperita,1,Emma Menchions,signed,assessment,"","","Garden escapee, recent convincing obs on iNat"
+181525,Mentha piperita,1,Emma Menchions,signed,assessment,"","","Garden escapee, recent convincing obs on iNat"
 57116,Mentha pulegium,1,Reviewers,none,assessment,"","","Unsure whether planted, waif, or established"
 78016,Menyanthes trifoliata,1,Terry Ludwar,signed,gloss,"","",Note:  LEA = Herbarium University of Lethbridge
 59986,Monotropa hypopitys,1,Emma Menchions,signed,assessment,"","",iNat obs is convincing https://www.inaturalist.org/observations/49045624
@@ -479,7 +479,7 @@ id,scientificName,seq,author,attribution,kind,date,verdict,comment
 78027,Micranthes integrifolia,1,Terry Ludwar,inferred,assessment,"","","Note: CMN = Canadian Museum of Nature, Ottawa; HOLOTYPE"
 357949,Micranthes rufidula,1,Terry Ludwar,inferred,assessment,"","","Note: CMN = Canadian Museum of Nature, Ottawa; HOLOTYPE"
 60977,Microseris bigelovii,1,Terry Ludwar,inferred,assessment,"","","Note: CM = (Herbarium) Carnegie Museum of Natural History; Pittsburgh, Pennsylvania"
-237322,Montia parvifolia var. flagellaris,1,Terry Ludwar,signed,assessment,"","",Note: I changed M. parvifolia to M. parvifolia var. flagellaris.
+78123,Montia parvifolia var. flagellaris,1,Terry Ludwar,signed,assessment,"","",Note: I changed M. parvifolia to M. parvifolia var. flagellaris.
 68846,Muscari neglectum,1,Terry Ludwar,signed,assessment,"","","E.R. Manton Uplands Park 2012. F. Lomer Saanich, Flower Island 2012. H. Roemer Victoria 2019."
 48543,Mycelis muralis,1,Terry Ludwar,signed,assessment,"","",UBC 11044 J.W. Eastham Shawnigan 1938. Note: Synonym Lactuca muralis used in UBC database.
 70265,Myosotis discolor,1,Terry Ludwar,signed,assessment,"","","RBCM V004165 J.R. Anderson 1901-06-01 precedes RBCM V004153 J.M. Macoun Saanich, Roberts Bay 1913. DELETE Macoun entry."

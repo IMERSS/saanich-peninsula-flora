@@ -11,7 +11,7 @@ ac933d3fdd,Abutilon theophrasti,"","","",note,"","Growing on disturbed roadside 
 7525105c9b,Acer buergerianum,337792,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 cb3f039da4,Acer campestre,56193,"","",planted,"",planted,"","",Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 b4409e68c8,Acer circinatum,48258,"","",planted,"",planted,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-75c73ab3cf,Acer ginnala,123638,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+75c73ab3cf,Acer ginnala,123638,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 872fb29092,Acer glabrum var. douglasii,181694; 63078,"","",accept,"","","","",Hans Roemer | Terry Ludwar | Andrew Simon | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 254d6766d0,Acer heldreichii,469023,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 968fb2b4ef,Acer hyrcanum,515965,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
@@ -23,7 +23,7 @@ a7aea1a357,Acer japonicum,63510,"","",undecided,"","","","","","",consolidation,
 4f0808e330,Acer platanoides,"","","",note,"",Planted?,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 f6849efc42,Acer pseudoplatanus,119791,"","",accept,"","","","",Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 7dd27ab00c,Acer pseudoplatanus,"","","",note,"",Discussion here about naturalization: https://www.inaturalist.org/observations/158192696,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-d23034d6ca,Acer rubrum,48098,"","",undecided,"","","","","","",consolidation,open,"never reviewed (6 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+d23034d6ca,Acer rubrum,48098,"","",undecided,"","","","","","",consolidation,open,"never reviewed (6 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 22c718a1d9,Acer saccharinum,54762,"","",planted,"",planted,"","",Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 39bbc4b552,Acer tataricum,143780,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 2f8fe175fd,Acer velutinum,552309,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
@@ -127,7 +127,7 @@ a55c9fb79c,Alisma plantago-aquatica,60253,"","",accept,"","","","",Emma Menchion
 9cf295ba51,Alisma subcordatum,130756,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 25beef25c0,Alisma triviale,61167,"","",undecided,"","","","","","",review,open,"review in progress: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
 ed2ff65409,Alisma triviale,"","","",note,"","Could easily be mistaken for another A. triviale, but there are many observations. If indeed A plantago-aquatica, this would be a good candidate to go correct on iNat. Though the petal colour does seem to be pinker for A plantago-aquatica. Perhaps many A. triviale misidentified as A. plantago-aquatica on iNat. Starting to suspect that may be the case as the Jamie Frennaman obs has distincly pink flowers https://www.inaturalist.org/observations/156667764","","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-2d929bb58f,Alkekengi officinarum,575102,"","",undecided,"","","","","","",consolidation,open,"never reviewed (3 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+2d929bb58f,Alkekengi officinarum,575102,"","",undecided,"","","","","","",consolidation,open,"never reviewed (3 records): accept, exclude, or another name? E-Flora BC lists it, as Physalis alkekengi, as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 2b720817d4,Alliaria petiolata,56061,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 ea72eb1582,Alliaria petiolata,"","","",note,"",RBCM V021119A G. Carl Oak Bay: Gonzales District 1948. (First record for Vancouver Island.),"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 3957b7676f,Allium acuminatum,59782,"","",accept,"","","","",Andrew Simon | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -140,7 +140,7 @@ ea72eb1582,Alliaria petiolata,"","","",note,"",RBCM V021119A G. Carl Oak Bay: Go
 be4a70dfcd,Allium moly,320578,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 831458bc4a,Allium neapolitanum,61475,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 3596433ac7,Allium paradoxum,244033,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-f8a72b4c86,Allium sativum,75363,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+f8a72b4c86,Allium sativum,75363,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 be8a9911cb,Allium schoenoprasum,59254,"","",planted,"",planted,"","",Emma Menchions | Kristen Miskelly | James Miskelly | Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 d8fedddff4,Allium schoenoprasum,"","","",note,"",Natural part of flora or established? Or just planted? https://www.inaturalist.org/observations/109569613,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 5673236ac1,Allium siculum,431364,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
@@ -171,7 +171,7 @@ d1cacaa4e3,Alopecurus aequalis var. aequalis,"","","",note,"",typo Roval Oak to 
 45d75e5244,Alopecurus carolinianus,75382,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 5facf49690,Alopecurus geniculatus,71140,"","",accept,"","","","",Terry Ludwar | Emma Menchions | James Miskelly,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 904c058151,Alopecurus geniculatus,"","","",note,"",Note: NY =  New York Botanical Garden Herbarium. TL Common; considered native by WA and OR,"","",James Miskelly,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-73126645f7,Alopecurus myosuroides,75383,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+73126645f7,Alopecurus myosuroides,75383,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 af906db248,Alopecurus pratensis,71141,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 e0ed55b3b7,Alopecurus pratensis,"","","",note,"",TL Deep cove changed to Deep Cove.,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 059e71e743,Alopecurus saccatus,"","","",reject,"",doubtful,"","",Terry Ludwar | James Miskelly | Kristen Miskelly | Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -190,7 +190,7 @@ e57735b6df,Amaranthus blitoides,58774,"","",accept,"","","","",Andrew Simon | Te
 1debf05073,Amaranthus blitoides,"","","",note,"","Specimens positively determined as A. blitoides by Mihai Costea, who has published extensively on Amaranthus","","",Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 d2607f4696,Amaranthus blitoides,"","","",note,"","the genus level taxonomy that Mihai has provided is current, and most of the taxa on the list do occur in the area of interest.","","",David Giblin,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 0346dc5635,Amaranthus blitum,52329,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-abae8bc05c,Amaranthus cruentus,52328,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+abae8bc05c,Amaranthus cruentus,52328,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 8e1dd7f2c4,Amaranthus fimbriatus,75394,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 6fee7658b0,Amaranthus graecizans,359289,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 62b71ca598,Amaranthus hybridus,75395,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
@@ -268,7 +268,7 @@ fcb1cb6b7a,Anthemis arvensis,52838,"","",accept,"","","","",Terry Ludwar | Andre
 ba7921123c,Anthriscus caucalis,"","","",note,"",F. Lomer Mt Douglas lookout 2004. Should be 1994. See V208460 UBC. Commas should be replaced with periods for overall style consistency. Add E.R. Menton Metchosin 2012? (See UBC V238397) Anthrsicus caucalis should be Anthriscus caucalis.,"","","","",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 01ed796b1e,Anthriscus cerefolium,158434,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 a8beed2bdd,Anthriscus sylvestris,124544,"","",reject,"",doubtful,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-f1dd81fa6a,Anthyllis vulneraria,82685,"","",undecided,"","","","","","",consolidation,open,"never reviewed (3 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+f1dd81fa6a,Anthyllis vulneraria,82685,"","",undecided,"","","","","","",consolidation,open,"never reviewed (3 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 c68ba5d699,Anticlea elegans glauca,209193,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 70a286ec7c,Antirrhinum majus,48969,"","",not established,"",persisting or waif,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 8371322bb2,Aphanes arvensis,866483,"","",accept,"","","","",Terry Ludwar | Andrew Simon,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -290,7 +290,7 @@ ace12fd17f,Aquilegia atrata,198888,"","",undecided,"","","","","","",consolidati
 5042801b96,Aquilegia vulgaris,51807,"","",not established,"",persisting or waif,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 edcbb2fbbf,Arabidopsis thaliana,55021,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 50cdef2a57,Arabidopsis thaliana,"","","",note,"",UBC V131145 J.W. Eastham Saanichton 1939.,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-0208b33370,Arabis caucasica,158480,"","",undecided,"","","","","","",consolidation,open,"never reviewed (7 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+0208b33370,Arabis caucasica,158480,"","",undecided,"","","","","","",consolidation,open,"never reviewed (7 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 a1d489eab3,Arabis eschscholtziana,75494,"","",accept,"","","","",Terry Ludwar | Emma Menchions | James Miskelly,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 3a7aca12eb,Arabis eschscholtziana,"","","",note,"",RBCM V040840 C.F. Newcombe Victoria 1890.,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 140035cda2,Arabis eschscholtziana,"","","",note,"",Extant on Jocelyn Hill,"","",James Miskelly,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -312,7 +312,7 @@ ca1d7b34f3,Area,"","","",rename,Alopecurus aequalis var. aequalis,"","","","",""
 b40d0dae10,Arenaria serpyllifolia var. serpyllifolia,80373; 75553,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 ad67fab2d2,Argyranthemum frutescens,181635,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 06f84d5c7c,Argyrocytisus battandieri,430682,"","",accept,"","","","",Andrew Simon,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-58736ab8eb,Aria edulis,900799,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+58736ab8eb,Aria edulis,900799,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it, as Sorbus aria, as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 e0fd8c4fec,Armeria maritima,60476,"","",accept,"","","","",Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 e0666b89c9,Armeria maritima ssp. californica,60739,"","",undecided,"","","","","","",review,open,"review in progress: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
 b7a137a593,Armeria maritima ssp. sibirica,234429,"","",accept,"","","","",Emma Menchions | AM,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -348,7 +348,7 @@ cb39d15d59,Asclepias linaria,62295,"","",undecided,"","","","","","",consolidati
 98bcc28584,Asparagus officinalis,60265,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 e25cdd3fa7,Aspidotis densa,63868,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 6fb8ec03ec,Aspidotis densa,"","","",note,"",Note: While records show the year as 1998 (BBM) it should likely be 1898 as J.R. Anderson was killed by an automobile and died in 1930. See Brownstein thesis. UBC,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-d291d7b364,Asplenium scolopendrium,129105,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+d291d7b364,Asplenium scolopendrium,129105,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 8a54de0f09,Asplenium trichomanes,75609,"","",accept,"","","","",Andrew Simon | Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 7e2db605ee,Asplenium trichomanes,"","","",note,"","Note: FSP = Flora of the Saanich Peninsula A.F. Szczawinski and A.S. Harrison 1972 Todd should be Tod. A&O Ceska, H. Roemer Mt N of Glinz Lake 1981. ; can't assign to one infrataxon reliably","","","","",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 bb23c87585,Astragalus collinus,"","","",rename,Astragalus collinus var. collinus,"","","","","",consolidation,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -405,7 +405,7 @@ ac9c1e105a,Bellardia viscosa,537967,"","",accept,"","","","",Andrew Simon | Terr
 670585cd95,Bellis perennis,55563,"","",accept,"","","","",Andrew Simon | Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 065e4d38fc,Berberis aquifolium,126887,"","",accept,"","","","",Andrew Simon | Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 c1029d3e2b,Berberis aquifolium,"","","",note,"","UBC V63197 J.R. Anderson Victoria, Beaver Lake 1897.","","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-a1d3082bbf,Berberis darwinii,75751,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+a1d3082bbf,Berberis darwinii,75751,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 7615c90675,Berberis glaucocarpa,399994,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 9271859022,Berberis gracilis,281596,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 8c2d9d19fa,Berberis japonica,857208,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
@@ -422,7 +422,7 @@ fef82c6d63,Berberis vulgaris,"","","",note,"","IC: all records are from inatural
 15795e1f22,Berberis × stenophylla,706550,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 fd24ac3b06,Bergenia ciliata,127230,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 ab3da44f02,Bergenia crassifolia,127228,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-cb624f1a57,Beta vulgaris,54498,"","",undecided,"","","","","","",consolidation,open,"never reviewed (7 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+cb624f1a57,Beta vulgaris,54498,"","",undecided,"","","","","","",consolidation,open,"never reviewed (7 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 fdccea0388,Betula nigra,117429,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 3e6515b7e9,Betula occidentalis,75764,"","",reject,"",doubtful,"","",Ian Cruickshank,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 2d5b9f97c1,Betula occidentalis,"","","",note,"","IC: 2 inat records showing in this spreadsheet, 1 has had incorrect ID corrected since, second one is from Rithet's Bog, iNat photo shows Betula which is unidentifiable to species, assume this species is not present in the region.","","",Ian Cruickshank,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -463,10 +463,10 @@ b851c84717,Brassica juncea,64241,"","",undecided,"","","","","","",review,supers
 4f33e8000d,Brassica napus,75869,"","",undecided,"","","","","","",review,superseded,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 3fc88551eb,Brassica napus,75869,"","",accept,"",Include.  Herbarium records are probably correct but I have not confirmed that.,"","",Frank Lomer,2026-11-27,review,standing,"",curatorial-notes-lomer_2026-11-27.csv
 f07c7a8aab,Brassica nigra,1555489,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-3f8062a3f7,Brassica oleracea,54516,"","",undecided,"","","","","","",consolidation,open,"never reviewed (6 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-52ed00f6fd,Brassica oleracea gemmifera,371829,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-d74fcf2aff,Brassica oleracea oleracea,239654,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-25c4a0223a,Brassica oleracea sabellica,739454,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+3f8062a3f7,Brassica oleracea,54516,"","",undecided,"","","","","","",consolidation,open,"never reviewed (6 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+52ed00f6fd,Brassica oleracea gemmifera,371829,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it, as Brassica oleracea, as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+d74fcf2aff,Brassica oleracea oleracea,239654,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it, as Brassica oleracea, as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+25c4a0223a,Brassica oleracea sabellica,739454,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name? E-Flora BC lists it, as Brassica oleracea, as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 d663f389e3,Brassica rapa,53271,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 6f7f1fd23a,Brassica rapa,"","","",note,"",BRASSICA RAPA = retaining binomial; BRASSICA RAPA VAR. RAPA = retaining binomial,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 f2d6992ece,Brassica rapa var. rapa,53271,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -484,7 +484,7 @@ e9e3b6a131,Bromus aleutensis,"","","",rename,Bromus sitchensis complex,"","","",
 2acde2c2c0,Bromus commutatus,"","","",note,"","Possible iNat record, tentative ID from James Miskelly: https://www.inaturalist.org/observations/191024160","","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 53a352c7e5,Bromus diandrus,"","","",rename,Bromus diandrus ssp. rigidus,"","","","","",consolidation,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 75ecb356de,Bromus diandrus ssp. rigidus,204259; 52702,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-ae053fafe0,Bromus erectus,159458,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+ae053fafe0,Bromus erectus,159458,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 379e45a52d,Bromus hordeaceus,52717; 52703,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 d6ba5a7024,Bromus hordeaceus hordeaceus,"","","",rename,Bromus hordeaceus,"","","","","",consolidation,open,given to more than one taxon: which is meant?,Saanich_Tracheophyta_working-list_2026-08-20.csv
 c0949dc0f4,Bromus hordeaceus hordeaceus,"","","",rename,Bromus hordeaceus ssp. hordeaceus,"","","","","",consolidation,open,given to more than one taxon: which is meant?,Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -526,7 +526,7 @@ f572d34d87,Buglossoides arvensis,"","","",note,"","Confirmed iNat obs from Peter
 e96d3035c5,Butomus umbellatus,60462,"","",planted,"",Exclude.  The two iNat sites are from plantings in parks.,"","",Frank Lomer,2026-11-27,review,standing,"",curatorial-notes-lomer_2026-11-27.csv
 88f68e734f,Butomus umbellatus,"","","",note,"","distinctive taxon, likely in region, but unsure whether established","","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 1ce9a78be9,Buxus microphylla,208757,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-76933dd140,Buxus sempervirens,133397,"","",accept,"","","","",Andrew Simon,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
+76933dd140,Buxus sempervirens,133397,"","",accept,"","","","",Andrew Simon,"",checklist,open,"E-Flora BC lists it as not established in BC: keep it on the checklist, or exclude it?",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 a090b08cfe,Cabomba caroliniana,75921,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 d54a29f608,Cakile edentula,"","","",rename,Cakile edentula var. edentula,"","","","","",consolidation,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 584fa8091b,Cakile edentula var. edentula,52162; 234668,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -575,7 +575,7 @@ ccaace911f,Camassia quamash ssp. maxima,"","","",note,"","WS = Washington State 
 ea9026d19a,Camelina sativa,"","","",note,"",Note: Synonym Camelina microcarpa?. RBCM V002134 J.R. Anderson Cedar Hill; Broadmead 1896.,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 c3f04564d2,Camissonia contorta,58216,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 db339a8fc8,Campanula alaskana,967218,"","",undecided,"","","","","","",consolidation,open,"never reviewed (7 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-267208773d,Campanula glomerata,84349,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+267208773d,Campanula glomerata,84349,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 d96911544b,Campanula lactiflora,336201,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 338eaf80c9,Campanula medium,159761,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 354a0892c9,Campanula persicifolia,159764,"","",accept,"","","","",Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -587,10 +587,10 @@ f7e642f541,Campanula poscharskyana,336005,"","",planted,"",planted,"","",Emma Me
 648e3bbec8,Campanula rotundifolia,62312,"","",accept,"","","","",Terry Ludwar | Andrew Simon,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 73775b1143,Campanula scouleri,75991,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 bba9000fed,Campanula scouleri,"","","",note,"",See digitized voucher specimen.,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-1ca8df4f83,Campanula trachelium,48588,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+1ca8df4f83,Campanula trachelium,48588,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 ddd0395ad3,Canadanthus modestus,159806,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 54b198a64d,Canadanthus modestus,"","","",note,"",Note: iNaturalist collectors names should berecorded verbatum.,"","","","",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-dfbde52531,Cannabis sativa,75997,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+dfbde52531,Cannabis sativa,75997,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 7a45ff7b23,Capsella bursa-pastoris,56121,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 57f3544e98,Capsella bursa-pastoris,"","","",note,"",RBCM V002141 J.R. Anderson Victoria 1894.,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 7142c641df,Cardamine angulata,"","","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -653,7 +653,7 @@ b7984e3a87,Carex echinata ssp. phyllomanica,"","","",note,"",Some annotations fr
 706a1538b7,Carex exsiccata,76036,"","",accept,"","","","",Harvey Janszen | Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 c059868d2b,Carex exsiccata,"","","",note,"","""C. vesicaria not = C. exsiccata – edited to exsiccata relatively widespread, C. vesicaria relatively less common.""","","",Harvey Janszen | Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 eb6868d28b,Carex feta,76037,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-ac680c937e,Carex flacca,159951,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+ac680c937e,Carex flacca,159951,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 85dcbc4a30,Carex flava,"","","",undecided,"","","","","","",review,open,"review in progress: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
 b3e318c8d6,Carex flava,"","","",note,"",Note: CMN = Canadian Museum of Nature Herbarium; Isotype.,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 d5d601d5c0,Carex flava,"","","",note,"","Part of complex now with Carex viridula (oderi)? Should consult a sedge expert, this is out of my depths","","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -663,7 +663,7 @@ d5d601d5c0,Carex flava,"","","",note,"","Part of complex now with Carex viridula
 c794a2bfe4,Carex garberi,"","","",rename,Carex aurea,"","","","","",consolidation,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 949dae48a6,Carex hassei,"","","",rename,Carex aurea,"","","","","",consolidation,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 814ad0c5a9,Carex hendersonii,76048,"","",accept,"","","","",Terry Ludwar,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-3a2cb647ee,Carex hirta,159973,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+3a2cb647ee,Carex hirta,159973,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 999f76a8f4,Carex hoodii,76051,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 7aab32bbda,Carex illota,"","","",reject,"",doubtful,"","",Frank Lomer | Harvey Janszen | Kristen Miskelly | James Miskelly | Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 d2e2476fe6,Carex illota,"","","",note,"","""I would delete these until confirmed. They are all doubtful to me: C. illota"" FL ""Already on excluded list""","","",Harvey Janszen,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -757,7 +757,7 @@ f7b1342d68,Carpinus betulus,55801,"","",planted,"",planted,"","",Emma Menchions,
 e5328dadbc,Carpinus betulus,"","","",note,"",Perhaps persiting? Seems planted though,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 8e2977d006,Carpinus turczaninovii,782209,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 e0de69e92e,Carum carvi,160162,"","",undecided,"","","","","","",consolidation,open,"never reviewed (3 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-6ab91255be,Castanea dentata,49186,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+6ab91255be,Castanea dentata,49186,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 c3d805ef5c,Castanea sativa,121763,"","",undecided,"","","","","","",review,open,"review in progress: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
 87a0395777,Castanea sativa,"","","",note,"","Unsure whether planted, waif, or established","","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 b1304c8cc3,Castilleja ambigua,"","","",rename,Castilleja ambigua var. ambigua,"","","","","",consolidation,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -781,7 +781,7 @@ ceddae744d,Castilleja miniata,"","","",note,"",Plausible?,"","",Emma Menchions,"
 86ce6642cf,Castilleja victoriae,160227,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 9cfbe664c8,Castilleja victoriae,"","","",note,"",original saanich comment from C. ambigua,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 56abe3017d,Catabrosella humilis,547090,"","",reject,"",doubtful,"","",Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-7326d05349,Catalpa speciosa,76158,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+7326d05349,Catalpa speciosa,76158,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 097589d622,Ceanothus americanus,129315,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 c4b0dcf862,Ceanothus gloriosus,76177,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 849617d373,Ceanothus sanguineus,76197,"","",accept,"","","","",Emma Menchions | James Miskelly,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -829,9 +829,9 @@ f130e3ba49,Ceratophyllum echinatum,160354,"","",accept,"","","","",Terry Ludwar 
 2c67579cb5,Cercidiphyllum magnificum,937677,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 4217f848a4,Cerinthe major,59265,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 7e0caefada,Chaenomeles japonica,61236,"","",undecided,"","","","","","",consolidation,open,"never reviewed (5 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-de71bf5c7f,Chaenomeles speciosa,160369,"","",undecided,"","","","","","",consolidation,open,"never reviewed (21 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+de71bf5c7f,Chaenomeles speciosa,160369,"","",undecided,"","","","","","",consolidation,open,"never reviewed (21 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 d2ddeef458,Chaenostoma cordatum,501464,"","",undecided,"","","","","","",consolidation,open,"never reviewed (6 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-0e5637f39a,Chaerophyllum temulum,55733,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+0e5637f39a,Chaerophyllum temulum,55733,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name? E-Flora BC lists it, as Chaerophyllum temulentum, as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 21bf89ab9d,Chamaenerion angustifolium,564969,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 8c56ee9724,Chelidonium majus,55757,"","",undecided,"","","","","","",review,open,"review in progress: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
 b34ebcd1b0,Chelidonium majus,"","","",note,"",Interesting converstation here: https://www.inaturalist.org/observations/59930281. Unclear whether planted or established,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -903,7 +903,7 @@ c60192c45c,Collomia heterophylla,52996,"","",accept,"","","","",Terry Ludwar | E
 8bdabbad1e,Collomia linearis,76416,"","",reject,"",doubtful,"","",Terry Ludwar | Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 394783669a,Collomia linearis,"","","",note,"",Not seen since these records.,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 b76ba0c7bb,Collomia linearis,"","","",note,"",Likely misidentified Microsteris gracilis?,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-7f2e95cbdf,Colutea arborescens,76422,"","",undecided,"","","","","","",consolidation,open,"never reviewed (3 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+7f2e95cbdf,Colutea arborescens,76422,"","",undecided,"","","","","","",consolidation,open,"never reviewed (3 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 cb56d9d35b,Comandra umbellata ssp. californica,59991; 79754,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 097f72ed30,Comarum palustre,62213,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 51ec975426,Conioselinum pacificum,160830,"","",accept,"","","","",Terry Ludwar | Andrew Simon | Alexander J. Wright | David Giblin | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -932,8 +932,8 @@ cd997f20c2,Cordyline australis,50191,"","",undecided,"","","","","","",consolida
 e6e32e9f38,Coreopsis lanceolata,"","","",note,"",Convincing iNat observations. Waif? Estalished? Listing as waif for now as it was originally removed from list,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 c5e48d4aa4,Coreopsis tinctoria,76445,"","",undecided,"","","","","","",review,open,"review in progress: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
 f52868922d,Coreopsis tinctoria,"","","",note,"",Likely occassional escapee from cultivation. Only one iNat obs that does not look planted.,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-debc70fbf1,Coreopsis verticillata,129322,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-8dc2ec762f,Coriandrum sativum,67759,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+debc70fbf1,Coreopsis verticillata,129322,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+8dc2ec762f,Coriandrum sativum,67759,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 ca88c820a2,Cornus alba,124879,"","",undecided,"","","","","","",consolidation,open,"never reviewed (7 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 baa3cbb574,Cornus canadensis,47192,"","",planted,"",doubtful; planted,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 d91c3e8cfc,Cornus canadensis,"","","",note,"",Likely misidentified as C. unalaschkensis,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -963,8 +963,8 @@ b82ae68080,Corydalis scouleri,"","","",note,"",No records since FSP,"","",Emma M
 8933da29de,Corylus avellana,54491,"","",accept,"","","","",James Miskelly,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 921c2c9599,Corylus avellana,"","","",note,"","Common and wild throughout the project area, especially Saanich","","",James Miskelly,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 2cf6310212,Corylus cornuta ssp. californica,53374; 53368,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-c5e59b2a17,Corynephorus canescens,160927,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-987fb6f53a,Cosmos bipinnatus,68562,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+c5e59b2a17,Corynephorus canescens,160927,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+987fb6f53a,Cosmos bipinnatus,68562,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 063ea004da,Cosmos sulphureus,48651,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 bd4573bb78,Cota tinctoria,"","","",accept,"","","","",Terry Ludwar | Emma Menchions | Kristen Miskelly | James Miskelly | Andrew Simon,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 fcef6915e4,Cota tinctoria,"","","",note,"","Found in adjacent regions, plausible it occured here in the past.","","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -972,19 +972,19 @@ fcef6915e4,Cota tinctoria,"","","",note,"","Found in adjacent regions, plausible
 e77acbd6e7,Cotinus obovatus,143781,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 e7575ec326,Cotoneaster bullatus,160945,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 4bf3888640,Cotoneaster dammeri,160946,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
-30303af879,Cotoneaster dielsianus,498529,"","",accept,"","","","",Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
+30303af879,Cotoneaster dielsianus,498529,"","",accept,"","","","",Emma Menchions,"",checklist,open,"E-Flora BC lists it as not established in BC: keep it on the checklist, or exclude it?",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 237034b5ee,Cotoneaster dielsianus,"","","",note,"",Established?,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 c9d5e14e3b,Cotoneaster divaricatus,160947,"","",accept,"","","","",Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 95c66b25aa,Cotoneaster franchetii,1319212,"","",accept,"","","","",Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 0f043de772,Cotoneaster glaucophyllus,204128,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-1cbb567660,Cotoneaster hjelmqvistii,498832,"","",undecided,"","","","","","",consolidation,open,"never reviewed (3 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+1cbb567660,Cotoneaster hjelmqvistii,498832,"","",undecided,"","","","","","",consolidation,open,"never reviewed (3 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 c05df3d997,Cotoneaster horizontalis,53771,"","",accept,"","","","",Randal Adam Martin | Andrew Simon,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-da66206970,Cotoneaster lacteus,411074,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
+da66206970,Cotoneaster lacteus,411074,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_working-list_2026-08-20.csv
 cc1cc6eb1e,Cotoneaster lucidus,160949,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 0c2d635847,Cotoneaster mairei,791246,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 fce5292a9c,Cotoneaster microphyllus,209325,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 49ca96fb84,Cotoneaster pannosus,53375,"","",undecided,"","","","","","",consolidation,open,"never reviewed (6 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-4470827a7b,Cotoneaster qungbixiensis,993678,"","",accept,"","","","",Andrew Simon,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
+4470827a7b,Cotoneaster qungbixiensis,993678,"","",accept,"","","","",Andrew Simon,"",checklist,open,"E-Flora BC lists it as not established in BC: keep it on the checklist, or exclude it?",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 f64d0d2161,Cotoneaster qungbixiensis,"","","",note,"",not in FPNW but PWO says introduced to BC,"","",Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 fae40eb16e,Cotoneaster rehderi,160951,"","",accept,"","","","",Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 17bdfa463e,Cotoneaster rehderi,"","","",note,"","Confirmed in Vancouver region. Plausible, unsure whether established or persisting","","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -992,8 +992,8 @@ fae40eb16e,Cotoneaster rehderi,160951,"","",accept,"","","","",Emma Menchions,""
 1ed58037a0,Cotoneaster salicifolius,"","","",note,"",Assign to Cotoneaster spp.? Planted or persisting?,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 23c9bef6a9,Cotoneaster simonsii,76461,"","",accept,"","","","",Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 77343593c7,Cotoneaster spp.,53376,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
-55e4bc3d68,Cotoneaster × suecicus,790747,"","",undecided,"","","","","","",consolidation,open,"never reviewed (24 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-223d3b12a5,Cotoneaster × watereri,786554,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+55e4bc3d68,Cotoneaster × suecicus,790747,"","",undecided,"","","","","","",consolidation,open,"never reviewed (24 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+223d3b12a5,Cotoneaster × watereri,786554,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 fcfb29c789,Cotula coronopifolia,58812,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 7dc79ba4c2,Cotula coronopifolia,"","","",note,"",Note: (EMBL-EBI) = European Nucleotide Archive T.M.C. Taylor Sidney 1934. K. Marr N. Saanich 2007. V. George Saanich  2012.,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 de24cf4a22,Cotula coronopifolia,"","","",note,"",[Also J. Fenneman Cabbage Island 2007. For Gulf Island list?],"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -1009,7 +1009,7 @@ ac627624c4,Crataegus laevigata,"","","",note,"",Plausible as Peter Zika observat
 446aa867dc,Crataegus mexicana,123694,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 c361f4933f,Crataegus monogyna,"","","",rename,Crataegus monogyna var. monogyna,"","","","","",consolidation,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 e8af9325e3,Crataegus monogyna var. monogyna,51147,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-8c5bd824d5,Crataegus phaenopyrum,141714,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+8c5bd824d5,Crataegus phaenopyrum,141714,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 4e98d97b09,Crataegus shuswapensis,1280108,"","",reject,"",doubtful,"","",James Miskelly | Kristen Miskelly | Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 76d96f0045,Crataegus shuswapensis,"","","",note,"",Endemic to North Okanagan and Shuswap area. Unlikely.,"","",James Miskelly | Kristen Miskelly,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 48fe816214,Crepis capillaris,54050,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -1033,13 +1033,13 @@ a9d42b118b,Crocus neapolitanus,929050,"","",undecided,"","","","","","",consolid
 dbad239bee,Crocus speciosus,55938,"","",reject,"",doubtful,"","",Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 21e8890744,Crocus speciosus,"","","",note,"",consider removing. Not in FPNW or BC Flora,"","",Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 7017f5164d,Crocus stellaris,487126,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
-5d8c62ea6b,Crocus tommasinianus,55875,"","",undecided,"","","","","","",consolidation,open,"never reviewed (231 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-8162ac1e00,Crocus vernus,55769,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
+5d8c62ea6b,Crocus tommasinianus,55875,"","",undecided,"","","","","","",consolidation,open,"never reviewed (231 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+8162ac1e00,Crocus vernus,55769,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_working-list_2026-08-20.csv
 bc7f1b61ee,Crocus × stellaris,"","","",rename,Crocus stellaris,"","","","","",consolidation,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 aef23933d6,Cryptantha torreyana,"","","",reject,"",doubtful,"","",Terry Ludwar | Kristen Miskelly | James Miskelly | Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 cce0b15ede,Cryptantha torreyana,"","","",note,"","""... frequent in the southern Interior, Lytton to Grand Forks."" J.W. Eastham Supplement to Flora of Southern British Columbia (J.K. Henry, 1915).","","","","",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 487616c089,Cryptogramma acrostichoides,76536,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-dc97fe86c4,Cucurbita pepo,76541,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+dc97fe86c4,Cucurbita pepo,76541,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 fec26c302d,Cupressus sempervirens,64261,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 872781b0f7,Cuscuta cephalanthi,52727,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 c6ad223807,Cuscuta cephalanthi,"","","",note,"",Possible iNat record: https://www.inaturalist.org/observations/241533763,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -1051,7 +1051,7 @@ f72647817d,Cuscuta pentagona,"","","",note,"",Found under synonym Cuscuta campes
 b9524fae9e,Cyclamen hederifolium,"","","",note,"",Note: This occurrence appears as synonym C. neapolitanum.,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 75e06314bb,Cyclamen persicum,341141,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 99b35c31f3,Cyclamen repandum,59293,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-c2e4a1c086,Cydonia oblonga,82853,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+c2e4a1c086,Cydonia oblonga,82853,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 49a620bc2a,Cymbalaria muralis ssp. muralis,55727,"","",accept,"","","","",Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 2dbb804168,Cymbalaria muralis ssp. muralis,"","","",note,"",not in FPNW but in BC Flora. Spreading beyond plantings? https://www.inaturalist.org/observations/114716657. Unsure whether waif or established.,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 371c3ff34d,Cymbopogon citratus,123728,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
@@ -1062,7 +1062,7 @@ eacfab60a6,Cynodon dactylon var. dactylon,"","","",note,"",Note: See digital pho
 058688d4aa,Cynosurus cristatus,76581,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 e979f18c48,Cynosurus cristatus,"","","",note,"","Note: CM = Carnegie Museum of Natural History; Pittsburgh, Pennsylvania","","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 ebf3b2c880,Cynosurus echinatus,47695,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-18ef814973,Cyperus eragrostis,59055,"","",undecided,"","","","","","",consolidation,open,"never reviewed (6 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+18ef814973,Cyperus eragrostis,59055,"","",undecided,"","","","","","",consolidation,open,"never reviewed (6 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 3c1dd6b7b7,Cyperus esculentus,"","","",rename,Cyperus esculentus var. leptostachyus,"","","","","",consolidation,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 629407a3e5,Cyperus esculentus var. leptostachyus,76584,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
 caed197b4a,Cypripedium montanum,"","","",accept,"","","","",Terry Ludwar | Andrew Simon,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -1074,7 +1074,7 @@ fa14e4e155,Cytisus multiflorus,76596,"","",not established,"",persisting or waif
 ac11c8b957,Cytisus multiflorus,"","","",note,"",species listed on list of non-established vascular plants in BC,"","",Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 6e1aa75296,Cytisus procumbens,897622,"","",accept,"","","","",Andrew Simon,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 0292f30301,Cytisus scoparius,48538,"","",accept,"","","","",Terry Ludwar | Andrew Simon | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-4ff08f8e9f,Daboecia cantabrica,371651,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+4ff08f8e9f,Daboecia cantabrica,371651,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 e91f2ae524,Dactylis glomerata,52720,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 92f361d8a3,Dactylorhiza viridis,"","","",reject,"",doubtful,"","",Terry Ludwar | Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 a4dba4c9e1,Dactylorhiza viridis,"","","",note,"",No records found.,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -1133,7 +1133,7 @@ ad9f9df12f,Dichanthelium oligosanthes ssp. scribnerianum,"","","",note,"","Likel
 2a1ab4eddf,Digitaria ischaemum,76658,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
 9f7532bcb8,Digitaria sanguinalis,51633,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
 252995aa3d,Diodia virginiana,131003,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-efa83265d7,Diplotaxis muralis,76664,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+efa83265d7,Diplotaxis muralis,76664,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 7070a97d3e,Diplotaxis tenuifolia,76665,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 eb7c960c3d,Dipsacus fullonum,56002,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 fddf459047,Distichlis spicata,58372; 315501,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -1168,7 +1168,7 @@ dd9cfd1acb,Dulichium arundinaceum,"","","",rename,Dulichium arundinaceum var. ar
 a386cea232,Echinochloa crus-galli,60283,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 d6739ef2bb,Echinocystis lobata,48618,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
 62899bb90f,Echinops bannaticus,336266,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-6c84ff3593,Echinops exaltatus,162201,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+6c84ff3593,Echinops exaltatus,162201,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 e0205c0e7b,Echium pininana,76763,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 72ae67cc06,Echium plantagineum,76764,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 716cbcfabe,Echium vulgare,56174,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -1261,7 +1261,7 @@ b10f83d496,Eriophyllum lanatum var. leucophyllum,77049,"","",accept,"","","","",
 01b7edadc4,Erodium cicutarium ssp. cicutarium,47687,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 9cfa717b35,Erodium moschatum,57092,"","",not established,"",persisting or waif,"","",Andrew Simon | Frank Lomer | Peter Dunwiddie | David Giblin | Terry Ludwar | Matt Fairbarns | Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 b64028a42a,Erodium moschatum,"","","",note,"",on JP/MD/FL non-established list,"","","","",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-36f86d958e,Eruca vesicaria ssp. sativa,77058,"","",accept,"","","","",Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
+36f86d958e,Eruca vesicaria ssp. sativa,77058,"","",accept,"","","","",Emma Menchions,"",checklist,open,"E-Flora BC lists it as not established in BC: keep it on the checklist, or exclude it?",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 d355b6442f,Eryngium planum,162710,"","",not established,"",persisting or waif,"","",Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 3dbbb94f2f,Eryngium planum,"","","",note,"",adventive?,"","",Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 78568d489e,Erysimum capitatum var. purshii,50628,"","",reject,"",doubtful,"","",Kristen Miskelly | James Miskelly | Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -1312,7 +1312,7 @@ eb3965f8e7,Euphorbia helioscopia,56292,"","",accept,"","","","",Terry Ludwar | E
 7a26f5e804,Euphorbia lathyris,"","","",note,"","Note: Digital voucher specimen verbatim used. Consider using orthographic variant for species: ""lathyrus"".","","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 f263eea47f,Euphorbia maculata,58893,"","",accept,"","","","",Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 825ab91235,Euphorbia myrsinites,82511,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-e6320afad3,Euphorbia oblongata,77117,"","",accept,"","","","",Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
+e6320afad3,Euphorbia oblongata,77117,"","",accept,"","","","",Emma Menchions,"",checklist,open,"E-Flora BC lists it as not established in BC: keep it on the checklist, or exclude it?",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 4d92110dfe,Euphorbia peplus,57036,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 c26c150d48,Euphorbia serpyllifolia,"","","",rename,Euphorbia serpyllifolia var. serpyllifolia,"","","","","",consolidation,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 f0e916e728,Euphorbia serpyllifolia var. serpyllifolia,"","","",reject,"",doubtful,"","",Terry Ludwar | Emma Menchions | Kristen Miskelly | James Miskelly | Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -1329,7 +1329,7 @@ c9459923fa,Euthamia graminifolia,"","","",note,"",Introduced from E North Americ
 c5ab96b403,Exochorda racemosa,162922,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 3a2e81bef4,Fagopyrum esculentum,145601,"","",undecided,"","","","","","",consolidation,open,"never reviewed (3 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 653770f813,Fagus sylvatica,54227,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-1f12be1484,Fallopia baldschuanica,77128,"","",undecided,"","","","","","",consolidation,open,"never reviewed (8 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+1f12be1484,Fallopia baldschuanica,77128,"","",undecided,"","","","","","",consolidation,open,"never reviewed (8 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 b0ba48a9b3,Fallopia bohemica,850784,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 402467f85a,Fallopia bohemica,"","","",note,"",species rather than hybrid according to FPNW,"","","","",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 ae131e6578,Fallopia convolvulus,77129,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -1369,7 +1369,7 @@ ad2e8e9a45,Forsythia koreana,452363,"","",undecided,"","","","","","",consolidat
 da3750546f,Forsythia ovata,163057,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 cb57f7af2a,Forsythia suspensa,163058,"","",undecided,"","","","","","",consolidation,open,"never reviewed (65 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 4e0d412f5b,Forsythia viridissima,163059,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-602bcd09cd,Forsythia × intermedia,411276,"","",undecided,"","","","","","",consolidation,open,"never reviewed (56 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+602bcd09cd,Forsythia × intermedia,411276,"","",undecided,"","","","","","",consolidation,open,"never reviewed (56 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 8324e6644b,Fragaria chiloensis,55367,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 6c29c23071,Fragaria chiloensis,"","","",note,"",Retain binomial,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 cb9007480d,Fragaria vesca,"","","",rename,Fragaria vesca ssp. californica,"","","","","",consolidation,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -1389,7 +1389,7 @@ ab8cc94c26,Fragaria × ananassa,"","","",note,"",Seems plausible. Convincing iNa
 98320b2dbb,Frangula purshiana ssp. purshiana,77156,"","",accept,"","","","",Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 6b28de7ee5,Frangula purshiana ssp. purshiana,"","","",note,"",Note: Field Museum of Natural History is in Chicago.,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 03ca893448,Fraxinus angustifolia,82881,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-bf6409950f,Fraxinus excelsior,125440,"","",accept,"","","","",Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
+bf6409950f,Fraxinus excelsior,125440,"","",accept,"","","","",Emma Menchions,"",checklist,open,"E-Flora BC lists it as not established in BC: keep it on the checklist, or exclude it?",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 d8031a2218,Fraxinus excelsior,"","","",note,"",not in FPNW but is in BC Flora,"","","","",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 350d226264,Fraxinus latifolia,63878,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 0b26bd4a99,Fraxinus ornus,319281,"","",accept,"","","","",Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -1421,11 +1421,11 @@ a8f7bffa92,Galega officinalis,157393,"","",undecided,"","","","","","",review,op
 6ae8e05f96,Galinsoga quadriradiata,56170,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 9a8e25caa7,Galium aparine,53059,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 1bfdfa3544,Galium boreale,77188,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-090ce79933,Galium divaricatum,77193,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+090ce79933,Galium divaricatum,77193,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 eb1533f390,Galium echinocarpum,708878,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 e1384dee3e,Galium mollugo,"","","",reject,"",doubtful,"","",Emma Menchions | Kristen Miskelly | James Miskelly | Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 0e9834f86e,Galium mollugo,"","","",note,"","HJ comment incomplete and is only occurrence found. Nothing found in UBC, RBCM, GBIF and  CPNWH databases. Could have been confused with G. boreale which grows at Spencer's Pond","","",James Miskelly,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-7e047dfee9,Galium murale,59005,"","",accept,"","","","",Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
+7e047dfee9,Galium murale,59005,"","",accept,"","","","",Emma Menchions,"",checklist,open,"E-Flora BC lists it as not established in BC: keep it on the checklist, or exclude it?",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 7ec432ef70,Galium murale,"","","",note,"",Established?,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 012f491d62,Galium odoratum,56065,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 2bffcba95f,Galium palustre,163184,"","",undecided,"","","","","","",consolidation,open,"never reviewed (6 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
@@ -1449,12 +1449,12 @@ bf97de7d18,Gentianella amarella ssp. acuta,"","","",note,"",No iNaturalist recor
 0ac3e4b2ee,Gentianella amarella ssp. acuta,"","","",note,"",Known for northern bc,"","",James Miskelly,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 d7c5265d7e,Geranium bicknellii,77251,"","",accept,"","","","",Terry Ludwar,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 979aa7e517,Geranium carolinianum,58917,"","",accept,"","","","",Terry Ludwar,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-b041ac5274,Geranium columbinum,77253,"","",undecided,"","","","","","",consolidation,open,"never reviewed (9 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+b041ac5274,Geranium columbinum,77253,"","",undecided,"","","","","","",consolidation,open,"never reviewed (9 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 93ae68ef7e,Geranium dissectum,53075,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 1d2cbee652,Geranium endressii,450391,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 fd0ee7ad95,Geranium ibericum,163261,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
 898c9cf3f3,Geranium lucidum,77255,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-670d54812b,Geranium macrorrhizum,320685,"","",undecided,"","","","","","",consolidation,open,"never reviewed (55 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+670d54812b,Geranium macrorrhizum,320685,"","",undecided,"","","","","","",consolidation,open,"never reviewed (55 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 7520d2a4c2,Geranium molle,53076,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 2c2540ef8b,Geranium phaeum,55756,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 f3fb40059b,Geranium pratense,55722,"","",reject,"",doubtful,"","",Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -1466,7 +1466,7 @@ b22d73e3cf,Geranium pusillum,60204,"","",accept,"","","","",Terry Ludwar | Emma 
 9de3803551,Geranium pyrenaicum ssp. pyrenaicum,"","","",note,"",on JP/MD/FL non-established list,"","","","",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 ff2838390b,Geranium robertianum,55925,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 b9926b1352,Geranium rotundifolium,77261,"","",undecided,"","","","","","",consolidation,open,"never reviewed (12 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-59eab23260,Geranium sanguineum,129853,"","",undecided,"","","","","","",consolidation,open,"never reviewed (15 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+59eab23260,Geranium sanguineum,129853,"","",undecided,"","","","","","",consolidation,open,"never reviewed (15 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 8aaa4b9f81,Geranium viscosissimum,77264,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 202153f2ac,Geranium wallichianum,602541,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 74eb2a8085,Geranium yeoi,60360,"","",undecided,"","","","","","",consolidation,open,"never reviewed (6 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
@@ -1477,7 +1477,7 @@ ee2770f7eb,Geum coccineum,464936,"","",undecided,"","","","","","",consolidation
 0bb477afdc,Geum macrophyllum,"","","",rename,Geum macrophyllum var. macrophyllum,"","","","","",consolidation,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 4fe7b6b73d,Geum macrophyllum var. macrophyllum,77266; 80908,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 487ae10e82,Geum urbanum,55891,"","",undecided,"","","","","","",consolidation,open,"never reviewed (6 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-e2683d0f32,Gilia achilleifolia achilleifolia,51101,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+e2683d0f32,Gilia achilleifolia achilleifolia,51101,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it, as Gilia achilleifolia, as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 86b1114262,Gilia capitata,"","","",rename,Gilia capitata var. capitata,"","","","","",consolidation,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 93f0996fbf,Gilia capitata var. capitata,57793,"","",accept,"","","","",Terry Ludwar,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 e3aae3f85e,Gilia tricolor,50832,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
@@ -1525,7 +1525,7 @@ a90b3e57ed,Grindelia stricta,80915; 61992,"","",accept,"","","","",Emma Menchion
 5df8fb90c6,Gunnera manicata,82271,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 e6d8b921c7,Gymnocarpium disjunctum,120491,"","",accept,"","","","",Terry Ludwar | Kristen Miskelly | James Miskelly | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 a7547e5948,Gymnocarpium disjunctum,"","","",note,"","Might be around, seen in Sooke Hills","","",Kristen Miskelly | James Miskelly,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-bc6c8e07cb,Gypsophila elegans,77314,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+bc6c8e07cb,Gypsophila elegans,77314,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 b44c5d9907,Gypsophila paniculata,77315,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
 b5e2953eb2,Hablitzia tamnoides,559593,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 3512a6c8d9,Hackelia diffusa,"","","",rename,Hackelia diffusa var. diffusa,"","","","","",consolidation,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -1550,11 +1550,11 @@ e74e8db892,Helianthus maximiliani,130192,"","",undecided,"","","","","","",revie
 907b2f12fc,Helianthus tuberosus,122970,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 02ee55f634,Helianthus tuberosus,"","","",note,"",FL = F. Lomer. TCB = T.C. Brayshaw.,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 17a60b4466,Helianthus tuberosus,"","","",note,"",Established?,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-95bc67730c,Heliopsis helianthoides,130382,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+95bc67730c,Heliopsis helianthoides,130382,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 47792664cd,Heliotropium europaeum,77365,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 3328b7ef07,Helleborus niger,55841,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 72080cd2aa,Helleborus viridis,163661,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-af96f04988,Hemerocallis fulva,126583,"","",undecided,"","","","","","",consolidation,open,"never reviewed (7 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+af96f04988,Hemerocallis fulva,126583,"","",undecided,"","","","","","",consolidation,open,"never reviewed (7 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 b49a268375,Hemerocallis lilioasphodelus,163663,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 7c78d1352a,Hemitomes congestum,54663,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 1bae6f00f7,Hemizonella minima,77367,"","",undecided,"","","","","","",review,open,"review in progress: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -1564,7 +1564,7 @@ ace645ce71,Hemizonella minima,"","","",note,"",Plausible but check vouchers,"","
 23d141d847,Heracleum mantegazzianum,"","","",note,"","TCB = T.C. Brayshaw. Should be a period after 1978, not a comma.","","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 ceab47be6f,Heracleum maximum,53094,"","",accept,"","","","",Andrew Simon | Alexander J. Wright | Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 f4d6c5e651,Heracleum maximum,"","","",note,"",J.K. Henry Victoria 1912. E.R. Manton Cowichan Lake 2012?,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-0fe1e6f4c1,Heracleum sphondylium,163682,"","",accept,"","","","",Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
+0fe1e6f4c1,Heracleum sphondylium,163682,"","",accept,"","","","",Emma Menchions,"",checklist,open,"E-Flora BC lists it as not established in BC: keep it on the checklist, or exclude it?",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 60f8fcb3eb,Heracleum sphondylium,"","","",note,"",not in FPNW but is in BC Flora. Established?,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 ee1892e676,Hesperantha coccinea,367209,"","",undecided,"","","","","","",consolidation,open,"never reviewed (6 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 f6ccbfd011,Hesperis matronalis,47697,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -1589,7 +1589,7 @@ c79d059d5d,Hieracium umbellatum,"","","",rename,Hieracium umbellatum ssp. umbell
 05556603b4,Hieracium umbellatum ssp. umbellatum,55909,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
 317820a741,Hieracium umbellatum ssp. umbellatum,"","","",note,"","synomous = synonymous ""Koksilah Ridge nearest confirmed location."" REPEAT OF SAME PHRASE??? ALSO There is contradictory information in this annotation.","","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 dd977b3ee4,Hippocrepis emerus,208964,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-8d8be91b89,Hippophae rhamnoides,163812,"","",undecided,"","","","","","",consolidation,open,"never reviewed (9 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+8d8be91b89,Hippophae rhamnoides,163812,"","",undecided,"","","","","","",consolidation,open,"never reviewed (9 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 cb78a9d3c4,Hippuris vulgaris,77422,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 12dd808fbf,Hirschfeldia incana,53097,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 214d5943bf,Holcus lanatus,52793,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -1642,7 +1642,7 @@ fe4473e7fd,Hydrocotyle ranunculoides,60951,"","",undecided,"","","","","","",con
 b8a84eeae9,Hydrophyllum tenuipes,"","","",note,"",Note: There is a Goldstream River in Goldstream Park NW of Victoria,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 2f02d94107,Hylotelephium maximum,775404,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 55afc32986,Hylotelephium spectabile,163908,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-619c780a3c,Hylotelephium telephium,84031,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+619c780a3c,Hylotelephium telephium,84031,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 878d5bb6ff,Hyoscyamus niger,163951,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 c55ad6a2c3,Hypericum anagalloides,61032,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 0b8d318ab6,Hypericum androsaemum,77480,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -1654,7 +1654,7 @@ e4912335cf,Hypericum scouleri,77484,"","",accept,"","","","",Terry Ludwar | Emma
 e19cc48b0c,Hypochaeris glabra,53103,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 933044e36b,Hypochaeris radicata,53104,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 af182d1075,Hyssopus officinalis,164026,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-91ae9773c9,Iberis sempervirens,164028,"","",undecided,"","","","","","",consolidation,open,"never reviewed (34 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+91ae9773c9,Iberis sempervirens,164028,"","",undecided,"","","","","","",consolidation,open,"never reviewed (34 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 e38f9646c0,Iberis umbellata,77485,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 403c4ddd38,Ibicella lutea,164032,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 e477cb82e5,Idahoa scapigera,77486,"","",accept,"","","","",Terry Ludwar | Andrew Simon | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -1670,7 +1670,7 @@ f762883d24,Impatiens glandulifera,47892,"","",accept,"","","","",Terry Ludwar | 
 f91edfdce6,Impatiens parviflora,"","","",note,"",RBCM V169440 A. Ceska Sydney airport 1990.,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 83f443f1af,Impatiens walleriana,68185,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 5ac2d2c557,Inula helenium,133951,"","",undecided,"","","","","","",consolidation,open,"never reviewed (8 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-69e4ea6324,Ionopsidium acaule,164074,"","",accept,"","","","",Andrew Simon,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
+69e4ea6324,Ionopsidium acaule,164074,"","",accept,"","","","",Andrew Simon,"",checklist,open,"E-Flora BC lists it as not established in BC: keep it on the checklist, or exclude it?",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 834b675fc2,Ipheion uniflorum,77493,"","",undecided,"","","","","","",consolidation,open,"never reviewed (3 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 bf7c2e73ab,Ipomoea batatas,62941,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 a6813adc68,Ipomoea lacunosa,135262,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
@@ -1711,7 +1711,7 @@ acbd312750,Jasminum polyanthum,342641,"","",undecided,"","","","","","",consolid
 c841dd891f,Jaumea carnosa,"","","",note,"","""Found in saline tidal areas and marshes in the lowland zone."" BC CDC. T.M.C. Taylor Sydney 1941 also Saanichton 1952. F. Lomer North Saanichton 2002. V. George Central Saanich 2015.","","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 7bde008ac0,Juglans cinerea,54792,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 722f6b5b39,Juglans nigra,54504,"","",undecided,"","","","","","",consolidation,open,"never reviewed (10 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-612aa83fe6,Juglans regia,63935,"","",accept,"","","","",Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
+612aa83fe6,Juglans regia,63935,"","",accept,"","","","",Emma Menchions,"",checklist,open,"E-Flora BC lists it as not established in BC: keep it on the checklist, or exclude it?",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 8e2e18307b,Juncus acuminatus,77549,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 de65fbcf6b,Juncus alpinoarticulatus,164252,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
 0ac88d099d,Juncus arcticus,148937,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
@@ -1783,7 +1783,7 @@ cb52b791b8,Lamium amplexicaule,55459,"","",accept,"","","","",Terry Ludwar | Emm
 5ed1bab1de,Lamium galeobdolon,204339; 707386,"","",accept,"","","","",Terry Ludwar,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 dd7050c7c3,Lamium galeobdolon subs. argentatum,"","","",rename,Lamium galeobdolon,"","","","","",consolidation,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 51c9f9a197,Lamium hybridum,1369716,"","",undecided,"","","","","","",consolidation,open,"never reviewed (6 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-06aa9b3a3e,Lamium maculatum,55828,"","",undecided,"","","","","","",consolidation,open,"never reviewed (8 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+06aa9b3a3e,Lamium maculatum,55828,"","",undecided,"","","","","","",consolidation,open,"never reviewed (8 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 18afd5aa0f,Lamium purpureum,241234; 55851,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 007c469563,Lapsana communis,55981,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 0cfd3b1fc3,Larix decidua,59747,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
@@ -1853,7 +1853,7 @@ b7eb4b8a40,Leucanthemum vulgare,56057,"","",accept,"","","","",Terry Ludwar | Em
 b05dcf0fbb,Leucanthemum × superbum,170837,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 02ae599fba,Leucojum aestivum,55809,"","",planted,"",planted,"","",Emma Menchions | Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 0d3c3e2b96,Leucojum aestivum,"","","",note,"",Likely planted and not established. Did not see any iNat photos with fruits.,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-2bb75dd7ba,Levisticum officinale,59432,"","",undecided,"","","","","","",consolidation,open,"never reviewed (11 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+2bb75dd7ba,Levisticum officinale,59432,"","",undecided,"","","","","","",consolidation,open,"never reviewed (11 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 40fca6e1a1,Leymus arenarius,164671,"","",undecided,"","","","","","",consolidation,open,"never reviewed (6 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 92f5bbcd59,Leymus condensatus,164673,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 40e57d5ef0,Leymus mollis ssp. mollis,118426; 61067,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -1867,7 +1867,7 @@ e97f7ad65c,Ligustrum ovalifolium,77741,"","",undecided,"","","","","","",consoli
 6520ea7aad,Ligustrum vulgare,119805,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 ef4ee15a01,Lilaeopsis occidentalis,77742,"","",accept,"","","","",Terry Ludwar | Alexander J. Wright | Andrew Simon | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 20f4d58a55,Lilium columbianum,77744,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-cec018cc40,Lilium lancifolium,49524,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+cec018cc40,Lilium lancifolium,49524,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 9defa1c42e,Limnanthes douglasii,51336,"","",not established,"",persisting or waif,"","",Andrew Simon | Frank Lomer | Peter Dunwiddie | David Giblin | Terry Ludwar | Matt Fairbarns,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 8650399d7b,Limnanthes douglasii,"","","",note,"",on JP/MD/FL non-established list,"","","","",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 9396e04494,Limnanthes macounii,181602,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -1875,7 +1875,7 @@ d32b1e496f,Limosella aquatica,59016,"","",undecided,"","","","","","",consolidat
 c8c755195d,Linaria canadensis,287345,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 e7dbc1adc7,Linaria dalmatica,"","","",rename,Linaria dalmatica ssp. dalmatica,"","","","","",consolidation,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 4836c6530a,Linaria dalmatica ssp. dalmatica,77776,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-55af5c115c,Linaria maroccana,52405,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+55af5c115c,Linaria maroccana,52405,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 7508f0d96a,Linaria purpurea,77778,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 a8e6f6339c,Linaria vulgaris,50790,"","",accept,"","","","",Terry Ludwar,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 7347cf6a1c,Linnaea borealis ssp. longiflora,77780; 81026,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -1919,10 +1919,10 @@ dfe67d00fb,Lonicera involucrata var. involucrata,81040; 60881,"","",accept,"",""
 d15547ddee,Lonicera japonica,77835,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 30f019da8f,Lonicera ligustrina,777468,"","",undecided,"","","","","","",consolidation,open,"never reviewed (40 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 e41fcc1bbc,Lonicera ligustrina yunnanensis,778358,"","",undecided,"","","","","","",consolidation,open,"never reviewed (3 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-1f0b5311d4,Lonicera morrowii,59773,"","",undecided,"","","","","","",consolidation,open,"never reviewed (9 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+1f0b5311d4,Lonicera morrowii,59773,"","",undecided,"","","","","","",consolidation,open,"never reviewed (9 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 70f1197450,Lonicera periclymenum,55885,"","",not established,"",persisting or waif,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 e1173c63b1,Lonicera tatarica,77836,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-6e8ff24a0b,Lonicera xylosteum,124548,"","",undecided,"","","","","","",consolidation,open,"never reviewed (3 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+6e8ff24a0b,Lonicera xylosteum,124548,"","",undecided,"","","","","","",consolidation,open,"never reviewed (3 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 379c34c29b,Lonicera × bella,170851,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 973a6357ec,Loropetalum chinense,186063,"","",undecided,"","","","","","",consolidation,open,"never reviewed (3 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 97cbeb096c,Lotus corniculatus,47435,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -1942,7 +1942,7 @@ edaef18c8a,Luina hypoleuca,77843,"","",accept,"","","","",Terry Ludwar | Emma Me
 1b18e51cb2,Lupinus arcticus ssp. arcticus,143688,"","",undecided,"","","","","","",review,open,"review in progress: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
 ae667de199,Lupinus arcticus ssp. arcticus,"","","",note,"","not in FPNW but in BC Flora. Unlikely for study area? Likely L. latifolius Do others agree? If so, I will assign row to L. latifolius.","","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 37e736484e,Lupinus bicolor,237088; 493110; 50614,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-44cb4967ae,Lupinus formosus,57054,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+44cb4967ae,Lupinus formosus,57054,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name? E-Flora BC lists it, as Lupinus formusus, as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 b5ccfe3130,Lupinus latifolius var. latifolius,67379,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 653d879a4d,Lupinus lepidus,"","","",rename,Lupinus lepidus var. lepidus,"","","","","",consolidation,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 9cbe4db664,Lupinus lepidus var. lepidus,62689; 553345,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -2035,14 +2035,14 @@ aa743353db,Maianthemum dilatatum,63939,"","",accept,"","","","",Terry Ludwar | E
 10aa35ba11,Maianthemum stellatum,53268,"","",accept,"","","","",Terry Ludwar | Andrew Simon | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 adf17429d9,Maianthemum stellatum,"","","",note,"",J.R. Anderson Cobble Hill 1894. V.J. Krajina & R.H. Spilsbury Mt Douglas Park 1950. W. Bird W Saanich Patricia Bay 1957. P.D. Warrington John Dean Park 1964. S.K. Mann Mt Tzuhalem 2003.,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 b9733aab94,Malus angustifolia,165103,"","",undecided,"","","","","","",consolidation,open,"never reviewed (3 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-98c2b6032f,Malus baccata,165104,"","",undecided,"","","","","","",consolidation,open,"never reviewed (9 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+98c2b6032f,Malus baccata,165104,"","",undecided,"","","","","","",consolidation,open,"never reviewed (9 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 220be1a340,Malus fusca,77948,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-c49504e45e,Malus hupehensis,133352,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+c49504e45e,Malus hupehensis,133352,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 5261dc0c69,Malus pumila,469472,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 24b8f6b3b9,Malus pumila,"","","",note,"",Note: BABY = B.A. Bennett Herbarium Yukon. (UVic dup.). Persisting? Or established?,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 3e5812506a,Malus sieversii,425883,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 009edc0174,Malus sylvestris,61223,"","",undecided,"","","","","","",consolidation,open,"never reviewed (18 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-dd69373a67,Malva alcea,146876,"","",undecided,"","","","","","",consolidation,open,"never reviewed (6 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+dd69373a67,Malva alcea,146876,"","",undecided,"","","","","","",consolidation,open,"never reviewed (6 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 84b5399c49,Malva arborea,77950,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 4ba7a271ff,Malva moschata,55977,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 28137364ba,Malva neglecta,77952,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -2066,7 +2066,7 @@ ae4668a5b5,Matricaria discoidea,"","","",note,"",Note: Synonym Matricaria matric
 2b8740d5e3,Meconella oregana,77970,"","",accept,"","","","",Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 3217804f39,Medicago arabica,61012,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 52f4f034ce,Medicago lupulina,57056,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-7c6125f35f,Medicago minima,77971,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+7c6125f35f,Medicago minima,77971,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 f54a449ceb,Medicago polymorpha,53151,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 00725102f1,Medicago sativa,"","","",rename,Medicago sativa ssp. sativa,"","","","","",consolidation,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 0aada8549e,Medicago sativa ssp. sativa,57057,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -2085,7 +2085,7 @@ b715678c21,Mentha arvensis,58188,"","",undecided,"","","","","","",consolidation
 378998a43e,Mentha gracilis,"","","",undecided,"","","","","","",review,superseded,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 fa00819068,Mentha gracilis,"","","",reject,"",Exclude.  No records. It is a hybrid Mentha arvensis x spicata.  It should be present though you have to wait for confirmation.,"","",Frank Lomer,2026-11-27,review,standing,"",curatorial-notes-lomer_2026-11-27.csv
 18657c6f5c,Mentha gracilis,"","","",note,"",if considered synonymous with M. arvensis then this likely refers to Mentha canadensis,"","",Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-de4839852e,Mentha longifolia,77992,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+de4839852e,Mentha longifolia,77992,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 0d89b1d1c6,Mentha piperita,181525,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 596d75b79d,Mentha piperita,"","","",note,"","Garden escapee, recent convincing obs on iNat","","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 9621f0ce1d,Mentha pulegium,57116,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -2111,7 +2111,7 @@ e5fee800b4,Meum athamanticum,359468,"","",undecided,"","","","","","",consolidat
 110684cab6,Microseris bigelovii,"","","",note,"","Note: CM = (Herbarium) Carnegie Museum of Natural History; Pittsburgh, Pennsylvania","","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 52286a580b,Microsteris gracilis,61212; 61210,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 b25ca34c4d,Mirabilis nyctaginea,78084,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-0a214958da,Miscanthus sinensis,165474,"","",undecided,"","","","","","",consolidation,open,"never reviewed (7 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+0a214958da,Miscanthus sinensis,165474,"","",undecided,"","","","","","",consolidation,open,"never reviewed (7 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 b7e5d55c13,Moehringia lateriflora,165493,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 daed39c429,Moehringia macrophylla,61884,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 d9bb8c991b,Moenchia erecta,"","","",rename,Moenchia erecta ssp. erecta,"","","","","",consolidation,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -2182,7 +2182,7 @@ c1229a6ea3,Narcissus hispanicus,243514,"","",undecided,"","","","","","",consoli
 5f9c41aa94,Narcissus tazetta,56027,"","",undecided,"","","","","","",consolidation,open,"never reviewed (14 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 bb69418c0c,Narcissus × cyclazetta,1062301,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 13fe393640,Narcissus × incomparabilis,170884,"","",not established,"",persisting or waif,"","",Terry Ludwar | Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-89852c7fce,Nassella tenuissima,165660,"","",undecided,"","","","","","",consolidation,open,"never reviewed (5 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+89852c7fce,Nassella tenuissima,165660,"","",undecided,"","","","","","",consolidation,open,"never reviewed (5 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 8940af05fd,Nassella viridula,"","","",reject,"",doubtful,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 567638d3e2,Nasturtium microphyllum,204362,"","",undecided,"","","","","","",review,open,"review in progress: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
 7f1628e0db,Nasturtium microphyllum,"","","",note,"","Plausible? Though, no convincing iNat obs.","","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -2204,7 +2204,7 @@ da02b37287,Nepeta racemosa,165681,"","",undecided,"","","","","","",consolidatio
 302344e53f,Neslia paniculata,"","","",note,"",Jamie Fenneman observation up-island. Plausible? Though potentially exirpated intro,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 9deb50a067,Nicandra physalodes,78217,"","",not established,"",persisting or waif,"","",Andrew Simon | Frank Lomer | Peter Dunwiddie | David Giblin | Terry Ludwar | Matt Fairbarns,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 e9f5863e79,Nicandra physalodes,"","","",note,"",on JP/MD/FL non-established list,"","","","",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-2c4938f13a,Nicotiana sylvestris,78221,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+2c4938f13a,Nicotiana sylvestris,78221,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 326926aebd,Nigella damascena,62313,"","",not established,"",persisting or waif,"","",Andrew Simon | Frank Lomer | Peter Dunwiddie | David Giblin | Terry Ludwar | Matt Fairbarns,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 1eb31c354e,Nigella damascena,"","","",note,"",on JP/MD/FL non-established list,"","","","",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 de1e61257d,Nothochelone nemorosa,78231,"","",accept,"","","","",Terry Ludwar,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -2226,7 +2226,7 @@ c9a15ca750,Oenanthe sarmentosa,"","","",note,"",L.E. Pavlick Shawnigan Lake 1991
 7c5928094c,Oenothera biennis,62207,"","",accept,"","","","",Terry Ludwar,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 0302f4f2f7,Oenothera elata,51813,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 3952189f0e,Oenothera glazioviana,62208,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-69b2fd0183,Oenothera lindheimeri,590726,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+69b2fd0183,Oenothera lindheimeri,590726,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it, as Gaura lindheimeri, as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 9316bc2b4c,Oenothera villosa,78251,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 3302d2f332,Olea europaea,57140,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 ab73f0e3ec,Olearia paniculata,336338,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
@@ -2280,7 +2280,7 @@ f3547fde8f,Oxybasis rubra var. humilis,931679; 931680,"","",accept,"","","","",T
 58f16d2db2,Oxydendrum arboreum,133354,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 fc6026813a,Oxytropis campestris,241915; 154238,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 2109cd4212,Oxytropis campestris var. spicata,"","","",rename,Oxytropis campestris,"","","","","",consolidation,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-7a57fc4a5c,Pachyphragma macrophyllum,371906,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+7a57fc4a5c,Pachyphragma macrophyllum,371906,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name? E-Flora BC lists it, as Thlaspi macrophyllum, as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 2ce5c3801c,Packera macounii,78325,"","",accept,"","","","",Terry Ludwar,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 44c7046b1a,Paeonia lactiflora,127857,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 b61aff82a1,Pandanus odorifer,70023,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
@@ -2295,7 +2295,7 @@ d066656dd5,Papaver cambricum,807416,"","",undecided,"","","","","","",review,ope
 31b65f3888,Papaver cambricum,"","","",note,"",consider removing. Not in FPNW or BC Flora,"","","","",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 ce8e10634a,Papaver dubium,55918,"","",accept,"","","","",Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 e401b112a4,Papaver dubium,"","","",note,"",Established?,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-20ae4f62f2,Papaver orientale,166114,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
+20ae4f62f2,Papaver orientale,166114,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_working-list_2026-08-20.csv
 f207e4e1e6,Papaver orientale,"","","",note,"",consider removing. Not in FPNW or BC Flora,"","","","",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 1aba69e1d6,Papaver rhoeas,54404,"","",not established,"",persisting or waif,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 39342741ad,Papaver somniferum,78346,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -2386,12 +2386,12 @@ d5edd255ff,Phyllospadix scouleri,"","","",note,"",Note: Duplicate voucher collec
 f254a0b473,Phyllospadix serrulatus,166761,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
 d6d39a3c99,Phyllospadix torreyi,78562,"","",accept,"","","","",Andrew Simon | James Miskelly | Kristen Miskelly | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 85feeeecaf,Phyllospadix torreyi,"","","",note,"","Plausible, given record from San Juans?","","","","",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-6c739a462c,Phyllostachys aurea,78563,"","",undecided,"","","","","","",consolidation,open,"never reviewed (27 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+6c739a462c,Phyllostachys aurea,78563,"","",undecided,"","","","","","",consolidation,open,"never reviewed (27 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 3e757821ff,Phyllostachys aureosulcata,166762,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 c507075504,Phyllostachys nigra,166766,"","",undecided,"","","","","","",consolidation,open,"never reviewed (7 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 653274705e,Physalis philadelphica,51734,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 3c03882a78,Physocarpus capitatus,57249,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-282f84efbf,Phytolacca americana,48599,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+282f84efbf,Phytolacca americana,48599,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 4f1d1d6388,Picea omorika,135773,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 02e0644152,Picea sitchensis,68131,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 8429255b9d,Picris hieracioides hieracioides,237931,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
@@ -2403,9 +2403,9 @@ fa00477c74,Pinus contorta var. contorta,80130,"","",accept,"","","","",Terry Lud
 f7f892cc8a,Pinus monticola,68084,"","",accept,"","","","",Terry Ludwar,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 eaeae6756a,Pinus nigra,135790,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 6e9be8f177,Pinus ponderosa,48461,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-0c6b93f037,Pinus sylvestris,58722,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+0c6b93f037,Pinus sylvestris,58722,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 bddc98241c,Pistacia vera,122975,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-c34489a4b9,Pisum sativum,54522,"","",accept,"","","","",Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
+c34489a4b9,Pisum sativum,54522,"","",accept,"","","","",Emma Menchions,"",checklist,open,"E-Flora BC lists it as not established in BC: keep it on the checklist, or exclude it?",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 71bc5f26a2,Pisum sativum,"","","",note,"",Established?,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 49c89d9e05,Pittosporum tenuifolium,78591,"","",undecided,"","","","","","",consolidation,open,"never reviewed (6 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 2b5ec980be,Plagiobothrys chorisianus,57709,"","",reject,"",doubtful,"","",Terry Ludwar | Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -2513,7 +2513,7 @@ bcba62c0ab,Polypodium hesperium,78693,"","",accept,"","","","",Terry Ludwar | Em
 928c1c68c0,Polystichum imbricans ssp. imbricans,58763; 80164,"","",accept,"","","","",Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 f4b166eb8e,Polystichum lonchitis,78697,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 c1b1192fce,Polystichum munitum,47751,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-c6540730c0,Pontederia cordata,52599,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+c6540730c0,Pontederia cordata,52599,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 3f9b075844,Pontederia crassipes,962637,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 86b1f7f9ce,Populus alba,47570,"","",not established,"",persisting or waif,"","",Andrew Simon | Frank Lomer | Peter Dunwiddie | David Giblin | Terry Ludwar | Matt Fairbarns,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 1580e82269,Populus alba,"","","",note,"",on JP/MD/FL non-established list,"","","","",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -2521,7 +2521,7 @@ c6540730c0,Pontederia cordata,52599,"","",undecided,"","","","","","",consolidat
 b07683fc4c,Populus canescens,"","","",planted,"",doubtful; planted,"","",Terry Ludwar | Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 bf403e5c01,Populus canescens,"","","",note,"",Note: No occurrences found in Saanich Peninsula.,"","","","",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 fe47637fb7,Populus nigra,47565,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
-2af3083d2c,Populus tremula,47571,"","",undecided,"","","","","","",consolidation,open,"never reviewed (6 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+2af3083d2c,Populus tremula,47571,"","",undecided,"","","","","","",consolidation,open,"never reviewed (6 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 0fa1c2e084,Populus tremuloides,54840,"","",accept,"","","","",Andrew Simon | Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 62d630f5cc,Populus tremuloides,"","","",note,"",Populus tremuloides var. vancouveriana?,"","",Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 5f5bdec7da,Populus trichocarpa,78699,"","",accept,"","","","",Terry Ludwar,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -2594,7 +2594,7 @@ a45fe119c8,Prunella vulgaris var. lanceolata,"","","",note,"","variety according
 55f70a4364,Prunus cerasifera,55837,"","",accept,"","","","",Terry Ludwar | Andrew Simon | Ian Cruickshank,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 21190cd330,Prunus cerasifera,"","","",note,"","planted, persisting, naturalized?","","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 03008bfe85,Prunus cerasus,68763,"","",undecided,"","","","","","",consolidation,open,"never reviewed (6 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-fe0a610d13,Prunus domestica,63735,"","",undecided,"","","","","","",consolidation,open,"never reviewed (61 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+fe0a610d13,Prunus domestica,63735,"","",undecided,"","","","","","",consolidation,open,"never reviewed (61 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 1391e18900,Prunus emarginata,63905,"","",accept,"","","","",Terry Ludwar,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 69cfcbcbff,Prunus hortulana,167464,"","",planted,"",doubtful; planted,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 343e866265,Prunus hortulana,"","","",note,"",Single duplicated observation. Likely misidentification of another Prunus? Or planted,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -2614,12 +2614,12 @@ b614f09bc0,Prunus serotina var. serotina,54834,"","",undecided,"","","","","",""
 6d81376eb2,Prunus spinosa,55811,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 cc3b5a7a68,Prunus virginiana,63900; 54835,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 3a9a49d603,Prunus virginiana,"","","",note,"",PRUNUS VIRGINIANA = Note: (var. demissa) ID K.I. Beamish 1962 ; Retain binomial,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-e401315dc3,Pseudognaphalium luteoalbum,53083,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
+e401315dc3,Pseudognaphalium luteoalbum,53083,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,open,"E-Flora BC lists it as not established in BC: keep it on the checklist, or exclude it?",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 7c87320bf6,Pseudognaphalium stramineum,53089,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 e02267d022,Pseudognaphalium stramineum,"","","",note,"",Records of FSP on p. 95 under Gnaphalium chilense. UBC V49038 T.M.C. Taylor Saanichton 1952. (under synonym Gnaphalium chilense). or V.E.L. Goddard Saanichton area 1932. (not sure where this record is from).  Who is WAN? These records are confused,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 d2ffc2df28,Pseudognaphalium thermale,78765,"","",accept,"","","","",Terry Ludwar | Andrew Simon,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 2b11cc1a62,Pseudognaphalium thermale,"","","",note,"",This occurrence found under Gnaphalium microcephalum Nutt. var. thermale (E.E. Nelson) G.W. Douglas = Pseudognaphalium thermale (E.E. Nelson) G.L. Nesom,"","","","",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-9b03918f3c,Pseudosasa japonica,167508,"","",accept,"","","","",Andrew Simon,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
+9b03918f3c,Pseudosasa japonica,167508,"","",accept,"","","","",Andrew Simon,"",checklist,open,"E-Flora BC lists it as not established in BC: keep it on the checklist, or exclude it?",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 f80c313371,Pseudosasa japonica,"","","",note,"",not in FPNW or BC Flora,"","",Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 cf14b6657c,Pseudotsuga menziesii,"","","",rename,Pseudotsuga menziesii var. menziesii,"","","","","",consolidation,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 154a653d73,Pseudotsuga menziesii var. menziesii,63910; 48256,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -2651,7 +2651,7 @@ ff1b102718,Pulsatilla vulgaris,60786,"","",undecided,"","","","","","",consolida
 226a4945e4,Puschkinia scilloides,128724,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 3513e19c58,Pyracantha angustifolia,54053,"","",undecided,"","","","","","",consolidation,open,"never reviewed (6 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 539ff457a4,Pyracantha coccinea,57254,"","",accept,"","","","",Terry Ludwar,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-b9d09fb6b9,Pyracantha fortuneana,78791,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+b9d09fb6b9,Pyracantha fortuneana,78791,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 75845c0ec8,Pyrola aphylla,630966,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 b5b72a71a6,Pyrola asarifolia,78793,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 da34a68c98,Pyrola asarifolia,"","","",note,"",Note: ssp. asarifolia. Also 1941-07-09 T.M.C. Taylor UBC V108531 Saanichton subsp. bracteata,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -2713,10 +2713,10 @@ f936c77b55,Ranunculus sceleratus,"","","",note,"",retain binomial. Reports local
 a266d455e2,Raphanus raphanistrum,55411,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 5af8822369,Raphanus sativus,995125,"","",accept,"","","","",Terry Ludwar | Emma Menchions | AM,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 68cac7b2ef,Raphanus sativus,"","","",note,"","one research grade iNat observation, supported by sedge queen","","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-d30633248c,Rapistrum rugosum,78835,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+d30633248c,Rapistrum rugosum,78835,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 bb7acd8ba8,Reseda alba,"","","",not established,"",persisting or waif,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 ddf820f301,Reseda alba,"","","",note,"",No records in area on iNat. Likely waif and/or extirpated,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-6255ac49b4,Reseda luteola,78839,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+6255ac49b4,Reseda luteola,78839,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 2af3c24b7c,Rheum rhabarbarum,51251,"","",undecided,"","","","","","",consolidation,open,"never reviewed (8 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 6c4735adde,Rhinanthus minor ssp. groenlandicus,1047010,"","",undecided,"","","","","","",review,open,"review in progress: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
 67b232bdf9,Rhinanthus minor ssp. groenlandicus,"","","",note,"",Note: WTU = Washington University. Seems to prefer mountainous/ subalpine habitat given closest iNat obs. Seems unlikely. Perhaps reassign to this row to Rhinanthus minor?,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -2741,7 +2741,7 @@ cb0e1d219f,Ribes bracteosum,78852,"","",accept,"","","","",Terry Ludwar | Emma M
 d3913af7de,Ribes lacustre,78858,"","",accept,"","","","",Terry Ludwar | Randal Adam Martin | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 7c2c427419,Ribes laxiflorum,78860,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 23ca0a4aaf,Ribes lobbii,78861,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-ecf85c01f9,Ribes nigrum,54430,"","",undecided,"","","","","","",consolidation,open,"never reviewed (8 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+ecf85c01f9,Ribes nigrum,54430,"","",undecided,"","","","","","",consolidation,open,"never reviewed (8 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 473de7adbc,Ribes rubrum,54431,"","",planted,"",persisting or waif; planted,"","",James Miskelly | Emma Menchions,"",review,superseded,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 7ccd58aefc,Ribes rubrum,54431,"","",planted,"",Exclude.  Probably wild on the Saanich Peninsula but no herbarium records and iNat photos are from gardens or unconvincing.,"","",Frank Lomer,2026-11-27,review,standing,"",curatorial-notes-lomer_2026-11-27.csv
 9e54fa9035,Ribes rubrum,"","","",note,"",Unclear whether non-established or established. Some observations maybe indiate escapee: https://www.inaturalist.org/observations/203833278.,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -2820,7 +2820,7 @@ f241a1f6c8,Rudbeckia hirta var. pulcherrima,62741,"","",planted,"",planted,"",""
 8ef7306050,Rumex acetosella,53195,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 2b174397fd,Rumex conglomeratus,57215,"","",accept,"","","","",Terry Ludwar,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 123830ec25,Rumex crispus,53197,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-5d8a480459,Rumex hydrolapathum,371574,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+5d8a480459,Rumex hydrolapathum,371574,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 af66f9ec36,Rumex longifolius,168241,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 db4b62fc46,Rumex maritimus,"","","",rename,Rumex maritimus ssp. fueginus,"","","","","",consolidation,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 39455f69b2,Rumex maritimus ssp. fueginus,78903,"","",accept,"","","","",Terry Ludwar | James Miskelly | Kristen Miskelly | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -2830,7 +2830,7 @@ c8ee36d6ed,Rumex maritimus ssp. fueginus,"","","",note,"",RUMEX MARITIMUS SSP. F
 0ee2b37471,Rumex occidentalis,61086,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 820acaa4c0,Rumex patientia,168248,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 91b3a472dc,Rumex persicarioides,78908,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-86334a5bfc,Rumex pseudonatronatus,168249,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+86334a5bfc,Rumex pseudonatronatus,168249,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 3e8504c5b5,Rumex pulcher,60232,"","",undecided,"","","","","","",consolidation,open,"never reviewed (3 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 1fca85c7ab,Rumex salicifolius,60233; 78910,"","",accept,"","","","",Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 efe63fc3f9,Rumex sanguineus,168250,"","",accept,"","","","",Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -2867,7 +2867,7 @@ f0c80d1236,Salix boothii,"","","",note,"","Unlikely, likely misidentified.","","
 c691248355,Salix candida,168322,"","",undecided,"","","","","","",review,open,"review in progress: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
 4f7e9aca71,Salix candida,"","","",note,"",JM will ask Adolf,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 f355048bb5,Salix caprea,55846,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-8e699869de,Salix cinerea,168326,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+8e699869de,Salix cinerea,168326,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 17f10b9b0d,Salix exigua,59008,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 fcc1b1c4ac,Salix fragilis,495238,"","",undecided,"","","","","","",review,superseded,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 288db3df41,Salix fragilis,495238,"","",reject,"",Exclude for now.  Probably present but you need a specimen and a confirming ground observation.,"","",Frank Lomer,2026-11-27,review,standing,"",curatorial-notes-lomer_2026-11-27.csv
@@ -2887,7 +2887,7 @@ df1f3f2d72,Salix pseudomonticola,"","","",note,"",Single record,"","",Emma Mench
 8038567251,Salix scouleriana,71076,"","",accept,"","","","",Terry Ludwar,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 2f961a076b,Salix sitchensis,61100,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 09bc124da4,Salix × pendulina,181862,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-fe435d67f3,Salpichroa origanifolia,78954,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+fe435d67f3,Salpichroa origanifolia,78954,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 4690912755,Salvia microphylla,168386,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 05d7c28783,Salvia nemorosa,168387,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 7ac5b186cb,Sambucus cerulea,143799,"","",accept,"","","","",Terry Ludwar,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -2916,7 +2916,7 @@ cf941d7c39,Sasa veitchii,424048,"","",undecided,"","","","","","",consolidation,
 789fcce01f,Saxifraga mertensiana,"","","",note,"",Only records from original flora.,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 88211c4587,Saxifraga tridactylites,168479,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 d36f4596bb,Saxifraga umbrosa,207679,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-648ea2152a,Scabiosa ochroleuca,168481,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+648ea2152a,Scabiosa ochroleuca,168481,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 2fa117b151,Scandix pecten-veneris,56843,"","",undecided,"","","","","","",review,open,"review in progress: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
 ae17fbcc41,Scandix pecten-veneris,"","","",note,"","Unsure whether planted, persisting, or naturalized","","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 5374e1fdee,Sceptridium multifidum,78990,"","",accept,"","","","",Terry Ludwar,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -2934,8 +2934,8 @@ d182cc954b,Schoenoplectus subterminalis,"","","",note,"",Good records from Theti
 669744cb88,Schoenoplectus tabernaemontani,"","","",note,"",One convincing iNat observation from James Miskelly,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 f85f7fce0e,Sciadopitys verticillata,129057,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 8b8f6c522a,Scilla bifolia,56934,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-37ad5410fa,Scilla forbesii,68357,"","",undecided,"","","","","","",consolidation,open,"never reviewed (315 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-801da49454,Scilla forbesii × luciliae,874286,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+37ad5410fa,Scilla forbesii,68357,"","",undecided,"","","","","","",consolidation,open,"never reviewed (315 records): accept, exclude, or another name? E-Flora BC lists it, as Chionodoxa forbesii, as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+801da49454,Scilla forbesii × luciliae,874286,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it, as Chionodoxa forbesii, as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 97dc70e5c6,Scilla luciliae,244100,"","",not established,"",persisting or waif,"","",Andrew Simon | Frank Lomer | Peter Dunwiddie | David Giblin | Terry Ludwar | Matt Fairbarns,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 f174dcb2b9,Scilla luciliae,"","","",note,"",on JP/MD/FL non-established list ; consider removing. not in FPNW. No iNat observations,"","","","",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 f63430dd6e,Scilla peruviana,244096,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
@@ -3027,7 +3027,7 @@ a79cc346f4,Solanum physalifolium var. nitidibaccatum,79142; 120519; 406080,"",""
 bc2d9fc8af,Solanum triflorum,"","","",undecided,"","","","","","",review,open,"review in progress: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
 4fbd32894d,Solanum triflorum,"","","",note,"",???  Where did this record come from?,"","",Frank Lomer,2026-11-27,review,standing,"",curatorial-notes-lomer_2026-11-27.csv
 d9a5377424,Solanum triflorum,"","","",note,"",consider removing? No records aside from the original flora.,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-3d5d8597ec,Solanum tuberosum,53858,"","",undecided,"","","","","","",consolidation,open,"never reviewed (7 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+3d5d8597ec,Solanum tuberosum,53858,"","",undecided,"","","","","","",consolidation,open,"never reviewed (7 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 dfe743c5a5,Soleirolia soleirolii,79147,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 a7adc9a349,Solidago altissima,79148,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 496980ef07,Solidago canadensis,"","","",rename,Solidago lepida,"","","","","",consolidation,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -3052,7 +3052,7 @@ d1ab92b473,Sonchus arvensis ssp. uliginosus,"","","",note,"",RBCM V156784 unknow
 3a73cbabc9,Sonchus asper,"","","",note,"",UBC V11780 J.W. Eastham Saanich Spit 1940.,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 bbb5ac668c,Sonchus glaucescens,487093,"","",reject,"",doubtful,"","",Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 935e86f524,Sonchus oleraceus,53294,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-21f393fd5b,Sorbaria sorbifolia,169144,"","",undecided,"","","","","","",consolidation,open,"never reviewed (3 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+21f393fd5b,Sorbaria sorbifolia,169144,"","",undecided,"","","","","","",consolidation,open,"never reviewed (3 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 22369e6394,Sorbus americana,54265,"","",undecided,"","","","","","",consolidation,open,"never reviewed (5 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 f5c58b0aca,Sorbus aucuparia,56063,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 5bec0beac8,Sorbus intermedia,1277895,"","",reject,"",doubtful,"","",Emma Menchions | AM,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -3137,7 +3137,7 @@ a3639233d6,Symphyotrichum foliaceum,"","","",note,"","UBC V9566 J.R. Anderson Cl
 9d5a474f2f,Symphyotrichum lanceolatum var. hesperium,"","","",reject,"",doubtful,"","",Terry Ludwar | Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 364162b204,Symphyotrichum lanceolatum var. hesperium,"","","",note,"",RBCM V177498 D. Calverley Bear Hills 1958.,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 8a790bbb96,Symphyotrichum lanceolatum var. hesperium,"","","",note,"",Symphyotrichum lanceolatum var. hesperium,"","","","",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-30b9f073bd,Symphyotrichum novi-belgii var. novi-belgii,169474,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
+30b9f073bd,Symphyotrichum novi-belgii var. novi-belgii,169474,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name? E-Flora BC lists it, as Symphyotrichum novi-belgii, as not established in BC.",Saanich_Tracheophyta_working-list_2026-08-20.csv
 45a5b8b703,Symphyotrichum novi-belgii var. novi-belgii,"","","",note,"",not in FPNW but in BC Flora,"","","","",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 7d2ca02ac0,Symphyotrichum spathulatum,"","","",reject,"",doubtful,"","",Terry Ludwar | Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 ee2b53bb3b,Symphyotrichum spathulatum,"","","",note,"","CMN Cat. No. 407469 C.H. Shaw Goldstream 1905. CMN = Carnegie Museum of Natural History, Pittsburgh, Pennsylvania. Synonym: Aster occidentalis var. intermedius.","","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -3156,8 +3156,8 @@ fee39b54ca,Syringa meyeri,429454,"","",undecided,"","","","","","",consolidation
 cf20f61f34,Tagetes lunulata,153954,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 a116887e47,Tagetes patula,777243,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 4e7d6045e4,Tamarix chinensis,56013,"","",undecided,"","","","","","",consolidation,open,"never reviewed (5 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-ebeee748ab,Tamarix parviflora,56011,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
-9f2c337294,Tamarix ramosissima,56015,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
+ebeee748ab,Tamarix parviflora,56011,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_working-list_2026-08-20.csv
+9f2c337294,Tamarix ramosissima,56015,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_working-list_2026-08-20.csv
 b63179b9c0,Tanacetum parthenium,54520,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 b4cf049d5a,Tanacetum parthenium,"","","",note,"",RBCM V169146 C. Knighton RBCM Native Plant Garden 1997.,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 fb9facb522,Tanacetum vulgare,55971,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -3167,7 +3167,7 @@ c13b60a9f8,Taraxacum erythrospermum,79317,"","",accept,"","","","",Terry Ludwar,
 be61879831,Taraxacum lacistophyllum,747262,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 64a20be464,Taraxacum officinale,47602,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 57487e0730,Taraxacum officinale,"","","",note,"","Note: CMN = Canadian Museum of Nature, Ottawa. This is the most widespread species of dandelion in North America, and it is now found worldwide (Brouillet 2010) (E-Flora B.C.)","","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-fa365b8a19,Taxus baccata,47553,"","",undecided,"","","","","","",review,open,"review in progress: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
+fa365b8a19,Taxus baccata,47553,"","",undecided,"","","","","","",review,open,"review in progress: accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_working-list_2026-08-20.csv
 342a471ddf,Taxus baccata,"","","",note,"",Commonly planted; naturalized in some places? Review,"","",Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 b37f43e67c,Taxus brevifolia,55209,"","",accept,"","","","",Andrew Simon | Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 78c6d90e65,Taxus cuspidata,133386,"","",accept,"","","","",Andrew Simon,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -3196,7 +3196,7 @@ d13d49fcf1,Tiarella trifoliata var. unifoliata,"","","",accept,"","","","",Terry
 733675392e,Tiarella trifoliata var. unifoliata,"","","",note,"",Note: F.S.P. = Flora of the Saanich Peninsula A.F. Szczawinski & A.S. Harrison 1972. No modern inat records.,"","",Randal Adam Martin,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 3d7159e96a,Tilia americana,54854,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 6579c62073,Tilia cordata,132600,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-77f0b1e02a,Tilia platyphyllos,169761,"","",undecided,"","","","","","",consolidation,open,"never reviewed (7 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+77f0b1e02a,Tilia platyphyllos,169761,"","",undecided,"","","","","","",consolidation,open,"never reviewed (7 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 2366089eaa,Tolmiea menziesii,128848,"","",accept,"","","","",Terry Ludwar,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 92d8ee208c,Torilis arvensis ssp. arvensis,56846,"","",accept,"","","","",Randal Adam Martin,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 fadc12d359,Torilis arvensis ssp. arvensis,"","","",note,"",Stace 2019 (British Flora) doesn't recognize ssp.,"","",Randal Adam Martin,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -3276,7 +3276,7 @@ b0920d6b7c,Trisetum flavescens,"","","",note,"",Note: . N.B. FL states probably 
 7b70d3a6fd,Triteleia hyacinthina,"","","",note,"",J.R. Anderson Beacon Hill 1899. W. Taylor Victoria 1913. P. Nagy Mt Finlayson 1995.,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 953b784d77,Triteleia laxa,51085,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 d3a26bc5ad,Triticum aestivum,64161,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
-a5e7a67371,Tropaeolum majus,54329,"","",undecided,"","","","","","",consolidation,open,"never reviewed (5 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+a5e7a67371,Tropaeolum majus,54329,"","",undecided,"","","","","","",consolidation,open,"never reviewed (5 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 6d1e6f2690,Tsuga heterophylla,48254,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 3f5b0af2b0,Tsuga mertensiana,68089,"","",reject,"",doubtful,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 0c01765d6e,Tsuga mertensiana,"","","",note,"","Certainly in broader region, but unlikely for study area","","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -3300,7 +3300,7 @@ ef107d5e75,Ulmus alata,"","","",note,"",Endemic to the woodlands of the southeas
 ab578b7259,Ulmus glabra,170056,"","",undecided,"","","","","","",consolidation,open,"never reviewed (26 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 086ff42b2e,Ulmus procera,1567961; 79461,"","",planted,"",planted,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 d8cb874a6d,Ulmus pumila,79463,"","",undecided,"","","","","","",consolidation,open,"never reviewed (9 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-e533ff36c5,Ulmus rubra,54860,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+e533ff36c5,Ulmus rubra,54860,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 479bfb2ce7,Umbellularia californica,48807,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 f7468f2485,Uropappus lindleyi,"","","",accept,"","","","",Terry Ludwar,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 42187ee1dc,Uropappus lindleyi,"","","",note,"","Note: S1 (Critically Imperiled, Red List; BCCDC) 1974 RBCM V078426 H. Janszen [locality and coordinates withheld; status in British Columbia] 1974. or BC Conservation Data Centre Species Occurrence Report H. Janszen Saturna Island, Elliot","","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
@@ -3340,7 +3340,7 @@ fc32e22d7d,Veratrum viride,"","","",rename,Veratrum viride var. eschscholzianum,
 b31e738259,Veratrum viride var. eschscholzianum,79484,"","",accept,"","","","",Terry Ludwar | Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 8b2dbaecb5,Verbascum blattaria,59028,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 2e8b7f6d5e,Verbascum bombyciferum,79485,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-ad43f9df24,Verbascum nigrum,56164,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+ad43f9df24,Verbascum nigrum,56164,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 fc4aa466c6,Verbascum phlomoides,170140,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
 2f64305302,Verbascum phoeniceum,170141,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 156cbee1b1,Verbascum speciosum,79486,"","",undecided,"","","","","","",consolidation,open,"never reviewed (6 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
@@ -3350,7 +3350,7 @@ ee061fdf74,Verbena bonariensis,79487,"","",not established,"",persisting or waif
 1563795a7e,Verbena bonariensis,"","","",note,"",on JP/MD/FL non-established list,"","","","",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 542a828134,Verbena hastata,60251,"","",reject,"",doubtful,"","",Terry Ludwar | Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 b97f831196,Verbena hastata,"","","",note,"",Listed in A Preliminary Catalogue of the Flora of Vancouver and Queen Chalotte Islands as occurring in Victoria ... Consider deleting. The singular iNat obs looks planted,"","",Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-a4c00f32ee,Verbena officinalis,56163,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+a4c00f32ee,Verbena officinalis,56163,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 28c155ceca,Veronica americana,"","","",rename,Veronica beccabunga var. americana,"","","","","",consolidation,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 aee0306856,Veronica anagallis-aquatica,57858,"","",undecided,"","","","","","",consolidation,open,"never reviewed (4 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 667c148a53,Veronica arvensis,55748,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -3376,11 +3376,11 @@ cb5035bc66,Veronica serpyllifolia,55749,"","",accept,"","","","",Terry Ludwar | 
 9ae5778038,Veronica umbrosa,859269,"","",undecided,"","","","","","",consolidation,open,"never reviewed (3 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 96776ae56d,Viburnum carlcephalum,493742,"","",undecided,"","","","","","",consolidation,open,"never reviewed (3 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 0eb9515141,Viburnum carlesii,126708,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-a3df06d0e9,Viburnum lantana,124741,"","",undecided,"","","","","","",consolidation,open,"never reviewed (3 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+a3df06d0e9,Viburnum lantana,124741,"","",undecided,"","","","","","",consolidation,open,"never reviewed (3 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 484ffd7de5,Viburnum luzonicum,604293,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 ec67cb1507,Viburnum opulus,55969,"","",accept,"","","","",Terry Ludwar | James Miskelly | Kristen Miskelly | Emma Menchions | Andrew Simon,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
 b0da24c9de,Viburnum opulus,"","","",note,"","Typically an interior species, potentially introduced on the coast. Not in region currently as wild plant? Unclear whether wild plant or persisting where its planted","","",James Miskelly,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
-90e98c8cb8,Viburnum plicatum,170203,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+90e98c8cb8,Viburnum plicatum,170203,"","",undecided,"","","","","","",consolidation,open,"never reviewed (2 records): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 12accd648e,Viburnum tinus,82666,"","",not established,"",persisting or waif,"","",Andrew Simon | Frank Lomer | Peter Dunwiddie | David Giblin | Terry Ludwar | Matt Fairbarns | Emma Menchions,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 8f94819d2c,Viburnum tinus,"","","",note,"",on JP/MD/FL non-established list,"","","","",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 0d9945fdef,Vicia americana,53320,"","",accept,"","","","",Terry Ludwar | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv
@@ -3432,7 +3432,7 @@ e93b9c48fb,Viola sororia,"","","",note,"",Note: Re-identified as V. howellii.  N
 5770d3790e,Viola tricolor var. tricolor,55739,"","",undecided,"","","","","","",review,open,"review remaining: accept, exclude, or another name?",Saanich_Tracheophyta_working-list_2026-08-20.csv
 de8dcf62d3,Viola tricolor var. tricolor,"","","",note,"",Pl@ntNet automatically identified occurrences,"","",Terry Ludwar,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 bba09de619,Viola × williamsii,1446403,"","",undecided,"","","","","","",consolidation,open,"never reviewed (6 records): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
-d0461341e2,Vitis riparia,119936,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name?",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+d0461341e2,Vitis riparia,119936,"","",undecided,"","","","","","",consolidation,open,"never reviewed (1 record): accept, exclude, or another name? E-Flora BC lists it as not established in BC.",Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
 71eee6f8f4,Vitis vinifera,79519,"","",reject,"",doubtful,"","",Andrew Simon | Harvey Janszen,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 d0871a25d6,Vitis vinifera,"","","",note,"",not present,"","",Andrew Simon,"",review,standing,"",Saanich_Tracheophyta_working-list_2026-08-20.csv
 9f81f20ff1,Vulpia bromoides,77136,"","",accept,"","","","",Terry Ludwar | Randal Adam Martin | Emma Menchions,"",checklist,standing,"",Saanich_Tracheophyta_ultimate-list_2026-11-15.csv

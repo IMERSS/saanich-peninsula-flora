@@ -64,16 +64,8 @@ timedWrite(annotated, annotated_file)
 # historical taxon found again since 2000, so that one found again only in records now suspended, e.g. of a planted
 # population, is "unconfirmed" again. Only these values on its line of the summary are changed
 suspended <- annotated %>% filter(excludeFromEP)
-taxa <- timedFread(taxa_file)
+taxa <- read_summary(taxa_file)
 lines <- readLines(taxa_file, encoding = "UTF-8")
-
-# Replace the value of one field of a line of the CSV file as written, any quoted field before it being taken whole
-set_field <- function (line, column, value) {
-  pattern <- paste0("^((?:\"(?:[^\"]|\"\")*\"|[^,]*),){", column - 1, "}")
-  prefix <- str_extract(line, pattern)
-  rest <- substr(line, nchar(prefix) + 1, nchar(line))
-  paste0(prefix, sub("^[^,]*", value, rest))
-}
 
 ep_column <- which(names(taxa) == "solow_EP")
 status_column <- which(names(taxa) == "reportingStatus")

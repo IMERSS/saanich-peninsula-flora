@@ -89,7 +89,7 @@ has_notes <- function (history) {
 
 # The list's taxa which are still on the checklist - see checklist_rows in scripts/utils.R
 rawList <- checklist_rows(timedFread(list_file))
-taxa <- timedFread(project$summaryFile) %>%
+taxa <- read_summary() %>%
   filter(!is.na(scientificName) & scientificName != "") %>%
   select(id, scientificName) %>%
   distinct(scientificName, .keep_all = TRUE)

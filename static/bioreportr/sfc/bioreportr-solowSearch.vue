@@ -3,6 +3,7 @@
 <script src="%imerss-bioinfo/src/client/js/i6/imerss-core.js"></script>
 <script src="%imerss-bioinfo/src/client/js/i6/filters.js"></script>
 <script src="%imerss-bioinfo/src/client/js/i6/checklist.js"></script>
+<script src="../js/story.js"></script>
 <script>
 "use strict";
 
@@ -13,11 +14,11 @@ fluid.def("bioreportr.solowSearch", {
     controlId: "mxcw-solow-search",
     placeholder: "Search taxa ...",
     minLength: 2,
-    renderSuggestion: "hortis.autocompleteSuggestionForTaxonRow",
+    renderSuggestion: "bioreportr.taxonSuggestion",
     renderInputValue: "hortis.autocompleteInputForTaxonRow",
     // The species picked shows the button clearing the search, as the checklist's does
     filterState: "{solowTaxa}.selectedTaxon",
-    queryAutocomplete: "$method:hortis.checklist.querySearch({solowTaxa}.taxaFilters.allOutput, {0}:query, {1}:callback, {self}.maxSuggestions)",
+    queryAutocomplete: "$method:bioreportr.searchTaxa({solowTaxa}.taxaFilters.allOutput, {0}:query, {1}:callback, {self}.maxSuggestions)",
     confirmAutocomplete: "$method:bioreportr.solowSearch.confirm({solowTaxa}.taxaTable, {0}:selection, {global}.document, {global})",
     reset: "$method:bioreportr.solowSearch.reset({solowTaxa}.taxaTable, {self}.controlId, {global}.document)"
 });
