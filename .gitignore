@@ -23,3 +23,9 @@ workflow/working_list/*_penultimate_list*.csv
 
 # The records pooled from the sources, written by every run of the workflow: larger than GitHub takes
 workflow/synthesized
+
+# The pages by which the story's taxa and panes are shared, written by every "npm run story" and published in docs
+static/story/taxon-*.html
+static/story/region-*.html
+static/story/selection-*.html
+static/story/pane-*.html

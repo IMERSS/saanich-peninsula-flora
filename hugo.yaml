@@ -100,6 +100,8 @@ params:
   # full, since sites fetching it need an absolute address, which relativeUrls would otherwise not give
   images:
     - "https://imerss.github.io/saanich-peninsula-flora/local/images/social-preview-camas.jpg"
+  imageSize: [1200, 630]
+  imageAlt: A camas in flower, drawn over the forest's edge
   # The site's address on GitHub Pages, from which a shared page gives its own address in full as its og:url - see
   # layouts/partials/opengraph.html. Facebook follows og:url, and a bare "/story/" led it to the root of github.io.
   # baseURL itself stays "/", since relativeUrls makes every link within the site relative to it
