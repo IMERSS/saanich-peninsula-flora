@@ -1,0 +1,3 @@
+institutionCode,occurrenceID,recordedBy,establishmentMeans,occurrenceStatus,eventDate,countryCode,stateProvince,taxonID,scientificName,kingdom,phylum
+EMBL-EBI,MG219733,J.M. Macoun,introduced,present,1884-06-03,CA,British Columbia,58812,Cotula coronopifolia,Plantae,Tracheophyta
+EMBL-EBI,CCDB-18345-A10,A. Ceska,native,present,1982-09-26,CA,British Columbia,76783,Eleocharis parvula,Plantae,Tracheophyta

@@ -705,7 +705,8 @@ id,parentId,iNaturalistTaxonName,commonName,rank,iNaturalistTaxonImage
 514011,52327,Chenopodiastrum,maple and nettle-leaved goosefoots,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/32073392/medium.jpg
 537967,51287,Bellardia viscosa,Yellow Glandweed,species,https://static.inaturalist.org/photos/31449/medium.jpg
 543175,52689,Sambucus racemosa arborescens,Coastal Red Elder,variety,https://inaturalist-open-data.s3.amazonaws.com/photos/7357995/medium.jpeg
-545973,319976,Erythranthe nasuta,shy monkeyflower,species,https://inaturalist-open-data.s3.amazonaws.com/photos/117995360/medium.jpeg
+545973,319976,Erythranthe nasuta,little yellow monkey-flower,species,https://inaturalist-open-data.s3.amazonaws.com/photos/117995360/medium.jpeg
+865336,319976,Erythranthe sookensis,shy monkeyflower,species,https://inaturalist-open-data.s3.amazonaws.com/photos/121073014/medium.jpeg
 564969,564913,Chamaenerion angustifolium,fireweed,species,https://inaturalist-open-data.s3.amazonaws.com/photos/589344702/medium.jpg
 734821,51890,Petrosedum,,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/105160533/medium.jpeg
 771653,47122,Ulex,Gorses,genus,https://static.inaturalist.org/photos/2107349/medium.jpg

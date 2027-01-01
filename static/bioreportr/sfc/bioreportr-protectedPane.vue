@@ -999,7 +999,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <section class="mxcw-pa-card-summary" data-key="" style="--pa-colour: #eefaff">
 <h3 class="mxcw-pa-summary-title">All protected and conserved areas</h3>
-<p class="mxcw-pa-summary-text">Based on our current knowledge, 81 percent of the 670 native vascular plant species known to the peninsula have been reported within its protected and conserved areas, from national park reserve and ecological reserves to regional parks and lands held by conservancies. The other 127 have so far been recorded only outside them.</p>
+<p class="mxcw-pa-summary-text">Based on our current knowledge, 81 percent of the 671 native vascular plant species known to the peninsula have been reported within its protected and conserved areas, from national park reserve and ecological reserves to regional parks and lands held by conservancies. The other 128 have so far been recorded only outside them.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat">
 <b>43</b>
@@ -1021,11 +1021,11 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </section>
 <section class="mxcw-pa-card-summary" data-key="Unprotected native plant diversity" hidden style="--pa-colour: #e07a5f">
 <h3 class="mxcw-pa-summary-title">Unprotected native plant diversity</h3>
-<p class="mxcw-pa-summary-subtitle">127 species · 804 records</p>
-<p class="mxcw-pa-summary-text">127 native species, 19 percent of the native plant diversity known to the peninsula, have so far been reported only outside its protected and conserved areas. The map's grid shows where their records lie - the places where protection does not yet reach this part of the flora, or where it has yet to be looked for within the protected areas.</p>
+<p class="mxcw-pa-summary-subtitle">128 species · 827 records</p>
+<p class="mxcw-pa-summary-text">128 native species have so far been reported only outside protected and conserved areas. The grid on the map shows where they have been recorded.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Unprotected native plant diversity" role="button" tabindex="0">
-<b>127</b>
+<b>128</b>
 <span>native species · 19% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Unprotected native plant diversity · species of conservation concern" role="button" tabindex="0">
@@ -1041,10 +1041,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <section class="mxcw-pa-card-summary" data-key="National park reserve" hidden style="--pa-colour: #5a96d2">
 <h3 class="mxcw-pa-summary-title">National park reserve</h3>
 <p class="mxcw-pa-summary-subtitle">1 area · 1,296 hectares</p>
-<p class="mxcw-pa-summary-text">The national park reserve holds 29 percent of the native plant diversity known to the peninsula: 193 of its 670 native vascular plant species have been reported within it.</p>
+<p class="mxcw-pa-summary-text">192 of the 671 native vascular plant species have been reported within the national park reserve.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="National park reserve · native species" role="button" tabindex="0">
-<b>193</b>
+<b>192</b>
 <span>native species · 29% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="National park reserve · species of conservation concern" role="button" tabindex="0">
@@ -1056,7 +1056,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species reported in no other category</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>1,686</b>
+<b>1,689</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1064,11 +1064,11 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <section class="mxcw-pa-card-summary" data-key="Ecological reserve" hidden style="--pa-colour: #decb90">
 <h3 class="mxcw-pa-summary-title">Ecological reserves</h3>
 <p class="mxcw-pa-summary-subtitle">4 areas · 445 hectares</p>
-<p class="mxcw-pa-summary-text">Ecological reserves hold 26 percent of the native plant diversity known to the peninsula: 171 of its 670 native vascular plant species have been reported within them.</p>
+<p class="mxcw-pa-summary-text">171 of the 671 native vascular plant species have been reported within ecological reserves.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Ecological reserve · native species" role="button" tabindex="0">
 <b>171</b>
-<span>native species · 26% of the native flora</span>
+<span>native species · 25% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Ecological reserve · species of conservation concern" role="button" tabindex="0">
 <b>18</b>
@@ -1079,7 +1079,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species reported in no other category</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>1,731</b>
+<b>1,738</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1104,10 +1104,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <section class="mxcw-pa-card-summary" data-key="Provincial park" hidden style="--pa-colour: #8cc084">
 <h3 class="mxcw-pa-summary-title">Provincial parks</h3>
 <p class="mxcw-pa-summary-subtitle">4 areas · 1,810 hectares</p>
-<p class="mxcw-pa-summary-text">Provincial parks hold 52 percent of the native plant diversity known to the peninsula: 347 of its 670 native vascular plant species have been reported within them.</p>
+<p class="mxcw-pa-summary-text">348 of the 671 native vascular plant species have been reported within provincial parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Provincial park · native species" role="button" tabindex="0">
-<b>347</b>
+<b>348</b>
 <span>native species · 52% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Provincial park · species of conservation concern" role="button" tabindex="0">
@@ -1115,11 +1115,11 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Provincial park · found in no other category" role="button" tabindex="0">
-<b>29</b>
+<b>28</b>
 <span>species reported in no other category</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>20,339</b>
+<b>20,648</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1136,7 +1136,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </li>
 <li>
 <span class="mxcw-pa-link" data-select="ȽÁU,WELṈEW̱/John Dean Park" role="button" tabindex="0">ȽÁU,WELṈEW̱/John Dean Park</span>
-<b>146</b>
+<b>147</b>
 </li>
 </ol>
 </div>
@@ -1144,22 +1144,22 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <section class="mxcw-pa-card-summary" data-key="Migratory bird sanctuary" hidden style="--pa-colour: #9fd0e0">
 <h3 class="mxcw-pa-summary-title">Migratory bird sanctuaries</h3>
 <p class="mxcw-pa-summary-subtitle">3 areas · 2,119 hectares</p>
-<p class="mxcw-pa-summary-text">Migratory bird sanctuaries hold 43 percent of the native plant diversity known to the peninsula: 285 of its 670 native vascular plant species have been reported within them.</p>
+<p class="mxcw-pa-summary-text">285 of the 671 native vascular plant species have been reported within migratory bird sanctuaries.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Migratory bird sanctuary · native species" role="button" tabindex="0">
 <b>285</b>
-<span>native species · 43% of the native flora</span>
+<span>native species · 42% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Migratory bird sanctuary · species of conservation concern" role="button" tabindex="0">
 <b>31</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Migratory bird sanctuary · found in no other category" role="button" tabindex="0">
-<b>21</b>
+<b>20</b>
 <span>species reported in no other category</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>7,155</b>
+<b>7,267</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1168,11 +1168,11 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <ol class="mxcw-pa-richest">
 <li>
 <span class="mxcw-pa-link" data-select="Victoria Harbour Migratory Bird Sanctuary" role="button" tabindex="0">Victoria Harbour Migratory Bird Sanctuary</span>
-<b>254</b>
+<b>255</b>
 </li>
 <li>
 <span class="mxcw-pa-link" data-select="Esquimalt Lagoon Migratory Bird Sanctuary" role="button" tabindex="0">Esquimalt Lagoon Migratory Bird Sanctuary</span>
-<b>120</b>
+<b>121</b>
 </li>
 <li>
 <span class="mxcw-pa-link" data-select="Shoal Harbour Migratory Bird Sanctuary" role="button" tabindex="0">Shoal Harbour Migratory Bird Sanctuary</span>
@@ -1184,10 +1184,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <section class="mxcw-pa-card-summary" data-key="Regional park" hidden style="--pa-colour: #4fae98">
 <h3 class="mxcw-pa-summary-title">Regional parks</h3>
 <p class="mxcw-pa-summary-subtitle">16 areas · 2,633 hectares</p>
-<p class="mxcw-pa-summary-text">Regional parks hold 65 percent of the native plant diversity known to the peninsula: 437 of its 670 native vascular plant species have been reported within them.</p>
+<p class="mxcw-pa-summary-text">438 of the 671 native vascular plant species have been reported within regional parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Regional park · native species" role="button" tabindex="0">
-<b>437</b>
+<b>438</b>
 <span>native species · 65% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Regional park · species of conservation concern" role="button" tabindex="0">
@@ -1199,7 +1199,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species reported in no other category</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>26,182</b>
+<b>26,630</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1208,7 +1208,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <ol class="mxcw-pa-richest">
 <li>
 <span class="mxcw-pa-link" data-select="Thetis Lake Regional Park" role="button" tabindex="0">Thetis Lake Regional Park</span>
-<b>288</b>
+<b>290</b>
 </li>
 <li>
 <span class="mxcw-pa-link" data-select="Mill Hill Regional Park" role="button" tabindex="0">Mill Hill Regional Park</span>
@@ -1216,7 +1216,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </li>
 <li>
 <span class="mxcw-pa-link" data-select="Mount Work Regional Park" role="button" tabindex="0">Mount Work Regional Park</span>
-<b>194</b>
+<b>195</b>
 </li>
 </ol>
 </div>
@@ -1224,11 +1224,11 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <section class="mxcw-pa-card-summary" data-key="Private conservation land" hidden style="--pa-colour: #a593d8">
 <h3 class="mxcw-pa-summary-title">Private conservation lands</h3>
 <p class="mxcw-pa-summary-subtitle">15 areas · 309 hectares</p>
-<p class="mxcw-pa-summary-text">Private conservation lands hold 29 percent of the native plant diversity known to the peninsula: 196 of its 670 native vascular plant species have been reported within them.</p>
+<p class="mxcw-pa-summary-text">198 of the 671 native vascular plant species have been reported within private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Private conservation land · native species" role="button" tabindex="0">
-<b>196</b>
-<span>native species · 29% of the native flora</span>
+<b>198</b>
+<span>native species · 30% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Private conservation land · species of conservation concern" role="button" tabindex="0">
 <b>2</b>
@@ -1239,7 +1239,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species reported in no other category</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>1,447</b>
+<b>1,482</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1252,7 +1252,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </li>
 <li>
 <span class="mxcw-pa-link" data-select="Maltby Lake" role="button" tabindex="0">Maltby Lake</span>
-<b>72</b>
+<b>76</b>
 </li>
 <li>
 <span class="mxcw-pa-link" data-select="Nature Conservancy of Canada protected area" role="button" tabindex="0">Nature Conservancy of Canada protected area</span>
@@ -1267,7 +1267,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Albert Head Lagoon Regional Park</h3>
 <p class="mxcw-pa-summary-subtitle">Regional park · 7 hectares</p>
-<p class="mxcw-pa-summary-text">22 native species, 3 percent of the native plant diversity known to the peninsula, have been reported within Albert Head Lagoon Regional Park, the 16th richest of its 16 regional parks.</p>
+<p class="mxcw-pa-summary-text">22 native species have been reported within Albert Head Lagoon Regional Park, the 16th richest of the 16 regional parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Albert Head Lagoon Regional Park · native species" role="button" tabindex="0">
 <b>22</b>
@@ -1289,7 +1289,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Alston-Stewart</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · The Land Conservancy of BC · 3 hectares</p>
-<p class="mxcw-pa-summary-text">4 native species, 1 percent of the native plant diversity known to the peninsula, have been reported within Alston-Stewart, the 15th richest of its 15 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">4 native species have been reported within Alston-Stewart, the 15th richest of the 15 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Alston-Stewart · native species" role="button" tabindex="0">
 <b>4</b>
@@ -1311,7 +1311,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Bear Hill</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · Habitat Acquisition Trust · 2 hectares</p>
-<p class="mxcw-pa-summary-text">8 native species, 1 percent of the native plant diversity known to the peninsula, have been reported within Bear Hill, the 13th richest of its 15 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">8 native species have been reported within Bear Hill, the 13th richest of the 15 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Bear Hill · native species" role="button" tabindex="0">
 <b>8</b>
@@ -1333,7 +1333,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Bear Hill Regional Park</h3>
 <p class="mxcw-pa-summary-subtitle">Regional park · 49 hectares</p>
-<p class="mxcw-pa-summary-text">99 native species, 15 percent of the native plant diversity known to the peninsula, have been reported within Bear Hill Regional Park, the 8th richest of its 16 regional parks.</p>
+<p class="mxcw-pa-summary-text">99 native species have been reported within Bear Hill Regional Park, the 9th richest of the 16 regional parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Bear Hill Regional Park · native species" role="button" tabindex="0">
 <b>99</b>
@@ -1344,7 +1344,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>647</b>
+<b>652</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1355,10 +1355,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Coles Bay Regional Park</h3>
 <p class="mxcw-pa-summary-subtitle">Regional park · 4 hectares</p>
-<p class="mxcw-pa-summary-text">44 native species, 7 percent of the native plant diversity known to the peninsula, have been reported within Coles Bay Regional Park, the 13th richest of its 16 regional parks.</p>
+<p class="mxcw-pa-summary-text">45 native species have been reported within Coles Bay Regional Park, the 13th richest of the 16 regional parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Coles Bay Regional Park · native species" role="button" tabindex="0">
-<b>44</b>
+<b>45</b>
 <span>native species · 7% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat">
@@ -1366,7 +1366,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>112</b>
+<b>123</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1377,7 +1377,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Devonian Regional Park</h3>
 <p class="mxcw-pa-summary-subtitle">Regional park · 14 hectares</p>
-<p class="mxcw-pa-summary-text">84 native species, 13 percent of the native plant diversity known to the peninsula, have been reported within Devonian Regional Park, the 11th richest of its 16 regional parks.</p>
+<p class="mxcw-pa-summary-text">84 native species have been reported within Devonian Regional Park, the 11th richest of the 16 regional parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Devonian Regional Park · native species" role="button" tabindex="0">
 <b>84</b>
@@ -1399,7 +1399,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Discovery Island Marine Park</h3>
 <p class="mxcw-pa-summary-subtitle">Provincial park · 68 hectares</p>
-<p class="mxcw-pa-summary-text">88 native species, 13 percent of the native plant diversity known to the peninsula, have been reported within Discovery Island Marine Park, the 4th richest of its 4 provincial parks.</p>
+<p class="mxcw-pa-summary-text">88 native species have been reported within Discovery Island Marine Park, the 4th richest of the 4 provincial parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Discovery Island Marine Park · native species" role="button" tabindex="0">
 <b>88</b>
@@ -1410,7 +1410,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>786</b>
+<b>787</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1421,7 +1421,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Earthspring</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · BC Parks Foundation · 14 hectares</p>
-<p class="mxcw-pa-summary-text">24 native species, 4 percent of the native plant diversity known to the peninsula, have been reported within Earthspring, the 8th richest of its 15 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">24 native species have been reported within Earthspring, the 8th richest of the 15 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Earthspring · native species" role="button" tabindex="0">
 <b>24</b>
@@ -1443,10 +1443,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Elk/Beaver Lake Regional Park</h3>
 <p class="mxcw-pa-summary-subtitle">Regional park · 444 hectares</p>
-<p class="mxcw-pa-summary-text">186 native species, 28 percent of the native plant diversity known to the peninsula, have been reported within Elk/Beaver Lake Regional Park, the 4th richest of its 16 regional parks.</p>
+<p class="mxcw-pa-summary-text">187 native species have been reported within Elk/Beaver Lake Regional Park, the 4th richest of the 16 regional parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Elk/Beaver Lake Regional Park · native species" role="button" tabindex="0">
-<b>186</b>
+<b>187</b>
 <span>native species · 28% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Elk/Beaver Lake Regional Park · species of conservation concern" role="button" tabindex="0">
@@ -1454,7 +1454,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>3,276</b>
+<b>3,382</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1465,10 +1465,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Esquimalt Lagoon Migratory Bird Sanctuary</h3>
 <p class="mxcw-pa-summary-subtitle">Migratory bird sanctuary · 134 hectares</p>
-<p class="mxcw-pa-summary-text">120 native species, 18 percent of the native plant diversity known to the peninsula, have been reported within Esquimalt Lagoon Migratory Bird Sanctuary, the 2nd richest of its 3 migratory bird sanctuaries.</p>
+<p class="mxcw-pa-summary-text">121 native species have been reported within Esquimalt Lagoon Migratory Bird Sanctuary, the 2nd richest of the 3 migratory bird sanctuaries.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Esquimalt Lagoon Migratory Bird Sanctuary · native species" role="button" tabindex="0">
-<b>120</b>
+<b>121</b>
 <span>native species · 18% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Esquimalt Lagoon Migratory Bird Sanctuary · species of conservation concern" role="button" tabindex="0">
@@ -1476,7 +1476,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>1,149</b>
+<b>1,175</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1487,10 +1487,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Francis/King Regional Park</h3>
 <p class="mxcw-pa-summary-subtitle">Regional park · 109 hectares</p>
-<p class="mxcw-pa-summary-text">133 native species, 20 percent of the native plant diversity known to the peninsula, have been reported within Francis/King Regional Park, the 6th richest of its 16 regional parks.</p>
+<p class="mxcw-pa-summary-text">134 native species have been reported within Francis/King Regional Park, the 6th richest of the 16 regional parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Francis/King Regional Park · native species" role="button" tabindex="0">
-<b>133</b>
+<b>134</b>
 <span>native species · 20% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat">
@@ -1498,7 +1498,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>1,746</b>
+<b>1,831</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1509,7 +1509,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Ginns</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · Habitat Acquisition Trust · 23 hectares</p>
-<p class="mxcw-pa-summary-text">10 native species, 1 percent of the native plant diversity known to the peninsula, have been reported within Ginns, the 12th richest of its 15 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">10 native species have been reported within Ginns, the 12th richest of the 15 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Ginns · native species" role="button" tabindex="0">
 <b>10</b>
@@ -1531,7 +1531,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Goldstream Park</h3>
 <p class="mxcw-pa-summary-subtitle">Provincial park · 293 hectares</p>
-<p class="mxcw-pa-summary-text">250 native species, 37 percent of the native plant diversity known to the peninsula, have been reported within Goldstream Park, the 2nd richest of its 4 provincial parks.</p>
+<p class="mxcw-pa-summary-text">250 native species have been reported within Goldstream Park, the 2nd richest of the 4 provincial parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Goldstream Park · native species" role="button" tabindex="0">
 <b>250</b>
@@ -1542,7 +1542,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>5,969</b>
+<b>6,050</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1553,7 +1553,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Gonzales Hill Regional Park</h3>
 <p class="mxcw-pa-summary-subtitle">Regional park · 2 hectares</p>
-<p class="mxcw-pa-summary-text">44 native species, 7 percent of the native plant diversity known to the peninsula, have been reported within Gonzales Hill Regional Park, the 13th richest of its 16 regional parks.</p>
+<p class="mxcw-pa-summary-text">44 native species have been reported within Gonzales Hill Regional Park, the 14th richest of the 16 regional parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Gonzales Hill Regional Park · native species" role="button" tabindex="0">
 <b>44</b>
@@ -1575,7 +1575,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Gowlland Tod Park</h3>
 <p class="mxcw-pa-summary-subtitle">Provincial park · 1,276 hectares</p>
-<p class="mxcw-pa-summary-text">273 native species, 41 percent of the native plant diversity known to the peninsula, have been reported within Gowlland Tod Park, the richest of its 4 provincial parks.</p>
+<p class="mxcw-pa-summary-text">273 native species have been reported within Gowlland Tod Park, the richest of the 4 provincial parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Gowlland Tod Park · native species" role="button" tabindex="0">
 <b>273</b>
@@ -1586,7 +1586,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>10,076</b>
+<b>10,270</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1597,10 +1597,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Gulf Islands National Park Reserve of Canada</h3>
 <p class="mxcw-pa-summary-subtitle">National park reserve · 1,296 hectares</p>
-<p class="mxcw-pa-summary-text">193 native species, 29 percent of the native plant diversity known to the peninsula, have been reported within Gulf Islands National Park Reserve of Canada.</p>
+<p class="mxcw-pa-summary-text">192 native species have been reported within Gulf Islands National Park Reserve of Canada.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Gulf Islands National Park Reserve of Canada · native species" role="button" tabindex="0">
-<b>193</b>
+<b>192</b>
 <span>native species · 29% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Gulf Islands National Park Reserve of Canada · species of conservation concern" role="button" tabindex="0">
@@ -1608,7 +1608,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>1,686</b>
+<b>1,689</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1619,10 +1619,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Horth Hill Regional Park</h3>
 <p class="mxcw-pa-summary-subtitle">Regional park · 37 hectares</p>
-<p class="mxcw-pa-summary-text">108 native species, 16 percent of the native plant diversity known to the peninsula, have been reported within Horth Hill Regional Park, the 7th richest of its 16 regional parks.</p>
+<p class="mxcw-pa-summary-text">109 native species have been reported within Horth Hill Regional Park, the 7th richest of the 16 regional parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Horth Hill Regional Park · native species" role="button" tabindex="0">
-<b>108</b>
+<b>109</b>
 <span>native species · 16% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat">
@@ -1630,7 +1630,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>928</b>
+<b>934</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1641,10 +1641,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Island View Beach Regional Park</h3>
 <p class="mxcw-pa-summary-subtitle">Regional park · 53 hectares</p>
-<p class="mxcw-pa-summary-text">99 native species, 15 percent of the native plant diversity known to the peninsula, have been reported within Island View Beach Regional Park, the 8th richest of its 16 regional parks.</p>
+<p class="mxcw-pa-summary-text">100 native species have been reported within Island View Beach Regional Park, the 8th richest of the 16 regional parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Island View Beach Regional Park · native species" role="button" tabindex="0">
-<b>99</b>
+<b>100</b>
 <span>native species · 15% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Island View Beach Regional Park · species of conservation concern" role="button" tabindex="0">
@@ -1652,7 +1652,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>1,476</b>
+<b>1,508</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1663,10 +1663,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Lone Tree Hill Regional Park</h3>
 <p class="mxcw-pa-summary-subtitle">Regional park · 31 hectares</p>
-<p class="mxcw-pa-summary-text">93 native species, 14 percent of the native plant diversity known to the peninsula, have been reported within Lone Tree Hill Regional Park, the 10th richest of its 16 regional parks.</p>
+<p class="mxcw-pa-summary-text">94 native species have been reported within Lone Tree Hill Regional Park, the 10th richest of the 16 regional parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Lone Tree Hill Regional Park · native species" role="button" tabindex="0">
-<b>93</b>
+<b>94</b>
 <span>native species · 14% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat">
@@ -1674,7 +1674,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>665</b>
+<b>669</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1685,18 +1685,18 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Madrona Farm</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · The Land Conservancy of BC · 9 hectares</p>
-<p class="mxcw-pa-summary-text">16 native species, 2 percent of the native plant diversity known to the peninsula, have been reported within Madrona Farm, the 10th richest of its 15 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">19 native species have been reported within Madrona Farm, the 10th richest of the 15 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Madrona Farm · native species" role="button" tabindex="0">
-<b>16</b>
-<span>native species · 2% of the native flora</span>
+<b>19</b>
+<span>native species · 3% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Madrona Farm · species of conservation concern" role="button" tabindex="0">
 <b>1</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>21</b>
+<b>25</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1707,10 +1707,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Maltby Lake</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · Friends of Maltby Lake Watershed Society · 77 hectares</p>
-<p class="mxcw-pa-summary-text">72 native species, 11 percent of the native plant diversity known to the peninsula, have been reported within Maltby Lake, the 2nd richest of its 15 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">76 native species have been reported within Maltby Lake, the 2nd richest of the 15 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Maltby Lake · native species" role="button" tabindex="0">
-<b>72</b>
+<b>76</b>
 <span>native species · 11% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat">
@@ -1718,7 +1718,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>136</b>
+<b>147</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1729,7 +1729,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Mary Hill Connector</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · BC Parks Foundation · 6 hectares</p>
-<p class="mxcw-pa-summary-text">50 native species, 7 percent of the native plant diversity known to the peninsula, have been reported within Mary Hill Connector, the 5th richest of its 15 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">50 native species have been reported within Mary Hill Connector, the 5th richest of the 15 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Mary Hill Connector · native species" role="button" tabindex="0">
 <b>50</b>
@@ -1740,7 +1740,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>100</b>
+<b>103</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1751,7 +1751,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Matson Conservation Area</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · Habitat Acquisition Trust · 1 hectares</p>
-<p class="mxcw-pa-summary-text">51 native species, 8 percent of the native plant diversity known to the peninsula, have been reported within Matson Conservation Area, the 4th richest of its 15 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">51 native species have been reported within Matson Conservation Area, the 4th richest of the 15 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Matson Conservation Area · native species" role="button" tabindex="0">
 <b>51</b>
@@ -1762,7 +1762,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>118</b>
+<b>120</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1773,7 +1773,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Mill Hill Regional Park</h3>
 <p class="mxcw-pa-summary-subtitle">Regional park · 81 hectares</p>
-<p class="mxcw-pa-summary-text">198 native species, 30 percent of the native plant diversity known to the peninsula, have been reported within Mill Hill Regional Park, the 2nd richest of its 16 regional parks.</p>
+<p class="mxcw-pa-summary-text">198 native species have been reported within Mill Hill Regional Park, the 2nd richest of the 16 regional parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Mill Hill Regional Park · native species" role="button" tabindex="0">
 <b>198</b>
@@ -1784,7 +1784,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>3,716</b>
+<b>3,748</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1795,7 +1795,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Millstream Creek Watershed</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · The Land Conservancy of BC · 11 hectares</p>
-<p class="mxcw-pa-summary-text">79 native species, 12 percent of the native plant diversity known to the peninsula, have been reported within Millstream Creek Watershed, the richest of its 15 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">79 native species have been reported within Millstream Creek Watershed, the richest of the 15 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Millstream Creek Watershed · native species" role="button" tabindex="0">
 <b>79</b>
@@ -1806,7 +1806,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>302</b>
+<b>303</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1817,7 +1817,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Mount Wells Regional Park</h3>
 <p class="mxcw-pa-summary-subtitle">Regional park · 44 hectares</p>
-<p class="mxcw-pa-summary-text">28 native species, 4 percent of the native plant diversity known to the peninsula, have been reported within Mount Wells Regional Park, the 15th richest of its 16 regional parks.</p>
+<p class="mxcw-pa-summary-text">28 native species have been reported within Mount Wells Regional Park, the 15th richest of the 16 regional parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Mount Wells Regional Park · native species" role="button" tabindex="0">
 <b>28</b>
@@ -1839,10 +1839,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Mount Work Regional Park</h3>
 <p class="mxcw-pa-summary-subtitle">Regional park · 755 hectares</p>
-<p class="mxcw-pa-summary-text">194 native species, 29 percent of the native plant diversity known to the peninsula, have been reported within Mount Work Regional Park, the 3rd richest of its 16 regional parks.</p>
+<p class="mxcw-pa-summary-text">195 native species have been reported within Mount Work Regional Park, the 3rd richest of the 16 regional parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Mount Work Regional Park · native species" role="button" tabindex="0">
-<b>194</b>
+<b>195</b>
 <span>native species · 29% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Mount Work Regional Park · species of conservation concern" role="button" tabindex="0">
@@ -1850,7 +1850,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>3,046</b>
+<b>3,137</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1861,7 +1861,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Mountain Road Forest Regional Park</h3>
 <p class="mxcw-pa-summary-subtitle">Regional park · 20 hectares</p>
-<p class="mxcw-pa-summary-text">66 native species, 10 percent of the native plant diversity known to the peninsula, have been reported within Mountain Road Forest Regional Park, the 12th richest of its 16 regional parks.</p>
+<p class="mxcw-pa-summary-text">66 native species have been reported within Mountain Road Forest Regional Park, the 12th richest of the 16 regional parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Mountain Road Forest Regional Park · native species" role="button" tabindex="0">
 <b>66</b>
@@ -1872,7 +1872,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>212</b>
+<b>215</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1883,7 +1883,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Nature Conservancy of Canada protected area</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · Nature Conservancy of Canada · 60 hectares</p>
-<p class="mxcw-pa-summary-text">68 native species, 10 percent of the native plant diversity known to the peninsula, have been reported within Nature Conservancy of Canada protected area, the 3rd richest of its 15 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">68 native species have been reported within Nature Conservancy of Canada protected area, the 3rd richest of the 15 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Nature Conservancy of Canada protected area · native species" role="button" tabindex="0">
 <b>68</b>
@@ -1894,7 +1894,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>164</b>
+<b>165</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1905,7 +1905,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Oak Bay Islands Ecological Reserve</h3>
 <p class="mxcw-pa-summary-subtitle">Ecological reserve · 232 hectares</p>
-<p class="mxcw-pa-summary-text">105 native species, 16 percent of the native plant diversity known to the peninsula, have been reported within Oak Bay Islands Ecological Reserve, the 2nd richest of its 4 ecological reserves.</p>
+<p class="mxcw-pa-summary-text">105 native species have been reported within Oak Bay Islands Ecological Reserve, the 2nd richest of the 4 ecological reserves.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Oak Bay Islands Ecological Reserve · native species" role="button" tabindex="0">
 <b>105</b>
@@ -1927,7 +1927,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Rae-Leigh Place</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · BC Parks Foundation · 6 hectares</p>
-<p class="mxcw-pa-summary-text">37 native species, 6 percent of the native plant diversity known to the peninsula, have been reported within Rae-Leigh Place, the 6th richest of its 15 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">37 native species have been reported within Rae-Leigh Place, the 6th richest of the 15 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Rae-Leigh Place · native species" role="button" tabindex="0">
 <b>37</b>
@@ -1938,7 +1938,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>97</b>
+<b>99</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1949,10 +1949,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">SISȻENEM (Halibut Island)</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · The Land Conservancy of BC · 3 hectares</p>
-<p class="mxcw-pa-summary-text">7 native species, 1 percent of the native plant diversity known to the peninsula, have been reported within SISȻENEM (Halibut Island), the 14th richest of its 15 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">8 native species have been reported within SISȻENEM (Halibut Island), the 13th richest of the 15 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="SISȻENEM (Halibut Island) · native species" role="button" tabindex="0">
-<b>7</b>
+<b>8</b>
 <span>native species · 1% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat">
@@ -1960,7 +1960,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>8</b>
+<b>10</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1971,7 +1971,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Satellite Channel Ecological Reserve</h3>
 <p class="mxcw-pa-summary-subtitle">Ecological reserve · 190 hectares</p>
-<p class="mxcw-pa-summary-text">4 native species, 1 percent of the native plant diversity known to the peninsula, have been reported within Satellite Channel Ecological Reserve, the 4th richest of its 4 ecological reserves.</p>
+<p class="mxcw-pa-summary-text">4 native species have been reported within Satellite Channel Ecological Reserve, the 4th richest of the 4 ecological reserves.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Satellite Channel Ecological Reserve · native species" role="button" tabindex="0">
 <b>4</b>
@@ -1993,7 +1993,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Second Lake</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · The Land Conservancy of BC · 72 hectares</p>
-<p class="mxcw-pa-summary-text">23 native species, 3 percent of the native plant diversity known to the peninsula, have been reported within Second Lake, the 9th richest of its 15 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">23 native species have been reported within Second Lake, the 9th richest of the 15 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Second Lake · native species" role="button" tabindex="0">
 <b>23</b>
@@ -2015,7 +2015,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Shoal Harbour Migratory Bird Sanctuary</h3>
 <p class="mxcw-pa-summary-subtitle">Migratory bird sanctuary · 146 hectares</p>
-<p class="mxcw-pa-summary-text">52 native species, 8 percent of the native plant diversity known to the peninsula, have been reported within Shoal Harbour Migratory Bird Sanctuary, the 3rd richest of its 3 migratory bird sanctuaries.</p>
+<p class="mxcw-pa-summary-text">52 native species have been reported within Shoal Harbour Migratory Bird Sanctuary, the 3rd richest of the 3 migratory bird sanctuaries.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Shoal Harbour Migratory Bird Sanctuary · native species" role="button" tabindex="0">
 <b>52</b>
@@ -2026,7 +2026,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>95</b>
+<b>102</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -2037,7 +2037,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Swan Lake - Christmas Hill</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · The Nature Trust of British Columbia · 2 hectares</p>
-<p class="mxcw-pa-summary-text">36 native species, 5 percent of the native plant diversity known to the peninsula, have been reported within Swan Lake - Christmas Hill, the 7th richest of its 15 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">36 native species have been reported within Swan Lake - Christmas Hill, the 7th richest of the 15 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Swan Lake - Christmas Hill · native species" role="button" tabindex="0">
 <b>36</b>
@@ -2048,7 +2048,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>326</b>
+<b>331</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -2059,7 +2059,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Ten Mile Point Ecological Reserve</h3>
 <p class="mxcw-pa-summary-subtitle">Ecological reserve · 15 hectares</p>
-<p class="mxcw-pa-summary-text">36 native species, 5 percent of the native plant diversity known to the peninsula, have been reported within Ten Mile Point Ecological Reserve, the 3rd richest of its 4 ecological reserves.</p>
+<p class="mxcw-pa-summary-text">36 native species have been reported within Ten Mile Point Ecological Reserve, the 3rd richest of the 4 ecological reserves.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Ten Mile Point Ecological Reserve · native species" role="button" tabindex="0">
 <b>36</b>
@@ -2081,10 +2081,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Thetis Lake Regional Park</h3>
 <p class="mxcw-pa-summary-subtitle">Regional park · 925 hectares</p>
-<p class="mxcw-pa-summary-text">288 native species, 43 percent of the native plant diversity known to the peninsula, have been reported within Thetis Lake Regional Park, the richest of its 16 regional parks.</p>
+<p class="mxcw-pa-summary-text">290 native species have been reported within Thetis Lake Regional Park, the richest of the 16 regional parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Thetis Lake Regional Park · native species" role="button" tabindex="0">
-<b>288</b>
+<b>290</b>
 <span>native species · 43% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Thetis Lake Regional Park · species of conservation concern" role="button" tabindex="0">
@@ -2092,7 +2092,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>7,580</b>
+<b>7,624</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -2103,18 +2103,18 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Trial Islands Ecological Reserve</h3>
 <p class="mxcw-pa-summary-subtitle">Ecological reserve · 8 hectares</p>
-<p class="mxcw-pa-summary-text">124 native species, 19 percent of the native plant diversity known to the peninsula, have been reported within Trial Islands Ecological Reserve, the richest of its 4 ecological reserves.</p>
+<p class="mxcw-pa-summary-text">124 native species have been reported within Trial Islands Ecological Reserve, the richest of the 4 ecological reserves.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Trial Islands Ecological Reserve · native species" role="button" tabindex="0">
 <b>124</b>
-<span>native species · 19% of the native flora</span>
+<span>native species · 18% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Trial Islands Ecological Reserve · species of conservation concern" role="button" tabindex="0">
 <b>13</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>1,222</b>
+<b>1,229</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -2125,10 +2125,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Victoria Harbour Migratory Bird Sanctuary</h3>
 <p class="mxcw-pa-summary-subtitle">Migratory bird sanctuary · 1,838 hectares</p>
-<p class="mxcw-pa-summary-text">254 native species, 38 percent of the native plant diversity known to the peninsula, have been reported within Victoria Harbour Migratory Bird Sanctuary, the richest of its 3 migratory bird sanctuaries.</p>
+<p class="mxcw-pa-summary-text">255 native species have been reported within Victoria Harbour Migratory Bird Sanctuary, the richest of the 3 migratory bird sanctuaries.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Victoria Harbour Migratory Bird Sanctuary · native species" role="button" tabindex="0">
-<b>254</b>
+<b>255</b>
 <span>native species · 38% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Victoria Harbour Migratory Bird Sanctuary · species of conservation concern" role="button" tabindex="0">
@@ -2136,7 +2136,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>5,911</b>
+<b>5,990</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -2147,7 +2147,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Witty's Lagoon Regional Park</h3>
 <p class="mxcw-pa-summary-subtitle">Regional park · 59 hectares</p>
-<p class="mxcw-pa-summary-text">148 native species, 22 percent of the native plant diversity known to the peninsula, have been reported within Witty's Lagoon Regional Park, the 5th richest of its 16 regional parks.</p>
+<p class="mxcw-pa-summary-text">148 native species have been reported within Witty's Lagoon Regional Park, the 5th richest of the 16 regional parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Witty's Lagoon Regional Park · native species" role="button" tabindex="0">
 <b>148</b>
@@ -2158,7 +2158,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>1,842</b>
+<b>1,871</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -2169,10 +2169,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">ȽÁU,WELṈEW̱/John Dean Park</h3>
 <p class="mxcw-pa-summary-subtitle">Provincial park · 174 hectares</p>
-<p class="mxcw-pa-summary-text">146 native species, 22 percent of the native plant diversity known to the peninsula, have been reported within ȽÁU,WELṈEW̱/John Dean Park, the 3rd richest of its 4 provincial parks.</p>
+<p class="mxcw-pa-summary-text">147 native species have been reported within ȽÁU,WELṈEW̱/John Dean Park, the 3rd richest of the 4 provincial parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="ȽÁU,WELṈEW̱/John Dean Park · native species" role="button" tabindex="0">
-<b>146</b>
+<b>147</b>
 <span>native species · 22% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="ȽÁU,WELṈEW̱/John Dean Park · species of conservation concern" role="button" tabindex="0">
@@ -2180,7 +2180,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>3,508</b>
+<b>3,541</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -2191,7 +2191,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">ȾIKEL</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · W̱SÁNEĆ Lands Trust Society · 19 hectares</p>
-<p class="mxcw-pa-summary-text">15 native species, 2 percent of the native plant diversity known to the peninsula, have been reported within ȾIKEL, the 11th richest of its 15 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">15 native species have been reported within ȾIKEL, the 11th richest of the 15 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="ȾIKEL · native species" role="button" tabindex="0">
 <b>15</b>
@@ -2202,7 +2202,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>48</b>
+<b>52</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -2210,7 +2210,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <section class="mxcw-pa-card-summary" data-key="Published Key Biodiversity Areas" hidden style="--pa-colour: #FDF2CE">
 <h3 class="mxcw-pa-summary-title">Key Biodiversity Areas</h3>
 <p class="mxcw-pa-summary-subtitle">14 published, 8 of them globally significant · 11 proposed · 781 hectares</p>
-<p class="mxcw-pa-summary-text">Key Biodiversity Areas mark the places that matter most for the persistence of species and ecosystems. The peninsula's Garry oak meadows, rocky headlands and islets hold 14 published Key Biodiversity Areas, most of them identified for their threatened plants, and 11 more are proposed. Together the published KBAs hold 55 percent of the native plant diversity known to the peninsula: 370 of its 670 native vascular plant species have been reported within them.</p>
+<p class="mxcw-pa-summary-text">Key Biodiversity Areas mark the places that matter most for the persistence of species and ecosystems. The peninsula's Garry oak meadows, rocky headlands and islets hold 14 published Key Biodiversity Areas, most of them identified for their threatened plants, and 11 more are proposed. Together the published KBAs hold 55 percent of the native plant diversity known to the peninsula: 370 of its 671 native vascular plant species have been reported within them.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Published Key Biodiversity Areas · native species" role="button" tabindex="0">
 <b>370</b>
@@ -2221,7 +2221,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>26,530</b>
+<b>26,875</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -2249,7 +2249,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Christmas Hill</h3>
 <p class="mxcw-pa-summary-subtitle">Key Biodiversity Area · Nationally significant for vascular plants · 14 hectares</p>
-<p class="mxcw-pa-summary-text">84 native species, 13 percent of the native plant diversity known to the peninsula, have been reported within Christmas Hill.</p>
+<p class="mxcw-pa-summary-text">84 native species have been reported within Christmas Hill.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Christmas Hill · native species" role="button" tabindex="0">
 <b>84</b>
@@ -2260,7 +2260,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>1,535</b>
+<b>1,550</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -2271,18 +2271,18 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Durrance Lake - Cole Hill</h3>
 <p class="mxcw-pa-summary-subtitle">Key Biodiversity Area · Nationally significant for amphibians and reptiles, invertebrates · 199 hectares</p>
-<p class="mxcw-pa-summary-text">124 native species, 19 percent of the native plant diversity known to the peninsula, have been reported within Durrance Lake - Cole Hill.</p>
+<p class="mxcw-pa-summary-text">123 native species have been reported within Durrance Lake - Cole Hill.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Durrance Lake - Cole Hill · native species" role="button" tabindex="0">
-<b>124</b>
-<span>native species · 19% of the native flora</span>
+<b>123</b>
+<span>native species · 18% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat">
 <b>0</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>737</b>
+<b>756</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -2293,7 +2293,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Fort Rodd Hill</h3>
 <p class="mxcw-pa-summary-subtitle">Key Biodiversity Area · Globally significant for vascular plants · 28 hectares</p>
-<p class="mxcw-pa-summary-text">176 native species, 26 percent of the native plant diversity known to the peninsula, have been reported within Fort Rodd Hill.</p>
+<p class="mxcw-pa-summary-text">176 native species have been reported within Fort Rodd Hill.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Fort Rodd Hill · native species" role="button" tabindex="0">
 <b>176</b>
@@ -2304,7 +2304,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>2,449</b>
+<b>2,484</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -2315,7 +2315,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Gonzales Point</h3>
 <p class="mxcw-pa-summary-subtitle">Key Biodiversity Area · Globally significant for vascular plants · 2 hectares</p>
-<p class="mxcw-pa-summary-text">37 native species, 6 percent of the native plant diversity known to the peninsula, have been reported within Gonzales Point.</p>
+<p class="mxcw-pa-summary-text">37 native species have been reported within Gonzales Point.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Gonzales Point · native species" role="button" tabindex="0">
 <b>37</b>
@@ -2337,7 +2337,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Harling Point</h3>
 <p class="mxcw-pa-summary-subtitle">Key Biodiversity Area · Globally significant for vascular plants · 2 hectares</p>
-<p class="mxcw-pa-summary-text">92 native species, 14 percent of the native plant diversity known to the peninsula, have been reported within Harling Point.</p>
+<p class="mxcw-pa-summary-text">92 native species have been reported within Harling Point.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Harling Point · native species" role="button" tabindex="0">
 <b>92</b>
@@ -2348,7 +2348,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>3,918</b>
+<b>4,001</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -2359,10 +2359,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Kohweechela - Mary Tod Island</h3>
 <p class="mxcw-pa-summary-subtitle">Key Biodiversity Area · Nationally significant for vascular plants · 3 hectares</p>
-<p class="mxcw-pa-summary-text">65 native species, 10 percent of the native plant diversity known to the peninsula, have been reported within Kohweechela - Mary Tod Island.</p>
+<p class="mxcw-pa-summary-text">66 native species have been reported within Kohweechela - Mary Tod Island.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Kohweechela - Mary Tod Island · native species" role="button" tabindex="0">
-<b>65</b>
+<b>66</b>
 <span>native species · 10% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Kohweechela - Mary Tod Island · species of conservation concern" role="button" tabindex="0">
@@ -2370,7 +2370,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>365</b>
+<b>366</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -2381,7 +2381,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Sidney Island - Wymond Point</h3>
 <p class="mxcw-pa-summary-subtitle">Key Biodiversity Area · Nationally significant for nonvascular plants · 27 hectares</p>
-<p class="mxcw-pa-summary-text">35 native species, 5 percent of the native plant diversity known to the peninsula, have been reported within Sidney Island - Wymond Point.</p>
+<p class="mxcw-pa-summary-text">35 native species have been reported within Sidney Island - Wymond Point.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Sidney Island - Wymond Point · native species" role="button" tabindex="0">
 <b>35</b>
@@ -2403,7 +2403,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">SḰŦÁMEN - North Sidney Island</h3>
 <p class="mxcw-pa-summary-subtitle">Key Biodiversity Area · Nationally significant for invertebrates, vascular plants · 144 hectares</p>
-<p class="mxcw-pa-summary-text">96 native species, 14 percent of the native plant diversity known to the peninsula, have been reported within SḰŦÁMEN - North Sidney Island.</p>
+<p class="mxcw-pa-summary-text">96 native species have been reported within SḰŦÁMEN - North Sidney Island.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="SḰŦÁMEN - North Sidney Island · native species" role="button" tabindex="0">
 <b>96</b>
@@ -2425,7 +2425,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Trafalgar Park</h3>
 <p class="mxcw-pa-summary-subtitle">Key Biodiversity Area · Globally significant for vascular plants · 2 hectares</p>
-<p class="mxcw-pa-summary-text">47 native species, 7 percent of the native plant diversity known to the peninsula, have been reported within Trafalgar Park.</p>
+<p class="mxcw-pa-summary-text">47 native species have been reported within Trafalgar Park.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Trafalgar Park · native species" role="button" tabindex="0">
 <b>47</b>
@@ -2436,7 +2436,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>191</b>
+<b>199</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -2447,7 +2447,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Trial Islands</h3>
 <p class="mxcw-pa-summary-subtitle">Key Biodiversity Area · Globally significant for vascular plants · 19 hectares</p>
-<p class="mxcw-pa-summary-text">150 native species, 22 percent of the native plant diversity known to the peninsula, have been reported within Trial Islands.</p>
+<p class="mxcw-pa-summary-text">150 native species have been reported within Trial Islands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Trial Islands · native species" role="button" tabindex="0">
 <b>150</b>
@@ -2458,7 +2458,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>3,362</b>
+<b>3,379</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -2469,10 +2469,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">T̸IX̱EṈ - Cordova Shore</h3>
 <p class="mxcw-pa-summary-subtitle">Key Biodiversity Area · Globally significant for invertebrates, vascular plants · 140 hectares</p>
-<p class="mxcw-pa-summary-text">132 native species, 20 percent of the native plant diversity known to the peninsula, have been reported within T̸IX̱EṈ - Cordova Shore.</p>
+<p class="mxcw-pa-summary-text">133 native species have been reported within T̸IX̱EṈ - Cordova Shore.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="T̸IX̱EṈ - Cordova Shore · native species" role="button" tabindex="0">
-<b>132</b>
+<b>133</b>
 <span>native species · 20% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="T̸IX̱EṈ - Cordova Shore · species of conservation concern" role="button" tabindex="0">
@@ -2480,7 +2480,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>2,134</b>
+<b>2,180</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -2491,7 +2491,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Uplands Park - Cattle Point</h3>
 <p class="mxcw-pa-summary-subtitle">Key Biodiversity Area · Globally significant for vascular plants · 39 hectares</p>
-<p class="mxcw-pa-summary-text">223 native species, 33 percent of the native plant diversity known to the peninsula, have been reported within Uplands Park - Cattle Point.</p>
+<p class="mxcw-pa-summary-text">223 native species have been reported within Uplands Park - Cattle Point.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Uplands Park - Cattle Point · native species" role="button" tabindex="0">
 <b>223</b>
@@ -2502,7 +2502,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>10,414</b>
+<b>10,533</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -2513,10 +2513,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Witty's Beach</h3>
 <p class="mxcw-pa-summary-subtitle">Key Biodiversity Area · Nationally significant for vascular plants · 3 hectares</p>
-<p class="mxcw-pa-summary-text">38 native species, 6 percent of the native plant diversity known to the peninsula, have been reported within Witty's Beach.</p>
+<p class="mxcw-pa-summary-text">39 native species have been reported within Witty's Beach.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Witty's Beach · native species" role="button" tabindex="0">
-<b>38</b>
+<b>39</b>
 <span>native species · 6% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Witty's Beach · species of conservation concern" role="button" tabindex="0">
@@ -2524,7 +2524,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>204</b>
+<b>206</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -2535,7 +2535,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">ȽEL,TOS - James Island</h3>
 <p class="mxcw-pa-summary-subtitle">Key Biodiversity Area · Globally significant for invertebrates, vascular plants · 159 hectares</p>
-<p class="mxcw-pa-summary-text">19 native species, 3 percent of the native plant diversity known to the peninsula, have been reported within ȽEL,TOS - James Island.</p>
+<p class="mxcw-pa-summary-text">19 native species have been reported within ȽEL,TOS - James Island.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="ȽEL,TOS - James Island · native species" role="button" tabindex="0">
 <b>19</b>

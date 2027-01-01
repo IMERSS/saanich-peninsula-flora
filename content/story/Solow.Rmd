@@ -12,9 +12,9 @@ period <- recordPeriod()
 
 ## Finding the lost plants
 
-Every plant in this list is a search waiting to happen. This tool suggests where to begin from the pattern of past
-sightings alone, applying one component of our
-[protocol for detecting local extinction](https://imerss.github.io/detecting-local-extinction/docs/assessing_extirpation_risk/).
+This tool suggests which plants to look for, and where, from the pattern of past sightings alone, applying one component of our
+[protocol for detecting local extinction](https://imerss.github.io/detecting-local-extinction/docs/assessing_extirpation_risk/)
+([Simon et al., 2025](https://nph.onlinelibrary.wiley.com/doi/full/10.1002/ppp3.70130)).
 
 :::: {.mxcw-howto}
 **Extirpation probability (EP)** runs from 0 (likely still present) to 1 (likely lost locally). Using
@@ -23,7 +23,7 @@ sighted with the whole period of record, from the earliest collection in our dat
 plants that were recorded repeatedly and then stopped being seen. Plants recorded only once or twice tend to score
 nearer the middle, since so few records say little either way.
 
-**Five steps to a target species:**
+**To look for a plant:**
 
 1. **Choose a plant.** The table lists the highest EP first. Tick a species, and use *Filters* to narrow the list, for
    example to native species.
@@ -35,8 +35,8 @@ nearer the middle, since so few records say little either way.
 4. **Go looking.** Search the places and habitats where it was last recorded, at the season it was last seen.
 5. **Share what you find.** Post your photos to iNaturalist through the
    ["Lost" Plants of the Saanich Peninsula](https://www.inaturalist.org/projects/lost-plants-of-the-saanich-peninsula)
-   project. Whatever you find, the search itself adds to what we know.
+   project.
 
-**A high EP is a reason to go looking, not proof of loss.** It does not account for where or how hard people have
+**A high EP does not prove that a plant is lost.** It does not account for where or how hard people have
 searched, or for suitable habitat, which the full protocol goes on to weigh.
 ::::

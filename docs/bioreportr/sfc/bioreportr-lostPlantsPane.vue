@@ -201,7 +201,7 @@ bioreportr.lostPlants.nameMarkup = function (name) {
 
 // The ranks of the confidence which the curation workflow, checklist-catalogue-alignment-workflow, gives each taxon of its
 // working list from the weight of the evidence for it - its vouchers, its presence on the BC reference list, its records
-// and how many of them still need identifying. A taxon which never reached the list has none, having scored too low
+// and how many of them still need identifying. A name never reviewed has one only in a project with a common working list
 bioreportr.lostPlants.confidenceRanks = {"high": 0, "medium-high": 1, "medium-low": 2, "low": 3};
 
 /**
@@ -476,7 +476,7 @@ bioreportr.lostPlants.backMarkup = function (plant, {historyById, sources, byTax
         !Number.isNaN(plant.lastRecorded) && "last seen " + plant.lastRecorded
     ]).filter(Boolean).map(fact => encode(String(fact))).join(" · ");
     const history = excluded?.group === "unlisted" ?
-        "<p class=\"mxcw-curation-none\">Not yet reviewed: this name is in the records, but scored too low in confidence to be prioritized for review.</p>" :
+        "<p class=\"mxcw-curation-none\">Not yet reviewed.</p>" :
         bioreportr.lostPlants.notesMarkup(taxon, historyById || {}, sources || [], byTaxon || {});
     // Only a plant of the site's own data has records in the atlas, and may be curated
     const known = !!rowById?.[taxon.id];

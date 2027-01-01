@@ -16,9 +16,15 @@ data:
   #   flags his verdict raises
   #   The reviewers' own finding on Lepidium densiflorum, which the working list flags doubtful, its review complete, but which the
   #   ultimate list still carried - excluded as they found, recorded 2026-12-28
+  #   Andrew Simon's, of 2026-12-30, on two species which the lists had merged by error
   curatorialNotes:
     - curatorial-notes-lomer_2026-11-27.csv
     - curatorial-notes-review_2026-12-28.csv
+    - curatorial-notes-simon_2026-12-30.csv
+  # Any species merged by error into another, each with that other. Its records, known by the name of their source, are given back to it by
+  # workflow/scripts/write_one_DwC_file_per_source.R
+  separated:
+    Erythranthe nasuta: Erythranthe sookensis
   # The working list with those verdicts applied, written by scripts/apply_curatorial_notes.R and read by
   # the workflow, and by scripts/prepare_curation_history.R, scripts/prepare_set_aside_taxa.R and scripts/prepare_set_aside.R
   # for the notes and synonyms of the taxa which didn't reach the ultimate list
@@ -29,6 +35,9 @@ data:
   # which taxa are on the checklist, excluded or under review
   unreviewedNames: workflow/working_list/Saanich_Tracheophyta_unreviewed_names.csv
   commonWorkingList: workflow/working_list/Saanich_Tracheophyta_working_list.csv
+  # The reviewers' answers, once any are collected from their review sheet by scripts/collect_review_answers.R, given as a path from
+  # the project's root. There is no reviewList here, since they work in a Google Sheet of their own - see workflow/README.md
+  reviewAnswers: workflow/keys/review_sheet_answered.csv
   # The BC Conservation Data Centre's table of rankings, assigned to the iNaturalist taxonomy, a file of big_data (not
   # checked in), from adfsimon-bioinfo/Howe_Sound/2026_synthesis/rankings, read by scripts/assign_conservation_status.R
   conservationRanks: bc-cdc_full_2026-04-10-assigned.csv
@@ -39,8 +48,11 @@ data:
   setAsideAssigned: Saanich_Tracheophyta_set-aside-taxa_2026-11-15-assigned.csv
   setAsideAssignedTaxa: Saanich_Tracheophyta_set-aside-taxa_2026-11-15-assigned-taxa.csv
   # The penultimate catalogue, the last stage before the list is reviewed, a file of big_data (not checked in), read by
-  # workflow/scripts/gather_unreviewed_names.R and scripts/prepare_set_aside.R
+  # workflow/scripts/gather_unreviewed_names.R and write_one_DwC_file_per_source.R
   penultimateCatalogue: Saanich_Tracheophyta_penultimate-catalogue_2026-04-07.csv
+  # The records fetched since from iNaturalist and GBIF which are new, or have been identified anew, given as a path from the project's root, and not
+  # checked in, as that catalogue isn't. Written by workflow/scripts/sort_fetched_records.R, and read by the same two scripts
+  fetchedRecords: big_data/Saanich_Tracheophyta_fetched-records.csv
   # The ultimate catalogue, a file of big_data (not checked in), read by scripts/prepare_obs.R
   ultimateCatalogue: Saanich_Tracheophyta_ultimate-catalogue_2026-11-15.csv
   # The summary of the list's taxa written by scripts/prepare_summary.R, and the files into which assignBNames.js assigns
@@ -56,3 +68,24 @@ data:
   catalogue: Saanich_Tracheophyta_ultimate-catalogue_2026-11-15-selected-orig.csv
   # The index of the shapes the records are intersected with by scripts/intersectShapes.R - see spatial_data/vectors
   shapeIndex: "Saanich Shapefile Index.csv"
+  # The penultimate working list: every taxon on the checklist, excluded or under review, up to date and in the columns of the
+  # reviewers' Google Sheet, to bring that up to date by hand. Written by scripts/write_penultimate_list.R, and not checked in
+  penultimateList: workflow/working_list/Saanich_Tracheophyta_penultimate_list.csv
+  # Each cell in which it differs from that sheet as it was last given, workingListOrig
+  penultimateChanges: workflow/working_list/Saanich_Tracheophyta_penultimate_list_changes.csv
+  # The Darwin Core files of the records, one for each source, given as a path from the project's root. Written by
+  # workflow/scripts/write_one_DwC_file_per_source.R, and pooled by scripts/consolidate_records.R
+  sourceFiles: workflow/records/digitized/DarwinCore
+  # Those of them which are lists, whose entries are no sightings and aren't among the site's records
+  sourceLists:
+    - Szczawinski_Harrison_1972
+  # How the copies which several sources have of one specimen are eliminated by write_one_DwC_file_per_source.R, with scripts/deduplicate_records.R:
+  # which source keeps it, the lowest rank first; the curators' own decisions, which come before every rule; every copy eliminated, with the
+  # record kept, and whether their names and dates agree; and those which may be copies, but are kept. Given as paths from the project's root
+  sourcePrecedence: workflow/keys/source_precedence.csv
+  duplicateDecisions: workflow/keys/duplicate_decisions.csv
+  duplicateRecords: workflow/records/digitized/duplicate_records.csv
+  possibleDuplicates: workflow/records/digitized/possible_duplicates.csv
+  # Every name and iNaturalist id which each taxon of the checklist has had, each with the date since which it is known. Written by
+  # scripts/assign_accepted_names.R, which only ever adds to it: never delete it, since it outlives the files prepared afresh
+  nameHistory: Saanich_Tracheophyta_name-history.csv

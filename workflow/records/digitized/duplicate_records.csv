@@ -1,0 +1,278 @@
+source,recordID,rule,keptSource,keptRecordID,taxon,keptTaxon,sameTaxon,eventDate,keptEventDate,sameDate,collector,keptCollector,metresApart
+consortium,2967d11f-9ba8-43fc-8335-56af0bfa5e2b,republished number,herbaria,A13A4E66-48F0-BC4F-A919-9FF111B8016B,Acer platanoides,Acer platanoides,TRUE,1946-07-23,1946-07-23,TRUE,Thomas M. C. Taylor,Thomas M.C. Taylor,0
+consortium,79d3c995-b95f-4247-9a30-f651d240cd29,republished number,herbaria,DB5D902E-406B-3A4A-9674-89A1DF395C8E,Acer platanoides,Acer platanoides,TRUE,1966-07-26,1966-07-26,TRUE,A. S. Harrison,A. S. Harrison,0
+consortium,acfdcbfa-2723-42d3-8940-3661f0eff59f,republished number,herbaria,70B2D8CC-1965-444F-B5D5-3B846425EAA4,Acer platanoides,Acer platanoides,TRUE,1946-07-15,1946-07-15,TRUE,Thomas M. C. Taylor,Thomas M.C. Taylor,0
+consortium,a46c25f9-8356-4aaf-936c-0cc5d6b0d59d,republished number,herbaria,C4E42258-82A4-E740-B0CB-A4893E356FA5,Acer saccharinum,Acer saccharinum,TRUE,1946-07-23,1946-07-23,TRUE,Thomas M. C. Taylor,Thomas M.C. Taylor,0
+list,CAN10091202,specimen number,herbaria,0e0c3f8b-4d95-d954-c18c-ae0778eb0134,Achnatherum nelsonii ssp. nelsonii,Eriocoma nelsonii ssp. dorei,FALSE,1875-05-07,1875-05-07,TRUE,J.M. Macoun,"Macoun, John",""
+list,V020367,specimen number,herbaria,RBCM:Botany:V020367,Agropyron cristatum ssp. pectinatum,Agropyron cristatum ssp. pectinatum,TRUE,1939-06-17,1939-06-17,TRUE,W. Foster,W. Foster,""
+consortium,b94c70fe-5974-443d-8d1b-047903f3dfc9,republished number,herbaria,RBCM:Botany:V020367,Agropyron cristatum ssp. pectinatum,Agropyron cristatum ssp. pectinatum,TRUE,1939-06-17,1939-06-17,TRUE,W. R. Foster,W. Foster,0
+list,CAN10091119,specimen number,herbaria,17884649-9097-0974-7ab0-be2473e6ccab,Agrostis exarata,Agrostis exarata,TRUE,1893-06-09,1893-06-09,TRUE,J.M. Macoun,"Macoun, John",""
+list,MACF034597,specimen number,GBIF,0c350849-6ffb-419a-8244-2a1a0c6f77aa,Allium amplectens,Allium amplectens,TRUE,1924-06-13,1924-06,FALSE,W.A. Newcombe,W.A. Necombe,""
+consortium,7dcfcc4f-0b24-4f08-b087-dd9ec66427c5,republished number,herbaria,RBCM:Botany:V162605,Allium geyeri var. tenerum,Allium cernuum,FALSE,1981-03-15,1981-03-15,TRUE,Robert T. Ogilvie,Robert Ogilvie,0
+barcodes,VPSBC646-13,specimen number,herbaria,BE35F943-A872-2743-A377-2867A0AB144C,Amsinckia menziesii var. menziesii,Amsinckia menziesii var. intermedia,FALSE,1997-05-08,1997-05-08,TRUE,Frank Lomer,Frank Lomer,37
+list,V053806,specimen number,herbaria,13701656-8822-F14F-84CB-A185D2D68D14,Antennaria dimorpha,Antennaria dimorpha,TRUE,1950-05-18,1950-05-18,TRUE,V.J. Krajina,Vladimir J. Krajina;R.H. Spilsbury,""
+list,V169707,specimen number,herbaria,RBCM:Botany:V169707,Arceuthobium americanum,Arceuthobium americanum,TRUE,1990-04-29,1990-04-29,TRUE,A. Ceska,Adolf Ceska; Robert Ogilvie,""
+list,V026685,specimen number,herbaria,RBCM:Botany:V026685,Argentina pacifica,Potentilla anserina ssp. egedii,FALSE,1901-05-25,1901-05-25,TRUE,J.R. Anderson,James Anderson,""
+list,RBCM:Botany:V020337,record ID,herbaria,RBCM:Botany:V020337,Arrhenatherum elatius ssp. elatius,Arrhenatherum elatius ssp. elatius,TRUE,1939-06-13,1939-06-01,FALSE,W. Foster,W. Foster,""
+list,V157734,specimen number,herbaria,RBCM:Botany:V157734,Astragalus collinus var. collinus,Astragalus collinus var. collinus,TRUE,1991-01-01,1991,FALSE,W. Majak,Walter Majak,""
+consortium,94865ebc-774b-43ec-a858-c865e27572e8,republished number,herbaria,RBCM:Botany:V078502,Barbarea orthoceras,Barbarea orthoceras,TRUE,1953-06,1953-06-01,FALSE,George A. Hardy,George Hardy,0
+list,RBCM:Botany:V182632,record ID,herbaria,RBCM:Botany:V182632,Betula pumila,Betula pumila,TRUE,1976-07-24,1976-07-24,TRUE,Adolf Ceska; Oldriska Ceska,Adolf Ceska; Oldriska Ceska,""
+list,V081261,specimen number,herbaria,RBCM:Botany:V081261,Boechera stricta,Boechera stricta,TRUE,1934-03-01,1934-03-01,TRUE,E. Cooke,E. Cooke,""
+consortium,0dbe8482-8936-4ae3-9a81-f95fec2aea89,republished number,herbaria,RBCM:Botany:V009465,Brassica juncea,Brassica juncea,TRUE,1934-04-29,1934-04-29,TRUE,E. A. Cooke,E. Cooke,0
+consortium,3ce99b53-82c7-4c9e-bb2d-dd8a36e8e1c1,republished number,herbaria,478F918F-0C2F-224E-ACB1-63CBF1294DB2,Brassica juncea,Brassica juncea,TRUE,1938-05-04,1938-05-04,TRUE,John W. Eastham,John W. Eastham,0
+consortium,677242ca-a715-4a71-8203-1ab540e8d976,republished number,herbaria,3C08C478-3E20-6B4D-A9FA-C66576CC19C2,Brassica juncea,Brassica juncea,TRUE,1938-04-07,1938-04-07,TRUE,John W. Eastham,John W. Eastham,0
+consortium,8fbd6bca-170d-4ef6-bfe7-5eca9f057f22,republished number,herbaria,RBCM:Botany:V061108,Brassica juncea,Brassica juncea,TRUE,1966-06-29,1966-06-29,TRUE,A. S. Harrison,Anthony Harrison,0
+consortium,974cae96-d51c-487a-a228-c2fac265cf30,republished number,herbaria,RBCM:Botany:V101632,Brassica juncea,Brassica juncea,TRUE,1959-09-18,1959-09-18,TRUE,M. C. (Miss) Melburn,M. Melburn,0
+consortium,10aff67a-541b-4e3b-9ba8-44c2bca70cdc,republished number,herbaria,RBCM:Botany:V158205,Brassica napus,Brassica napus,TRUE,1995-06-23,1995-06-23,TRUE,Robert T. Ogilvie,Robert Ogilvie,0
+consortium,22c90560-70a1-4b21-b319-3f0aaa969f7c,republished number,herbaria,RBCM:Botany:V194757,Brassica napus,Brassica napus,TRUE,1976-05-23,1976-05-23,TRUE,Adolf Ceska,Adolf Ceska; Oldriska Ceska,0
+consortium,4ac0e5f1-093a-4a95-9956-3f7a90f75693,republished number,herbaria,RBCM:Botany:V194351,Brassica napus,Brassica napus,TRUE,2006-03-18,2006-03-18,TRUE,Richard L. Baxter,Richard Baxter,0
+consortium,4e3f2d3e-7b3f-4251-a4a7-3c0991d6774f,republished number,herbaria,RBCM:Botany:V197332,Brassica napus,Brassica napus,TRUE,2007-06-19,2007-06-19,TRUE,Kendrick L. Marr,Kendrick Marr,0
+consortium,c6e39a99-1125-4c91-9c1b-3a5220e8c8f0,republished number,herbaria,RBCM:Botany:V197354,Brassica napus,Brassica napus,TRUE,2007-06-19,2007-06-19,TRUE,Kendrick L. Marr,Kendrick Marr,0
+consortium,30d6de6d-6f22-45cc-997c-c2d1241fd85a,republished number,herbaria,RBCM:Botany:V063669,Brassica rapa ssp. rapa,Brassica rapa,FALSE,1966-07-18,1966-07-18,TRUE,A. S. Harrison,Anthony Harrison,0
+consortium,3927e49b-6ce7-49c0-9146-9c2f096a546f,republished number,herbaria,RBCM:Botany:V025625,Brassica rapa ssp. rapa,Brassica rapa,FALSE,1928-05-18,1928-05-18,TRUE,Winifred V. Redfern (Mrs. G. A. Hardy),Winifred Redfern,0
+consortium,47f40dc4-cbe7-4b2e-b99e-9942cc928f61,republished number,herbaria,RBCM:Botany:V023185,Brassica rapa ssp. rapa,Brassica rapa,FALSE,1930-05-12,1930-05-12,TRUE,V. E. L. Goddard,V. Goddard,0
+consortium,652318d9-ff4b-4e26-9ad7-0bb5586a5d19,republished number,herbaria,RBCM:Botany:V020052,Brassica rapa ssp. rapa,Brassica rapa,FALSE,1939-06-08,1939-06-08,TRUE,C. Tice,C. Tice,0
+consortium,7fb4cd2d-dc3a-4851-99a6-47914f1804d9,republished number,herbaria,RBCM:Botany:V009466,Brassica rapa ssp. rapa,Brassica rapa,FALSE,1934-04-18,1934-04-18,TRUE,N. (Miss) Stark,N. Stark,0
+consortium,984d4067-aaad-43d6-b286-5117b94ba65d,republished number,herbaria,RBCM:Botany:V084845,Brassica rapa ssp. rapa,Brassica rapa,FALSE,1973-04-13,1973-04-13,TRUE,Ron Long,Ron Long,0
+consortium,a39f7753-137e-40b9-9f36-6a3121dffb9b,republished number,herbaria,RBCM:Botany:V101670,Brassica rapa ssp. rapa,Brassica rapa,FALSE,1954-04-07,1954-04-07,TRUE,M. C. (Miss) Melburn,M. Melburn,0
+consortium,aa428bce-a0a2-48ec-98e3-cb38272d51d4,republished number,herbaria,77AB7D42-9DBC-274D-86B4-F597590A97CE,Brassica rapa ssp. rapa,Brassica rapa,FALSE,1987-04-14,1987-04-14,TRUE,Gerald B. Straley,Gerald B. Straley,0
+consortium,af8eae37-fb5f-4826-a25b-1696a5faf919,republished number,herbaria,RBCM:Botany:V002098,Brassica rapa ssp. rapa,Brassica rapa,FALSE,1912-07-22,1912-07-22,TRUE,John M. Macoun,John Macoun,0
+consortium,e8f480b3-7801-487b-96d7-8aa098926b4e,republished number,herbaria,RBCM:Botany:V009449,Brassica rapa ssp. rapa,Brassica rapa,FALSE,1934-01-23,1934-01-23,TRUE,E. A. Cooke,E. Cooke,0
+consortium,ecea0ac9-f059-4fd4-8d30-ff9954b1fe8f,republished number,herbaria,RBCM:Botany:V194331,Brassica rapa ssp. rapa,Brassica rapa,FALSE,2006-02-26,2006-02-26,TRUE,Richard L. Baxter,Richard Baxter,0
+consortium,fd6a142e-dfed-4226-b09b-ab898f358f5e,republished number,herbaria,RBCM:Botany:V100965,Brassica rapa ssp. rapa,Brassica rapa,FALSE,1970-05-21,1970-05-21,TRUE,M. J. Lawson,M. Lawson,0
+list,V179217,specimen number,herbaria,RBCM:Botany:V179217,Bromus pacificus,Bromus pacificus,TRUE,1981-05-22,1981-05-22,TRUE,A.&O. Ceska,Adolf Ceska; Oldriska Ceska,""
+list,RBCM:Botany:V102010,record ID,herbaria,RBCM:Botany:V102010,Bromus racemosus,Bromus racemosus,TRUE,1961-07-13,1961-07-09,FALSE,M. Melburn,M. Melburn,""
+list,V000446,specimen number,herbaria,RBCM:Botany:V000446,Bromus secalinus,Bromus secalinus,TRUE,1913-07-22,1913-07-22,TRUE,J.M. Macoun,John Macoun,""
+list,V005049,republished number,herbaria,RBCM:Botany:V005049,Buddleja davidii,Buddleja davidii,TRUE,1913-09-06,1913-09-06,TRUE,J.M. Macoun,John Macoun,""
+list,V017896,specimen number,herbaria,45C1D245-D53C-9F43-A5AC-6B918D10744A,Calamagrostis arenaria ssp. arenaria,Calamagrostis arenaria ssp. arenaria,TRUE,1939-07-01,1939-07-01,TRUE,W. Newton,W. Newton,""
+barcodes,VPSBC041-12,specimen number,herbaria,45EDD63D-9D8D-1A4F-8831-EFB6599AC026,Calypso bulbosa var. occidentalis,Calypso bulbosa var. occidentalis,TRUE,2011-05-05,2011-05-05,TRUE,E.R. Manton,Erin R. Manton;K. McGrath,0
+barcodes,VPSBC044-12,specimen number,herbaria,984818D1-28A1-A241-91C4-668F6A746C80,Camassia quamash,Camassia quamash ssp. maxima,FALSE,2011-05-06,2011-05-06,TRUE,E.R. Manton,Erin R. Manton;K. McGrath,0
+barcodes,VPSBC566-13,specimen number,herbaria,14C67CC5-9366-6348-851D-DF730EDD08F3,Camassia quamash,Camassia quamash ssp. maxima,FALSE,2012-04-12,2012-04-12,TRUE,E.R. Manton,Erin R. Manton,38
+list,V002134,specimen number,herbaria,RBCM:Botany:V002134,Camelina sativa,Camelina sativa,TRUE,1896-07-15,1896-07-15,TRUE,J.R. Anderson,James Anderson,""
+barcodes,VPSBC1563-14,specimen number,herbaria,C19F3399-D1D1-0B4B-8D1E-A9CC4E94D308,Cardamine hirsuta,Cardamine hirsuta,TRUE,2012-03-17,2012-03-17,TRUE,E.R. Manton & J.D. Fenneman,Erin R. Manton;Jamie D. Fenneman,51
+list,RBCM:Botany:V177991,record ID,herbaria,RBCM:Botany:V177991,Carex acutiformis,Carex acutiformis,TRUE,1965-08-13,1965-08-10,FALSE,B. Davies,B. Davies,""
+list,176171,specimen number,herbaria,UdeM:MT00176171,Carex deweyana var. deweyana,Carex deweyana var. deweyana,TRUE,1887-05-31,1887-05-31,TRUE,J.M. Macoun,"Macoun, John",""
+list,UdeM:MT00172584,record ID,herbaria,UdeM:MT00172584,Carex inops ssp. heliophila,Carex inops ssp. heliophila,TRUE,1950-05-13,1950-05-17,FALSE,"Krajina, Vladimir J.; Spilsbury, Richard H.","Krajina, Vladimir J.; Spilsbury, Richard H.",""
+list,e2468a16-8625-4856-ac17-4c298cde7c14,record ID,herbaria,e2468a16-8625-4856-ac17-4c298cde7c14,Carex kelloggii var. kelloggii,Carex kelloggii var. kelloggii,TRUE,1908-06-13,1908-06-03,FALSE,J. Macoun,J. Macoun,""
+list,MT00176176,specimen number,herbaria,UdeM:MT00176176,Carex laeviculmis,Carex laeviculmis,TRUE,1887-05-31,1887-05-31,TRUE,J.M. Macoun,"Macoun, John",""
+list,RBCM:Botany:V005070,record ID,herbaria,RBCM:Botany:V005070,Centaurea paniculata,Centaurea paniculata,TRUE,1894-07-13,1894-07-23,FALSE,James Anderson,James Anderson,""
+list,V167514,specimen number,herbaria,RBCM:Botany:V167514,Cerastium brachypodum,Cerastium nutans,FALSE,1992-04-18,1992-04-18,TRUE,T.C. Brayshaw,T. Brayshaw; Michael Shepard; Henry Bauld; Mary-Anne Montgomery,""
+consortium,218ebed2-9853-4d42-a882-d29ca10a9b15,republished number,herbaria,RBCM:Botany:V169136,Chenopodiastrum simplex,Chenopodiastrum simplex,TRUE,Sep-97,1997-09-01,FALSE,Charles Knighton,Charles Knighton,0
+consortium,3e7f3108-e4c1-4b8c-9ab3-cf9a4d662085,republished number,herbaria,RBCM:Botany:V169137,Chenopodiastrum simplex,Chenopodiastrum simplex,TRUE,Sep-97,1997-09-01,FALSE,Charles Knighton,Charles Knighton,0
+consortium,02e92ca1-4b62-4acd-9706-6f67a8508c44,republished number,herbaria,RBCM:Botany:V169135,Chenopodium album,Chenopodium album,TRUE,1997-09,1997-09-01,FALSE,Charles Knighton,Charles Knighton,0
+list,V3332088,republished number,herbaria,urn:catalog:MO:Tropicos:3332088,Cirsium edule var. macounii,Cirsium edule var. macounii,TRUE,1966-07-08,1966-07-08,TRUE,A.S. Harrison,Anthony S. Harrison,""
+barcodes,VPSBC538-13,specimen number,herbaria,23217BEE-F3D6-4741-B22F-8CDDED9364C8,Claytonia exigua,Claytonia exigua ssp. exigua,FALSE,2012-04-09,2012-04-09,TRUE,E.R. Manton & J. Fenneman,Erin R. Manton;Jamie D. Fenneman,28
+barcodes,VPSBC108-12,specimen number,herbaria,E8EBFA93-6A6B-D64F-A8B6-CBA9FFF4B699,Claytonia perfoliata ssp. perfoliata,Claytonia perfoliata ssp. perfoliata,TRUE,2011-06-06,2011-05-05,FALSE,E.R. Manton,Erin R. Manton;K. McGrath,10087
+barcodes,VPSBC537-13,specimen number,herbaria,F8D7A7BC-50B1-EF43-BAF6-EB8BB3ED3545,Claytonia rubra,Claytonia rubra,TRUE,2012-04-09,2012-04-09,TRUE,E.R. Manton & J. Fenneman,Erin R. Manton;Jamie D. Fenneman,28
+barcodes,VPSBC102-12,specimen number,herbaria,55674679-5205-7F48-A8EE-A5B6BEB9054B,Claytonia sibirica,Claytonia sibirica,TRUE,2011-05-06,2011-05-05,FALSE,E.R. Manton,Erin R. Manton;K. McGrath,16325
+list,V002181,specimen number,herbaria,RBCM:Botany:V002181,Conringia orientalis,Conringia orientalis,TRUE,1913-06-14,1913-06-14,TRUE,J.M. Macoun,John Macoun,""
+list,96ece0dd-ef49-4149-a164-e6e681f7a8c9,record ID,herbaria,96ece0dd-ef49-4149-a164-e6e681f7a8c9,Crataegus shuswapensis,Crataegus shuswapensis,TRUE,2011-06-13,2011-06-04,FALSE,"Coughlan, J., Zarrei, M.; Shaw, C.","Coughlan, J., Zarrei, M.; Shaw, C.",""
+list,V204306,specimen number,herbaria,RBCM:Botany:V204306,Cyperus esculentus var. leptostachyus,Cyperus esculentus var. leptostachyus,TRUE,2009-09-27,2009-09-27,TRUE,J. Pinder-Moss,John Pinder-Moss,""
+list,V198294,specimen number,herbaria,RBCM:Botany:V198294,Datura innoxia,Datura innoxia,TRUE,2009-09-06,2006-09-06,FALSE,K. Marr,Kendrick Marr,""
+consortium,954d1f1e-26cf-4df0-be35-903c2452cdd4,republished number,herbaria,RBCM:Botany:V169143,Daucus carota,Daucus carota,TRUE,1997-09,1997-09-01,FALSE,Charles Knighton,Charles Knighton,0
+list,V164083,specimen number,herbaria,RBCM:Botany:V164083,Drosera anglica,Drosera anglica,TRUE,1972-07-25,1972-07-25,TRUE,A. Ceska,Adolf Ceska,""
+consortium,50bf55cc-816c-4b9c-801b-25baa6e04083,republished number,herbaria,RBCM:Botany:V168466,Echinochloa crus-galli,Echinochloa crus-galli,TRUE,1997-09,1997-09-01,FALSE,Charles Knighton,Charles Knighton,0
+list,V052847,specimen number,herbaria,RBCM:Botany:V052847,Echinocystis lobata,Echinocystis lobata,TRUE,1922-01-01,1922,FALSE,W. Carter,William Carter,""
+list,V190270,specimen number,herbaria,RBCM:Botany:V190270,Eleocharis acicularis,Eleocharis acicularis,TRUE,1982-09-26,1982-09-26,TRUE,A.&O. Ceska,Adolf Ceska; Oldriska Ceska,""
+list,V100208,specimen number,herbaria,RBCM:Botany:V100208,Elodea densa,Elodea densa,TRUE,1974-09-04,1974-09-04,TRUE,A. Davidson,A. Davidson; E. Davidson,""
+consortium,d7cf4e84-b6bd-41a6-b24a-a7f4663fe93d,republished number,herbaria,5F36005C-CB83-2442-B912-2292869B544A,Elymus glaucus,Elymus glaucus ssp. glaucus,FALSE,1939-06-13,1939-06-13,TRUE,John W. Eastham,John W. Eastham,0
+consortium,e30f0beb-4f5b-4cb0-a424-8df3fc9e44eb,republished number,herbaria,RBCM:Botany:V020360,Elymus glaucus ssp. glaucus,Elymus glaucus ssp. glaucus,TRUE,1939-06,1939-06-01,FALSE,W. R. Foster,W. Foster,0
+barcodes,VPSBC1572-14,specimen number,herbaria,44B30012-822E-B040-9029-B7D2BFDD575B,Erodium cicutarium,Erodium cicutarium,TRUE,2012-03-17,2012-03-17,TRUE,E.R. Manton & J.D. Fenneman,Erin R. Manton;Jamie D. Fenneman,51
+list,RBCM:Botany:V184135,record ID,herbaria,RBCM:Botany:V184135,Gamochaeta ustulata,Gamochaeta ustulata,TRUE,1981-07-13,1981-07-09,FALSE,Adolf Ceska; Robert Ogilvie,Adolf Ceska; Robert Ogilvie,""
+list,V204307,specimen number,herbaria,RBCM:Botany:V204307,Genista tinctoria,Genista tinctoria,TRUE,2008-11-10,2008-11-10,TRUE,K. Marr,Kendrick Marr,""
+list,V003147,specimen number,herbaria,RBCM:Botany:V003147,Geranium ibericum,Geranium ibericum,TRUE,1896-06-22,1896-06-22,TRUE,J.R. Anderson,James Anderson,""
+list,V155037,specimen number,herbaria,RBCM:Botany:V155037,Glyceria declinata,Glyceria declinata,TRUE,1972-06-20,1972-06-20,TRUE,A. Ceska,Adolf Ceska,""
+list,V155038,specimen number,herbaria,RBCM:Botany:V155038,Glyceria leptostachya,Glyceria leptostachya,TRUE,1971-08-19,1971-08-19,TRUE,A. Ceska,Adolf Ceska,""
+list,V049132,specimen number,herbaria,RBCM:Botany:V049132,Graphephorum cernuum,Graphephorum cernuum,TRUE,1915-07-07,1915-07-07,TRUE,J.M. Macoun,John Macoun,""
+GBIF,84a4f30b-3002-43d6-96a1-89375dcae870,specimen number,herbaria,8d1fddc4-b3c1-4a95-880c-af47cd2ec69d,Grindelia integrifolia,Grindelia integrifolia,TRUE,1915-07-18,1915-07-18,TRUE,J.K. Henry,J.K. Henry,10029
+GBIF,89248ea1-52df-4f64-9a78-31b2822f3a48,specimen number,herbaria,d72f7599-dd4b-4b7d-8a4f-3f84ff897173,Grindelia integrifolia,Grindelia integrifolia,TRUE,1913-07-26,1913-07-26,TRUE,"Henry, J.K.","Henry, J.K.",0
+list,V201741,specimen number,herbaria,RBCM:Botany:V201741,Gypsophila paniculata,Gypsophila paniculata,TRUE,2007-07-29,2007-07-29,TRUE,K. Marr,Kendrick Marr,""
+consortium,f6655077-c2bc-48d1-971e-704d7ab2442f,republished number,herbaria,RBCM:Botany:V201500,Helianthus angustifolius,Helianthus angustifolius,TRUE,2007-07-29,2007-07-29,TRUE,Kendrick L. Marr,Kendrick Marr,0
+consortium,90ba03fd-550b-4aa9-81b4-f594c483cad2,republished number,herbaria,RBCM:Botany:V005243,Helianthus pauciflorus ssp. subrhomboideus,Helianthus pauciflorus ssp. subrhomboideus,TRUE,1914-07-16,1914-07-16,TRUE,John Macoun,John Macoun,0
+list,V022796,specimen number,herbaria,RBCM:Botany:V022796,Hemizonella minima,Hemizonella minima,TRUE,1952-05-16,1952-05-16,TRUE,G.A. Hardy,George Hardy,""
+barcodes,VPSBC1454-14,specimen number,herbaria,1A62A074-AA90-9140-8AC9-C263AB6377FB,Heuchera micrantha var. diversifolia,Heuchera micrantha var. diversifolia,TRUE,2011-06-06,2011-06-06,TRUE,E.R. Manton,Erin R. Manton;K. McGrath;C. Maskos,27
+list,V011501,specimen number,herbaria,RBCM:Botany:V011501,Holosteum umbellatum ssp. umbellatum,Holosteum umbellatum ssp. umbellatum,TRUE,1939-04-18,1939-04-18,TRUE,E.C. Reid,E. Reid,""
+consortium,50a5f170-a53b-4a32-82a8-292f2f5b1208,republished number,herbaria,RBCM:Botany:V094607,Hordeum jubatum ssp. intermedium,Hordeum jubatum ssp. intermedium,TRUE,1976-08-02,1976-08-02,TRUE,James J. Pojar,Jim Pojar,0
+consortium,cea3cca2-882f-41d1-8b64-bd5c72978c92,republished number,herbaria,RBCM:Botany:V102092,Hordeum jubatum ssp. intermedium,Hordeum jubatum ssp. intermedium,TRUE,1965-08-07,1965-08-07,TRUE,M. C. (Miss) Melburn,M. Melburn,0
+list,cea3cca2-882f-41d1-8b64-bd5c72978c92,record ID,herbaria,RBCM:Botany:V102092,Hordeum jubatum ssp. intermedium,Hordeum jubatum ssp. intermedium,TRUE,1965-08-13,1965-08-07,FALSE,M. C. (Miss) Melburn,M. Melburn,""
+consortium,0da3d8ba-45a0-4890-9305-f4c77c4418a1,republished number,herbaria,RBCM:Botany:V197289,Hordeum murinum ssp. glaucum,Hordeum murinum ssp. glaucum,TRUE,2007-06-18,2007-06-18,TRUE,Kendrick L. Marr,Kendrick Marr,0
+list,0da3d8ba-45a0-4890-9305-f4c77c4418a1,record ID,herbaria,RBCM:Botany:V197289,Hordeum murinum ssp. glaucum,Hordeum murinum ssp. glaucum,TRUE,2007-06-13,2007-06-18,FALSE,Kendrick L. Marr,Kendrick Marr,""
+consortium,33a3efb8-e5f9-4814-92dd-3a30c79b4427,republished number,herbaria,RBCM:Botany:V188993,Hordeum pusillum,Hordeum pusillum,TRUE,1976-05-30,1976-05-30,TRUE,Adolf Ceska,Adolf Ceska; Oldriska Ceska,0
+consortium,7b6f281b-73a2-498c-814f-b4fae853fe78,republished number,herbaria,RBCM:Botany:V188994,Hordeum pusillum,Hordeum pusillum,TRUE,1981-05-22,1981-05-22,TRUE,Adolf Ceska,Adolf Ceska; Robert Ogilvie,0
+list,V188993,specimen number,herbaria,RBCM:Botany:V188993,Hordeum pusillum,Hordeum pusillum,TRUE,1976-05-30,1976-05-30,TRUE,A.&O. Ceska,Adolf Ceska; Oldriska Ceska,""
+list,RBCM:Botany:V000265B,record ID,herbaria,RBCM:Botany:V000265B,Isoetes maritima,Isoetes maritima,TRUE,1914-07-13,1914-07-16,FALSE,John Macoun,John Macoun,""
+list,C0611200F,specimen number,herbaria,7afc1988-d990-463f-a025-8e011f8781fd,Isoetes tenella,Isoetes tenella,TRUE,1887-08-10,1887-08-10,TRUE,J.M. Macoun,J. Macoun,""
+list,UTC00272219,specimen number,herbaria,213596dc-874b-43d9-a15c-68755bcc9ddc,Juncus alpinoarticulatus,Juncus alpinoarticulatus,TRUE,1961-06-03,1961-06-23,FALSE,J.A. Calder,"Calder, J.A.; K.T. Mackay",""
+barcodes,VPSBC1120-13,specimen number,herbaria,31F52B7E-A8D5-CE47-94A2-4A8ECA3C28F3,Juncus kelloggii,Juncus kelloggii,TRUE,2011-07-10,2011-07-09,FALSE,A. Ceska,Adolf Ceska,33
+list,V026786,specimen number,herbaria,RBCM:Botany:V026786,Juncus supiniformis,Juncus supiniformis,TRUE,1917-06-20,1917-06-20,TRUE,J.R. Anderson,James Anderson,""
+list,WS45497,republished number,GBIF,24ca2f59-9276-426f-bf01-37ed66398083,Juniperus communis var. kelleyi,Juniperus communis var. kelleyi,TRUE,1920-07-24,1920-07-24,TRUE,J.R. Anderson,J.R. Anderson,""
+list,V042334,republished number,herbaria,RBCM:Botany:V042334,Lathyrus littoralis,Lathyrus littoralis,TRUE,1924-07-27,1924-07-27,TRUE,C.F. Newcombe,Charles Newcombe,""
+list,V233306,specimen number,herbaria,543398E5-0D0D-5E4E-99DE-CC207903F20B,Lathyrus pratensis,Lathyrus pratensis,TRUE,2005-07-16,2005-07-16,TRUE,F. Lomer,Frank Lomer,""
+list,7CE29DF8-E1DF-0041-8CAD-535442E2D88E,record ID,herbaria,7CE29DF8-E1DF-0041-8CAD-535442E2D88E,Leontodon crispus,Leontodon crispus,TRUE,1938-07-13,1938-07-13,TRUE,John W. Eastham,John W. Eastham,""
+consortium,90a40ef5-dbbc-422c-880b-e02fc4b6ee45,republished number,herbaria,RBCM:Botany:V006437,Lepidium campestre,Lepidium campestre,TRUE,1923-05,1923-05-01,FALSE,Raven,Raven,0
+consortium,27699b8a-d1e0-4c27-a171-5c5ce518e6ed,republished number,herbaria,RBCM:Botany:V002193,Lepidium densiflorum,Lepidium densiflorum,TRUE,1913-07-15,1913-07-15,TRUE,John M. Macoun,John Macoun,0
+consortium,94bfa75a-e384-49af-a92b-86a9cc9998b9,republished number,herbaria,RBCM:Botany:V002190,Lepidium densiflorum,Lepidium densiflorum,TRUE,1914-07-20,1914-07-20,TRUE,John M. Macoun,John Macoun,0
+list,V002203,specimen number,herbaria,RBCM:Botany:V002203,Lepidium draba,Lepidium draba,TRUE,1900-05-15,1900-05-15,TRUE,J.R. Anderson,James Anderson,""
+consortium,0335f7e7-0e47-4089-ab0d-37677ca5535f,republished number,herbaria,RBCM:Botany:V185719,Lepidium heterophyllum,Lepidium heterophyllum,TRUE,1977-05-20,"",FALSE,Adolf Ceska,Adolf Ceska; Oldriska Ceska,0
+list,RBCM:Botany:V144268,republished number,consortium,b6c185d6-495a-4b6a-97c3-7acfc1c12f35,Lepidium heterophyllum,Lepidium heterophyllum,TRUE,2026-11-05,1990-06-16,FALSE,T. Brayshaw,T. Christopher Brayshaw,""
+consortium,b1a13dbd-d8da-4436-9425-bedab5446843,republished number,herbaria,RBCM:Botany:V062238,Lepidium ruderale,Lepidium ruderale,TRUE,1966-05-25,1966-05-25,TRUE,A. S. Harrison,Anthony Harrison,0
+consortium,83a9352d-aa4a-4f92-bb92-3a2662367d3f,republished number,herbaria,RBCM:Botany:V002191,Lepidium sativum,Lepidium sativum,TRUE,1913-07-22,1913-07-22,TRUE,John M. Macoun,John Macoun,0
+list,V002191,specimen number,herbaria,RBCM:Botany:V002191,Lepidium sativum,Lepidium sativum,TRUE,1913-07-22,1913-07-22,TRUE,J.M. Macoun,John Macoun,""
+consortium,e89940ff-3934-4d8b-9230-162163e90173,republished number,herbaria,RBCM:Botany:V040965,Lepidium virginicum,Lepidium virginicum,TRUE,1916-08,1916-08-01,FALSE,Charles F. Newcombe,Charles Newcombe,0
+consortium,172d5e3b-a090-4d3a-af6d-4c78cbb53993,republished number,herbaria,RBCM:Botany:V002202,Lepidium virginicum ssp. menziesii,Lepidium virginicum,FALSE,1896-06-14,1896-06-14,TRUE,James R. Anderson,James Anderson,0
+consortium,507a630e-81a5-4455-aed7-7401e012a49b,republished number,herbaria,55D7E772-1511-034C-85A0-9FD1518B893E,Leymus triticoides,Leymus × vancouverensis,FALSE,1993-08,"",FALSE,Hans Roemer,Hans Roemer,0
+barcodes,VPSBC852-13,specimen number,herbaria,D80DB99A-FCCD-6E4D-A5B1-FF63EF29F659,Limnanthes macounii,Limnanthes macounii,TRUE,2012-04-12,2010-04-12,FALSE,E.R. Manton & J.D. Fenneman,Erin R. Manton;Jamie D. Fenneman,20
+list,V201494,specimen number,herbaria,RBCM:Botany:V201494,Linum narbonense,Linum narbonense,TRUE,2007-07-29,2007-07-29,TRUE,K. Marr,Kendrick Marr,""
+list,RBCM:Botany:V040401,record ID,herbaria,RBCM:Botany:V040401,Lupinus albicaulis,Lupinus albicaulis,TRUE,1926-07-13,1926-07-10,FALSE,George Hardy,George Hardy,""
+list,da66e986-b14a-4e21-934c-a0f0508b4125,record ID,consortium,da66e986-b14a-4e21-934c-a0f0508b4125,Lupinus arcticus ssp. arcticus,Lupinus arcticus ssp. arcticus,TRUE,2004-05-13,04-May,FALSE,Hans L. Roemer,Hans L. Roemer,""
+consortium,56173ce6-9a16-4fb5-bc3c-20b8456b8341,republished number,herbaria,RBCM:Botany:V008339,Lupinus formosus,Lupinus albicaulis,FALSE,1927-06-22,1927-06-22,TRUE,George A. Hardy,George Hardy,0
+consortium,6e4cfa0b-5600-4191-82ef-aca3cf56e3b7,republished number,herbaria,RBCM:Botany:V008303,Lupinus formosus,Lupinus albicaulis,FALSE,1927-06-17,1927-06-17,TRUE,George A. Hardy,George Hardy,0
+consortium,79951309-58d5-42e7-873e-c54aca833940,republished number,herbaria,RBCM:Botany:V040401,Lupinus formosus,Lupinus albicaulis,FALSE,1926-07-10,1926-07-10,TRUE,George A. Hardy,George Hardy,0
+list,15865,specimen number,herbaria,cf59134c-2d64-4036-a7b1-786a158f407b,Lupinus microcarpus,Lupinus microcarpus,TRUE,1889-07-04,1889-07-04,TRUE,J.M. Macoun,J. Macoun,""
+consortium,04adb59f-11ec-403d-8458-2efadc26b0d3,republished number,herbaria,RBCM:Botany:V135782,Lupinus microcarpus var. microcarpus,Lupinus microcarpus,FALSE,1975-06-01,1975-06-01,TRUE,Sarah Armstrong,Sarah Armstrong; Tom Armstrong,0
+consortium,14958197-0e11-4c8b-ba4b-ed2eb9957e48,republished number,herbaria,RBCM:Botany:V008757,Lupinus microcarpus var. microcarpus,Lupinus microcarpus,FALSE,1929-08-08,1929-08-08,TRUE,William A. Newcombe,William Newcombe,0
+consortium,1cb9e7e1-4899-4d83-aee9-795f27161361,republished number,herbaria,RBCM:Botany:V142029,Lupinus microcarpus var. microcarpus,Lupinus microcarpus,FALSE,1988-03-06,1988-03-06,TRUE,Robert T. Ogilvie,Robert Ogilvie; Sheila Ogilvie,0
+consortium,64f36f36-fed4-4ed7-9961-1e08dcfb602c,republished number,herbaria,RBCM:Botany:V135781,Lupinus microcarpus var. microcarpus,Lupinus microcarpus,FALSE,1975-07-15,1975-07-15,TRUE,Sarah Armstrong,Sarah Armstrong; Tom Armstrong,0
+consortium,7b81ec4a-6979-4993-bd4d-e43b7c6584cc,republished number,herbaria,RBCM:Botany:V002957,Lupinus microcarpus var. microcarpus,Lupinus microcarpus,FALSE,1918-06-23,1918-06-23,TRUE,William R. Carter,William Carter,0
+consortium,98197528-8dcd-4b6c-83db-e32c9f006253,republished number,herbaria,RBCM:Botany:V178697,Lupinus microcarpus var. microcarpus,Lupinus bicolor,FALSE,1976-06-26,1976-06-26,TRUE,Adolf Ceska,Adolf Ceska; Oldriska Ceska,0
+consortium,b158fd20-1519-4325-9bd2-a2d820d85b7f,republished number,herbaria,RBCM:Botany:V100768,Lupinus microcarpus var. microcarpus,Lupinus microcarpus,FALSE,1971-09-17,1971-09-17,TRUE,Lewis J. Clark,Lewis Clark,0
+consortium,dfc0c083-b393-43f9-86b7-02c55c411be0,republished number,herbaria,RBCM:Botany:V040413,Lupinus microcarpus var. microcarpus,Lupinus microcarpus,FALSE,1914-07-06,1914-07-06,TRUE,Charles F. Newcombe,Charles Newcombe,0
+consortium,f03b68e6-828d-4a21-b128-de1c25610784,republished number,herbaria,RBCM:Botany:V135783,Lupinus microcarpus var. microcarpus,Lupinus microcarpus,FALSE,1975-06-22,1975-06-22,TRUE,Sarah Armstrong,Sarah Armstrong; Tom Armstrong,0
+consortium,fe3ad206-77f7-427a-a2ea-8bed498010af,republished number,herbaria,RBCM:Botany:V026231,Lupinus microcarpus var. microcarpus,Lupinus microcarpus,FALSE,1924-06-27,1924-06-27,TRUE,George A. Hardy,George Hardy,0
+consortium,56f1309f-24b5-4ee8-b931-5580a4bf15e2,republished number,herbaria,RBCM:Botany:V169442,Lupinus nanus,Lupinus bicolor,FALSE,1990-05-26,1990-05-26,TRUE,Adolf Ceska,Adolf Ceska; T. Brayshaw,0
+list,56f1309f-24b5-4ee8-b931-5580a4bf15e2,record ID,herbaria,RBCM:Botany:V169442,Lupinus nanus,Lupinus bicolor,FALSE,1990-05-13,1990-05-26,FALSE,Adolf Ceska,Adolf Ceska; T. Brayshaw,""
+consortium,8fcca409-8bb1-4545-82f2-b23ec946a45b,republished number,herbaria,RBCM:Botany:V169441,Lupinus nanus,Lupinus bicolor,FALSE,1990-05-24,1990-05-24,TRUE,Adolf Ceska,Adolf Ceska,0
+consortium,54c8b07b-8a74-4e5c-97e0-b2ffa2a385d5,republished number,herbaria,RBCM:Botany:V040463,Lupinus oreganus,Lupinus sulphureus,FALSE,1929-06-19,1929-06-19,TRUE,Priestly (Mrs. ),Priestly,0
+consortium,82cd24bb-70f4-4871-8bf6-942f89379a34,republished number,herbaria,RBCM:Botany:V008696,Lupinus oreganus,Lupinus sulphureus,FALSE,1929-06-30,1929-06-30,TRUE,William B. Anderson,Geraldine Allen,0
+consortium,b24843e3-d90f-4a7f-a3e6-9c95212a827c,republished number,herbaria,RBCM:Botany:V008704,Lupinus oreganus,Lupinus sulphureus,FALSE,1929-06-05,1929-06-05,TRUE,Priestly (Mrs. ),Priestly,0
+consortium,df7d2b5b-cbc5-46df-88c0-1a626cce530e,republished number,herbaria,RBCM:Botany:V040464,Lupinus oreganus,Lupinus sulphureus,FALSE,1929-06-19,1929-06-19,TRUE,William B. Anderson,Geraldine Allen,0
+consortium,ea6a63a6-ba34-4ee2-aa65-c7612560339c,republished number,herbaria,RBCM:Botany:V007634,Lupinus oreganus,Lupinus sulphureus,FALSE,1925-05,1925-05-01,FALSE,Robert (Reverend) Connell,Robert Connell,0
+consortium,edb1fa4b-f906-47a7-8380-38b970e0670b,republished number,herbaria,RBCM:Botany:V007453,Lupinus oreganus,Lupinus sulphureus,FALSE,1924-06-16,1924-06-16,TRUE,Robert (Reverend) Connell,Robert Connell,0
+consortium,5dd70deb-fd84-49d5-89ce-acfb982b586f,republished number,herbaria,RBCM:Botany:V002943,Lupinus polyphyllus var. pallidipes,Lupinus polyphyllus var. pallidipes,TRUE,1913-07,1913-07-01,FALSE,John M. Macoun,John Macoun,0
+consortium,a6624269-0d6a-439b-a316-f0dcc77b7907,republished number,herbaria,RBCM:Botany:V002968,Lupinus polyphyllus var. pallidipes,Lupinus polyphyllus,FALSE,1896-06-07,1896-06-07,TRUE,James R. Anderson,James Anderson,0
+consortium,0121b710-88cb-4bb1-bc9a-c9a6b4dd5250,republished number,herbaria,RBCM:Botany:V040472,Lupinus polyphyllus var. polyphyllus,Lupinus polyphyllus var. polyphyllus,TRUE,11-Jun,1911-06-01,FALSE,Charles F. Newcombe,Charles Newcombe,0
+consortium,0295fd06-7757-4360-9912-d350528eae2e,republished number,herbaria,RBCM:Botany:V007160,Lupinus polyphyllus var. polyphyllus,Lupinus polyphyllus var. polyphyllus,TRUE,1924-05-27,1924-05-27,TRUE,Charles F. Newcombe,Charles Newcombe; George Hardy,0
+list,6bff3a0c-1ce5-408b-80bb-4a49cd061ed0,record ID,GBIF,6bff3a0c-1ce5-408b-80bb-4a49cd061ed0,Lupinus polyphyllus var. polyphyllus,Lupinus polyphyllus var. polyphyllus,TRUE,1908-06-13,1908-06-08,FALSE,J. Macoun,J. Macoun,""
+barcodes,VPSBC060-12,specimen number,herbaria,33706677-2B52-2B4E-A32C-6BB72845E235,Lysimachia europaea,Lysimachia latifolia,FALSE,2011-06-06,2011-06-06,TRUE,E.R. Manton,Erin R. Manton;K. McGrath;C. Maskos,0
+consortium,49f55b25-2063-404a-a4f6-cd4b6ee1b3b2,republished number,herbaria,RBCM:Botany:V168469,Medicago lupulina,Medicago lupulina,TRUE,1997-09,1997-09-01,FALSE,Charles Knighton,Charles Knighton,0
+list,V151684,specimen number,herbaria,RBCM:Botany:V151684,Mentha gracilis,Mentha arvensis,FALSE,1989-09-02,1989-09-02,TRUE,T.C. Brayshaw,T. Brayshaw,""
+GBIF,069f6883-38e4-4186-818e-2d2d01bb2f48,specimen number,herbaria,913ea7cd-6fca-4a0c-8146-db834d20d392,Micranthes rufidula,Micranthes rufidula,TRUE,2000-04-01,2000-04-01,TRUE,"Mark Fishbein; Gerry Allen, Joe Antos, Heather Antos","Mark Fishbein, Gerry Allen, Joe Antos, Heather Antos",4833
+consortium,acaf487f-c97e-4257-a81c-631b4e78749a,republished number,herbaria,RBCM:Botany:V168468,Mutarda nigra,Mutarda nigra,TRUE,1997-09,1997-09-01,FALSE,Charles Knighton,Charles Knighton,0
+list,V003481,specimen number,herbaria,RBCM:Botany:V003481,Myriophyllum verticillatum,Myriophyllum verticillatum,TRUE,1917-08-08,1917-08-08,TRUE,W. Carter,William Carter,""
+list,V107928,specimen number,herbaria,1AC0C462-E31E-8043-8F46-CA7E089E5DC8,Najas flexilis,Najas flexilis,TRUE,1963-07-27,1963-07-27,TRUE,T.M.C. Taylor,Thomas M.C. Taylor,""
+list,V002208,specimen number,herbaria,RBCM:Botany:V002208,Neslia paniculata,Neslia paniculata,TRUE,1913-06-26,1913-06-26,TRUE,J.R. Anderson,John Macoun,""
+barcodes,VPSBC110-12,specimen number,herbaria,679BA417-B497-3A4A-95F4-662F83FD54B5,Oemleria cerasiformis,Oemleria cerasiformis,TRUE,2011-06-06,2011-05-06,FALSE,E.R. Manton,Erin R. Manton;K. McGrath,10071
+consortium,e91c0afe-25d5-401b-948f-e2a9b5d309fa,republished number,herbaria,RBCM:Botany:V152624,Oxybasis chenopodioides,Oxybasis chenopodioides,TRUE,1991-11-02,1991-11-02,TRUE,Michael G. Shepard,Michael Shepard,0
+list,e91c0afe-25d5-401b-948f-e2a9b5d309fa,record ID,herbaria,RBCM:Botany:V152624,Oxybasis chenopodioides,Oxybasis chenopodioides,TRUE,1991-11-13,1991-11-02,FALSE,Michael G. Shepard,Michael Shepard,""
+list,91f2d7d1-2fcf-fcf4-be84-65b9a3db70b5,record ID,herbaria,91f2d7d1-2fcf-fcf4-be84-65b9a3db70b5,Oxybasis macrosperma,Oxybasis macrosperma,TRUE,1908-07-13,1908-07-28,FALSE,"Macoun, John","Macoun, John",""
+consortium,77bc8647-c1d6-4727-a962-74ec80b29d20,republished number,herbaria,7ECBE582-F121-E240-85AC-ED04DD52A456,Panicum capillare,Panicum capillare,TRUE,1976-07-29,1976-07-29,TRUE,Adolf Ceska,Adolf Ceska;Oldriska Ceska,0
+consortium,c85be84d-9cb6-454e-8bae-6e5aff84afdf,republished number,herbaria,RBCM:Botany:V156001,Panicum capillare,Panicum capillare,TRUE,1976-07-29,1976-07-29,TRUE,Adolf Ceska,Adolf Ceska; Oldriska Ceska,0
+consortium,5868fa09-267c-4dbb-842d-77d331946f32,republished number,herbaria,RBCM:Botany:V149477,Panicum miliaceum,Panicum miliaceum ssp. ruderale,FALSE,1990-10-17,1990-10-17,TRUE,Michael Betts,Michael Betts,0
+list,V168465,specimen number,herbaria,RBCM:Botany:V168465,Persicaria hydropiper,Persicaria hydropiper,TRUE,1997-09-01,1997-09-01,TRUE,C. Knighton,Charles Knighton,""
+list,V26642,specimen number,herbaria,686BBEF1-0CB9-8C4C-9657-B4166791AA27,Platanthera dilatata,Platanthera dilatata,TRUE,1912-05-19,1912-05-19,TRUE,J.K. Henry,J. K. Henry,""
+barcodes,VPSBC764-13,specimen number,herbaria,0BDF5167-A037-4A46-AE33-61E8C365CC9C,Plectritis congesta,Plectritis congesta ssp. congesta,FALSE,2012-04-10,2012-04-10,TRUE,E.R. Manton,Erin R. Manton,32
+list,RBCM:Botany:V183374,record ID,herbaria,RBCM:Botany:V183374,Polygonum achoreum,Polygonum achoreum,TRUE,1953-07-13,1953-07-08,FALSE,George Hardy,George Hardy,""
+list,V024464,specimen number,herbaria,RBCM:Botany:V024464,Polypogon interruptus,Polypogon interruptus,TRUE,1914-06-12,1914-06-12,TRUE,J.M. Macoun,John Macoun,""
+list,bc8d87fc-3199-4742-9210-31bd56aeabe7,record ID,GBIF,bc8d87fc-3199-4742-9210-31bd56aeabe7,Polystichum andersonii,Polystichum andersonii,TRUE,1915-12-13,15-Dec,FALSE,J.R. Anderson,J.R. Anderson,""
+barcodes,VPSBC103-12,specimen number,herbaria,32CB30F5-91AE-FA4F-BE08-B26B3F444679,Polystichum munitum,Polystichum munitum,TRUE,2011-05-06,2011-05-05,FALSE,E.R. Manton,Erin R. Manton;K. McGrath,16325
+list,V171160,specimen number,herbaria,RBCM:Botany:V171160,Potamogeton berchtoldii,Potamogeton berchtoldii,TRUE,1980-06-11,1980-06-11,TRUE,P. Warrington,Patrick Warrington; Gordon Bates; Brian Retzer,""
+list,V190289,specimen number,herbaria,RBCM:Botany:V190289,Potamogeton friesii,Potamogeton friesii,TRUE,1971-08-23,1971-08-23,TRUE,A.&O. Ceska,Adolf Ceska; Oldriska Ceska,""
+list,V171736,specimen number,herbaria,RBCM:Botany:V171736,Potamogeton obtusifolius,Potamogeton obtusifolius,TRUE,1979-06-19,1979-06-19,TRUE,R. Harcombe,Rick Harcombe; Patrick Warrington,""
+list,V149595,republished number,herbaria,RBCM:Botany:V149595,Potamogeton zosteriformis,Potamogeton zosteriformis,TRUE,1988-08-13,1988-08-13,TRUE,T.C. Brayshaw,T. Brayshaw,""
+consortium,0047a383-f59d-4d98-bde2-513ec3aac67f,republished number,herbaria,RBCM:Botany:V006319,Potentilla anserina ssp. egedii,Potentilla anserina ssp. egedii,TRUE,1922-06-04,1922-06-04,TRUE,George V. Copley,George Copley,0
+consortium,05ee31a5-b320-42aa-bc53-8f7948f15b86,republished number,herbaria,RBCM:Botany:V027011,Potentilla anserina ssp. egedii,Potentilla anserina ssp. egedii,TRUE,1903-05-24,1903-05-24,TRUE,James R. Anderson,James Anderson,0
+consortium,100e4b96-9173-4718-9646-2107e0437e5f,republished number,herbaria,RBCM:Botany:V062737,Potentilla anserina ssp. egedii,Potentilla anserina ssp. egedii,TRUE,1966-07-28,1966-07-28,TRUE,A. S. Harrison,Anthony Harrison,0
+consortium,17ceb42c-7d7b-45e3-b664-0460b214f39b,republished number,herbaria,RBCM:Botany:V061027,Potentilla anserina ssp. egedii,Potentilla anserina ssp. egedii,TRUE,1967-08-03,1967-08-03,TRUE,A. S. Harrison,Anthony Harrison,0
+consortium,2303c786-51eb-4da0-ad0f-df59c59fa084,republished number,herbaria,RBCM:Botany:V040322,Potentilla anserina ssp. egedii,Potentilla anserina ssp. egedii,TRUE,1928-08-26,1928-08-26,TRUE,William A. Newcombe,William Newcombe,0
+consortium,249a7511-b9a2-4c1f-a249-ea3ccd9a979d,republished number,herbaria,RBCM:Botany:V040323,Potentilla anserina ssp. egedii,Potentilla anserina ssp. egedii,TRUE,1928-09-23,1928-09-23,TRUE,William A. Newcombe,William Newcombe,0
+consortium,2ab63a8a-305f-4bdc-ae7c-6f3cf90fd5bd,republished number,herbaria,RBCM:Botany:V150003,Potentilla anserina ssp. egedii,Potentilla anserina ssp. egedii,TRUE,1990-09-15,1990-09-15,TRUE,T. Christopher Brayshaw,T. Brayshaw,0
+consortium,3111e1a8-0e0d-40c6-ac3d-9decfd01174d,republished number,herbaria,RBCM:Botany:V008522,Potentilla anserina ssp. egedii,Potentilla anserina ssp. egedii,TRUE,1928-08-26,1928-08-26,TRUE,William A. Newcombe,William Newcombe,0
+consortium,333f7be0-3f83-46b5-841c-f1948ad012ee,republished number,herbaria,RBCM:Botany:V066464,Potentilla anserina ssp. egedii,Potentilla anserina ssp. egedii,TRUE,1966-05-25,1966-05-25,TRUE,A. S. Harrison,Anthony Harrison,0
+consortium,3840420d-e356-46b3-ba13-ebb7e5d9d21f,republished number,herbaria,RBCM:Botany:V051771,Potentilla anserina ssp. egedii,Potentilla anserina ssp. egedii,TRUE,1966-06-21,1966-06-21,TRUE,Nancy J. Turner,Nancy Turner; D. Barber,0
+consortium,402035ce-0289-44ce-9ff2-74fca54c0cef,republished number,herbaria,RBCM:Botany:V065908,Potentilla anserina ssp. egedii,Potentilla anserina ssp. egedii,TRUE,1966-06-14,1966-06-14,TRUE,A. S. Harrison,Anthony Harrison,0
+consortium,56db6178-cc44-42c7-ab7a-609bdfada9ec,republished number,herbaria,RBCM:Botany:V052603,Potentilla anserina ssp. egedii,Potentilla anserina ssp. egedii,TRUE,1968-07-25,1968-07-25,TRUE,T. Christopher Brayshaw,T. Brayshaw,0
+consortium,60ccecc1-947f-4177-b960-b4ecd99f5734,republished number,herbaria,RBCM:Botany:V036946,Potentilla anserina ssp. egedii,Potentilla anserina ssp. egedii,TRUE,1924-06-05,1924-06-05,TRUE,George A. Hardy,George Hardy,0
+consortium,68089cae-bcce-43f1-a446-d9def3ac7324,republished number,herbaria,RBCM:Botany:V002667,Potentilla anserina ssp. egedii,Potentilla anserina ssp. egedii,TRUE,1914-06-12,1914-06-12,TRUE,John Macoun,John Macoun,0
+consortium,7afb1784-1d75-4917-811b-15b3aa27cb88,republished number,herbaria,RBCM:Botany:V199565,Potentilla anserina ssp. egedii,Potentilla anserina ssp. egedii,TRUE,1980,1980,TRUE,L. Jones,L. Jones; Alison Campbell; K. Thomson,0
+consortium,93440a8e-78e3-4180-8709-1075ce8e61b8,republished number,herbaria,RBCM:Botany:V024033,Potentilla anserina ssp. egedii,Potentilla anserina ssp. egedii,TRUE,1922-06-04,1922-06-04,TRUE,George V. Copley,George Copley,0
+consortium,955a6af9-9224-40b9-a42e-e8362b54da30,republished number,herbaria,RBCM:Botany:V110285,Potentilla anserina ssp. egedii,Potentilla anserina ssp. egedii,TRUE,1977-08-04,1977-08-04,TRUE,Chris J. Clement,Christopher Clement,0
+consortium,96fcd23a-8327-446f-885c-0cee014d02b6,republished number,herbaria,RBCM:Botany:V002666,Potentilla anserina ssp. egedii,Potentilla anserina ssp. egedii,TRUE,1913-05-27,1913-05-27,TRUE,John Macoun,John Macoun,0
+consortium,b001582d-6e16-4db4-8027-72a608fe9dfe,republished number,herbaria,RBCM:Botany:V026685,Potentilla anserina ssp. egedii,Potentilla anserina ssp. egedii,TRUE,1901-05-25,1901-05-25,TRUE,James R. Anderson,James Anderson,0
+consortium,c019382d-e7ee-471e-9c7e-280245d59e7e,republished number,herbaria,RBCM:Botany:V002706,Potentilla anserina ssp. egedii,Potentilla anserina ssp. egedii,TRUE,1903-05-24,1903-05-24,TRUE,James R. Anderson,James Anderson,0
+consortium,d4072df7-313a-47ae-951e-c9194fef9f38,republished number,herbaria,RBCM:Botany:V101364,Potentilla anserina ssp. egedii,Potentilla anserina ssp. egedii,TRUE,1952-05-30,1952-05-30,TRUE,Mildred C. (Miss) Melburn,Mildred Melburn,0
+consortium,e8302663-a21c-4512-bd44-108cc1f5a051,republished number,herbaria,RBCM:Botany:V066460,Potentilla anserina ssp. egedii,Potentilla anserina ssp. egedii,TRUE,1966-06-10,1966-06-10,TRUE,A. S. Harrison,Anthony Harrison,0
+consortium,f45bf7cb-6b0c-4ff4-b5c7-5709cc35b703,republished number,herbaria,RBCM:Botany:V063456,Potentilla anserina ssp. egedii,Potentilla anserina ssp. egedii,TRUE,1967-07-25,1967-07-25,TRUE,A. S. Harrison,Anthony Harrison,0
+consortium,f72c2033-c35b-4c83-ba74-e28208651100,republished number,herbaria,RBCM:Botany:V065921,Potentilla anserina ssp. egedii,Potentilla anserina ssp. egedii,TRUE,1966-06-29,1966-06-29,TRUE,A. S. Harrison,Anthony Harrison,0
+consortium,f956d4d2-bafb-43bd-932e-2feb68bcbf30,republished number,herbaria,RBCM:Botany:V023482,Potentilla anserina ssp. egedii,Potentilla anserina ssp. egedii,TRUE,1927-05-21,1927-05-21,TRUE,V. E. L. Goddard,V. Goddard,0
+consortium,c4ff8ca0-153c-44e9-9a7f-e5b6afa3ec60,republished number,herbaria,RBCM:Botany:V167363,Potentilla gracilis,Potentilla gracilis var. gracilis,FALSE,1976-07-22,1976-07-22,TRUE,Adolf Ceska,Adolf Ceska; Oldriska Ceska,0
+consortium,e0e54200-142f-4ea0-a296-c3f0c498d249,republished number,herbaria,RBCM:Botany:V167225,Prunus hortulana,Prunus hortulana,TRUE,1997-07-09,1997-07-09,TRUE,T. Christopher Brayshaw,T. Brayshaw,0
+list,e0e54200-142f-4ea0-a296-c3f0c498d249,record ID,herbaria,RBCM:Botany:V167225,Prunus hortulana,Prunus hortulana,TRUE,1997-07-13,1997-07-09,FALSE,T. Christopher Brayshaw,T. Brayshaw,""
+consortium,f6174c47-110a-413d-b45d-79487bc28e43,republished number,herbaria,RBCM:Botany:V155143,Prunus virginiana,Prunus virginiana,TRUE,1977-06,1977-06-01,FALSE,Adolf Ceska,Adolf Ceska; Oldriska Ceska,0
+list,V253207,specimen number,herbaria,5FA229C6-C52C-834B-A7C3-98F2914E10E9,Pseudognaphalium luteoalbum,Pseudognaphalium luteoalbum,TRUE,2018-07-22,2018-07-22,TRUE,F. Lomer,Frank Lomer,""
+list,e2bf066b-b6ab-4c0b-a532-e2df6ec5800f,record ID,herbaria,e2bf066b-b6ab-4c0b-a532-e2df6ec5800f,Puccinellia lemmonii,Puccinellia lemmonii,TRUE,1887-06-13,1887-06-18,FALSE,J. Macoun,J. Macoun,""
+consortium,68f09b39-4132-4245-b47e-a4ff67c0f9b7,republished number,herbaria,RBCM:Botany:V062010,Pyrus communis,Pyrus communis,TRUE,1966-07-26,1966-07-26,TRUE,A. S. Harrison,Anthony Harrison,0
+consortium,eb417d4b-aa6e-481f-afb3-26c1f5e1d758,republished number,herbaria,RBCM:Botany:V062726,Pyrus communis,Pyrus communis,TRUE,1966-08-08,1966-08-08,TRUE,A. S. Harrison,Anthony Harrison,0
+list,CB2F5B85-CC04-4742-93FA-4E3CFE55439C,record ID,herbaria,CB2F5B85-CC04-4742-93FA-4E3CFE55439C,Quercus cerris,Quercus cerris,TRUE,1946-07-13,1946-07-15,FALSE,Thomas M.C. Taylor,Thomas M.C. Taylor,""
+list,RBCM:Botany:V143515,record ID,herbaria,RBCM:Botany:V143515,Ranunculus aquatilis var. diffusus,Ranunculus aquatilis var. diffusus,TRUE,1985-07-13,1985-07-09,FALSE,T. Brayshaw,T. Brayshaw,""
+list,RBCM:Botany:V084402,record ID,herbaria,RBCM:Botany:V084402,Ranunculus flammula var. reptans,Ranunculus flammula var. reptans,TRUE,1961-05-13,1961-05-22,FALSE,Gail Moyer,Gail Moyer,""
+list,V162418,specimen number,herbaria,RBCM:Botany:V162418,Ranunculus gmelinii,Ranunculus gmelinii,TRUE,1991-05-26,1991-05-26,TRUE,T.C. Brayshaw,T. Brayshaw,""
+barcodes,PCUBC452-14,specimen number,herbaria,11143844-D8DB-6944-827D-F42B5824E393,Ranunculus parviflorus,Ranunculus parviflorus,TRUE,1990-06-10,2009-06-10,FALSE,F. Lomer,Frank Lomer,57
+consortium,3f7e1cf6-2ba5-4fd6-8471-e8715004dbc4,republished number,herbaria,RBCM:Botany:V020090,Raphanus raphanistrum,Raphanus raphanistrum,TRUE,1930-06,1930-06-01,FALSE,D. Sutherland,David Sutherland,0
+consortium,874ae353-d388-4ab6-9e29-4383eece06ec,republished number,herbaria,RBCM:Botany:V053743,Raphanus raphanistrum ssp. sativus,Raphanus raphanistrum ssp. sativus,TRUE,1920-06,1920-06-01,FALSE,Charles F. Newcombe,Charles Newcombe,0
+list,V27832,republished number,consortium,b05d4618-7bc6-4d5f-841f-bac36bedb2db,Ribes lobbii,Ribes lobbii,TRUE,1907-04-30,1907-04-20,FALSE,J.R. Anderson,J. R. Anderson,""
+consortium,46e1a042-e736-4913-b1f4-0ca801322af9,republished number,herbaria,RBCM:Botany:V023018,Rorippa curvipes,Rorippa curvisiliqua,FALSE,1927-06-22,1927-06-22,TRUE,V. E. L. Goddard,V. Goddard,0
+consortium,9a107803-47d0-44df-8615-36c8006d1ed9,republished number,herbaria,RBCM:Botany:V006320,Rorippa curvipes,Rorippa curvipes,TRUE,1922-06-03,1922-06-03,TRUE,George W. V. Copley,George Copley,0
+list,V006320,specimen number,herbaria,RBCM:Botany:V006320,Rorippa curvipes,Rorippa curvipes,TRUE,1922-06-03,1922-06-03,TRUE,G. Copley,George Copley,""
+consortium,bc1a7fd3-5ba0-478e-bb25-22895703f44d,republished number,herbaria,RBCM:Botany:V002215,Rorippa curvipes,Rorippa curvisiliqua,FALSE,1918-07-12,1918-07-12,TRUE,John M. Macoun,John Macoun,0
+consortium,0a76ab59-5482-4077-b14b-60cf6abad8e1,republished number,herbaria,RBCM:Botany:V101625,Rorippa sylvestris,Rorippa sylvestris,TRUE,1962-07-09,1962-07-09,TRUE,M. C. (Miss) Melburn,M. Melburn,0
+consortium,5353ef0c-16a5-4307-b879-df7e1b1f2187,republished number,herbaria,RBCM:Botany:V080673,Rorippa sylvestris,Sisymbrium altissimum,FALSE,1915-07-06,1915-07-06,TRUE,James R. Anderson,James Anderson,0
+consortium,aaa8f84a-7c00-43cb-9553-2ad329cc24da,republished number,herbaria,RBCM:Botany:V101624,Rorippa sylvestris,Rorippa sylvestris,TRUE,1954-05-24,1954-05-24,TRUE,M. C. (Miss) Melburn,M. Melburn,0
+consortium,cebb1878-8aea-433b-9ec9-105428cd8808,republished number,herbaria,RBCM:Botany:V101623,Rorippa sylvestris,Rorippa sylvestris,TRUE,1956-06-19,1956-06-19,TRUE,M. C. (Miss) Melburn,M. Melburn,0
+consortium,dcf4e03c-7927-4f0d-a557-17cd68d10ccf,republished number,herbaria,RBCM:Botany:V055634,Rorippa sylvestris,Rorippa sylvestris,TRUE,1970-07-24,1970-07-24,TRUE,M. C. (Miss) Melburn,M. Melburn,0
+consortium,f9db7271-ae58-4c4d-8ebf-343198cca206,republished number,herbaria,RBCM:Botany:V101520,Rorippa sylvestris,Rorippa sylvestris,TRUE,1953-05-28,1953-05-28,TRUE,M. C. (Miss) Melburn,M. Melburn,0
+list,a175b02d-f264-4964-843e-f08497f74a62,record ID,herbaria,a175b02d-f264-4964-843e-f08497f74a62,Salix boothii,Salix boothii,TRUE,1908-04-13,1908-04-25,FALSE,J. Macoun,J. Macoun,""
+list,V182251,specimen number,herbaria,RBCM:Botany:V182251,Salix candida,Salix candida,TRUE,1971-08-19,1971-08-19,TRUE,A. Ceska,Adolf Ceska,""
+list,V106374,specimen number,herbaria,RBCM:Botany:V106374,Salix pseudomonticola,Salix pseudomonticola,TRUE,1980-09-24,1980-09-24,TRUE,T.C. Brayshaw,T. Brayshaw,""
+list,RBCM:Botany:V194347,record ID,herbaria,RBCM:Botany:V194347,Scilla sardensis,Scilla sardensis,TRUE,2006-03-13,2006-03-16,FALSE,Richard Baxter,Richard Baxter,""
+consortium,78981017-0ef5-454a-bb62-b42ea6d9e4b4,republished number,herbaria,RBCM:Botany:V198614,Setaria pumila ssp. pumila,Setaria pumila ssp. pumila,TRUE,2007-11-01,2007-11-01,TRUE,Kendrick L. Marr,Kendrick Marr,0
+list,V198614,specimen number,herbaria,RBCM:Botany:V198614,Setaria pumila ssp. pumila,Setaria pumila ssp. pumila,TRUE,2007-11-01,2007-11-01,TRUE,K. Marr,Kendrick Marr,""
+list,V001708,specimen number,herbaria,RBCM:Botany:V001708,Silene noctiflora,Silene noctiflora,TRUE,1917-06-11,1917-06-11,TRUE,W.B. Anderson,William Anderson,""
+consortium,8d2710c1-4d9f-4a8e-bfde-fd99cbe94be0,republished number,herbaria,RBCM:Botany:V096699,Sinapis alba alba,Sinapis alba alba,TRUE,1968-07-08,1968-07-08,TRUE,B. Crawford,B. Crawford,0
+consortium,9dbcd8c9-5466-4c5f-96b5-f78a77b91c59,republished number,herbaria,RBCM:Botany:V096721,Sinapis alba alba,Sinapis alba alba,TRUE,1968-03-16,1968-03-16,TRUE,B. Crawford,B. Crawford,0
+list,V100983,specimen number,herbaria,RBCM:Botany:V100983,Sisymbrium loeselii,Sisymbrium loeselii,TRUE,1970-07-24,1970-07-24,TRUE,M.C. Melburn,M. Melburn,""
+consortium,d97b627c-2a61-4711-89ad-a79ac7a795e0,republished number,herbaria,RBCM:Botany:V169134,Solanum americanum,Solanum nigrum,FALSE,1997-09,1997-09-01,FALSE,Charles Knighton,Charles Knighton,0
+consortium,c5e74dfe-c8d0-4076-9302-31fee5f859e1,republished number,herbaria,RBCM:Botany:V168459,Solanum nitidibaccatum,Solanum nitidibaccatum,TRUE,1997-09,1997-09-01,FALSE,Charles Knighton,Charles Knighton,0
+list,2338660,specimen number,herbaria,1dafe08b-191c-42c4-9049-ba4e7454c268,Solidago lepida var. lepida,Solidago lepida var. salebrosa,FALSE,1887-07-09,1887-07-09,TRUE,J.M. Macoun,J. Macoun,""
+list,V172449,specimen number,herbaria,RBCM:Botany:V172449,Sparganium angustifolium,Sparganium angustifolium,TRUE,1979-05-31,1979-05-31,TRUE,P. Warrington,Patrick Warrington; Rick Harcombe,""
+list,V038527,specimen number,herbaria,RBCM:Botany:V038527,Stellaria longipes ssp. longipes,Stellaria longipes ssp. longipes,TRUE,1919-06-21,1919-06-21,TRUE,C.F. Newcombe,Charles Newcombe,""
+list,MT00270348,specimen number,herbaria,UdeM:MT00270348,Symphyotrichum bracteolatum,Symphyotrichum bracteolatum,TRUE,1966-08-23,1966-08-23,TRUE,A.S. Harrison,"Harrison, Antony S.",""
+barcodes,VPSBC996-13,specimen number,herbaria,AAFBB060-7EE1-3B45-B996-6436DF249C54,Trifolium striatum,Trifolium striatum,TRUE,2009-05-16,2009-05-16,TRUE,F. Lomer,Frank Lomer,48
+list,V004457,republished number,herbaria,RBCM:Botany:V004457,Triphysaria versicolor ssp. versicolor,Triphysaria pusilla,FALSE,1896-05-09,1896-05-09,TRUE,J.R. Anderson,James Anderson,""
+list,D556B59D-2B07-1C4E-B240-484FC0DF1496,record ID,herbaria,D556B59D-2B07-1C4E-B240-484FC0DF1496,Tsuga mertensiana,Tsuga mertensiana,TRUE,1948-08-13,1948-08-21,FALSE,W. G. Bishop;J. McIntosh,W. G. Bishop;J. McIntosh,""
+list,V182495,republished number,consortium,bf93221f-d198-452b-9983-8d6333f337d2,Vaccinium cespitosum,Vaccinium cespitosum,TRUE,1912-05-19,1912-07-19,FALSE,J.K. Henry,J. K. Henry,""
+consortium,7df93e59-83c9-4174-b83b-9ab2a9827722,republished number,herbaria,6E628360-C0BB-C246-AACD-609BDC804548,Vaccinium virgatum,Vaccinium virgatum,TRUE,1967-07-18,1967-07-18,TRUE,A. S. Harrison,A. S. Harrison,0
+consortium,7ed2c3e8-c423-43a4-9617-09fa0b065c21,republished number,herbaria,BA9F124F-190C-E749-B133-8980363BF88A,Vaccinium virgatum,Vaccinium virgatum,TRUE,1966-05-12,1966-05-12,TRUE,A. S. Harrison,A. S. Harrison,0
+list,V81598,specimen number,herbaria,52A4544D-91F3-E243-9201-D39B75CE94F8,Veratrum viride var. eschscholzianum,Veratrum viride var. eschscholzianum,TRUE,1941-08-27,1941-08-27,TRUE,T.M.C. Taylor,Thomas M.C. Taylor,""
+consortium,a1d55f0e-f933-457f-8408-17b7990fcef6,republished number,herbaria,RBCM:Botany:V150398,Vicia americana,Lathyrus nevadensis var. nevadensis,FALSE,1986-05-13,1986-05-13,TRUE,Richard J. Hebda,Richard Hebda,0
+consortium,ffb906f1-b769-4f66-857f-aeb9eb200745,republished number,herbaria,RBCM:Botany:V154962,Vicia cracca,Vicia villosa,FALSE,1970-06-12,1970-06-12,TRUE,Adolf Ceska,Adolf Ceska,0
+consortium,011fb672-e58c-4a77-b866-11dbbc0ee14e,republished number,herbaria,RBCM:Botany:V167526,Vicia sativa,Vicia sativa ssp. nigra,FALSE,1992-04-29,1992-04-29,TRUE,T. Christopher Brayshaw,T. Brayshaw,0
+consortium,0337c022-8d17-4425-a0df-d2beed8fb3d0,republished number,herbaria,RBCM:Botany:V167520,Vicia sativa,Vicia sativa ssp. nigra,FALSE,1992-04-18,1992-04-18,TRUE,T. Christopher Brayshaw,T. Brayshaw; Michael Shepard; Henry Bauld; Mary-Anne Montgomery,0
+consortium,0c177733-15dc-406e-a7ac-6795e926febe,republished number,herbaria,RBCM:Botany:V154938,Vicia sativa,Vicia sativa ssp. nigra,FALSE,1973-04-22,1973-04-22,TRUE,Adolf Ceska,Adolf Ceska; Oldriska Ceska,0
+consortium,1df5178c-d978-43e6-a85d-c40c4d3e5115,republished number,herbaria,RBCM:Botany:V172683,Vicia sativa,Vicia sativa ssp. nigra,FALSE,1995-05-11,1995-05-11,TRUE,Adolf Ceska,Adolf Ceska; Oldriska Ceska,0
+consortium,26652f62-4396-42d3-ba0d-c165d6351862,republished number,herbaria,RBCM:Botany:V155775,Vicia sativa,Vicia sativa ssp. nigra,FALSE,1974-07-07,1974-07-07,TRUE,Adolf Ceska,Adolf Ceska; Oldriska Ceska,0
+consortium,28d5311d-1e8d-424f-bfe9-a97727f4c997,republished number,herbaria,RBCM:Botany:V155275,Vicia sativa,Vicia sativa ssp. nigra,FALSE,1970-06-12,1970-06-12,TRUE,Adolf Ceska,Adolf Ceska; Oldriska Ceska,0
+consortium,2b32321f-c7e9-4f60-abb3-b79e231228bf,republished number,herbaria,RBCM:Botany:V150407,Vicia sativa,Vicia sativa ssp. nigra,FALSE,1986-05-13,1986-05-13,TRUE,Richard J. Hebda,Richard Hebda; B. Powell; Sharon Willis,0
+consortium,44cd3f02-4d7b-48fc-afc4-c55f836a2e7a,republished number,herbaria,RBCM:Botany:V155001,Vicia sativa,Vicia sativa ssp. nigra,FALSE,1981-05-28,1981-05-28,TRUE,Adolf Ceska,Adolf Ceska; Oldriska Ceska,0
+consortium,4563af98-18b0-43e2-9004-723905e52efb,republished number,herbaria,RBCM:Botany:V154942,Vicia sativa,Vicia sativa ssp. nigra,FALSE,1976-05-21,1976-05-21,TRUE,Adolf Ceska,Adolf Ceska; Oldriska Ceska,0
+consortium,5024a053-6961-4d46-8f78-ca9a85a4a6c2,republished number,herbaria,RBCM:Botany:V155774,Vicia sativa,Vicia sativa ssp. nigra,FALSE,1979-05-11,1979-05-11,TRUE,Adolf Ceska,Adolf Ceska; Oldriska Ceska,0
+consortium,630a243f-715e-40a3-bb12-553ea5e71666,republished number,herbaria,RBCM:Botany:V154959,Vicia sativa,Vicia sativa ssp. nigra,FALSE,1970-06-16,1970-06-16,TRUE,Adolf Ceska,Adolf Ceska,0
+consortium,734c3ce9-fe36-4022-87ff-0d5a97580d83,republished number,herbaria,RBCM:Botany:V161887,Vicia sativa,Vicia sativa ssp. nigra,FALSE,1993-06,1993-06-01,FALSE,Robert T. Ogilvie,Robert Ogilvie,0
+consortium,84df443f-c069-403d-90ae-14121413f2b4,republished number,herbaria,RBCM:Botany:V198069,Vicia sativa,Vicia sativa ssp. nigra,FALSE,2007-10-15,2007-10-15,TRUE,Kendrick L. Marr,Kendrick Marr,0
+consortium,9154cb8f-c3f2-4978-bea3-3b475496bc36,republished number,herbaria,RBCM:Botany:V158690,Vicia sativa,Vicia sativa ssp. nigra,FALSE,1992-04-28,1992-04-28,TRUE,Robert T. Ogilvie,Robert Ogilvie,0
+consortium,9d755274-9dde-4d3b-8153-32a6f9643f39,republished number,herbaria,RBCM:Botany:V167548,Vicia sativa,Vicia sativa ssp. nigra,FALSE,1992-05-16,1992-05-16,TRUE,T. Christopher Brayshaw,T. Brayshaw; Michael Shepard; Mary-Anne Montgomery,0
+consortium,a49e3144-08c5-47e8-8800-9fc76e6c4ed8,republished number,herbaria,RBCM:Botany:V154941,Vicia sativa,Vicia sativa ssp. nigra,FALSE,1976-07-20,1976-07-20,TRUE,Adolf Ceska,Adolf Ceska; Oldriska Ceska,0
+consortium,a79418a3-6843-4870-99c7-58bf142f210b,republished number,herbaria,RBCM:Botany:V162574,Vicia sativa,Vicia lathyroides,FALSE,1981-03-15,1981-03-15,TRUE,Robert T. Ogilvie,Robert Ogilvie,0
+consortium,d6485cb9-a72d-4cfb-b17a-a6088c606e47,republished number,herbaria,RBCM:Botany:V154943,Vicia sativa,Vicia sativa ssp. nigra,FALSE,1970-06-14,1970-06-14,TRUE,Adolf Ceska,Adolf Ceska; Oldriska Ceska,0
+consortium,df9b7db4-c631-4e6c-8ca3-27af6b0a8c01,republished number,herbaria,RBCM:Botany:V167491,Vicia sativa,Vicia sativa ssp. nigra,FALSE,1992-04-18,1992-04-18,TRUE,T. Christopher Brayshaw,T. Brayshaw; Michael Shepard; Henry Bauld; Mary-Anne Montgomery,0
+consortium,e6ce3383-576f-44a5-a464-6c48ac700c33,republished number,herbaria,RBCM:Botany:V194324,Vicia sativa,Vicia sativa ssp. nigra,FALSE,2006-02-25,2006-02-25,TRUE,Richard L. Baxter,Richard Baxter,0
+consortium,a9c679c2-75c3-48a7-9e5b-b32d4c2dca47,republished number,herbaria,RBCM:Botany:V155278,Vicia tetrasperma,Vicia tetrasperma,TRUE,1971-06,1971-06-01,FALSE,Adolf Ceska,Adolf Ceska; Oldriska Ceska,0

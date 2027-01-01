@@ -22,12 +22,6 @@ source("scripts/curation_notes.R")
 column <- settings$history[[settings$splitField]][1]
 reviewed_column <- settings$history[[settings$reviewedBy]][1]
 
-# Read as text by readr, which undoes the doubling of the quotes within a field - see scripts/apply_curatorial_notes.R
-read_text <- function (file) {
-  as.data.frame(readr::read_csv(file, col_types = readr::cols(.default = readr::col_character()), na = character(),
-                                trim_ws = FALSE, progress = FALSE))
-}
-
 # Write a list back in the style in which it was written, so that only the cells rewritten differ: that of R's write.csv,
 # every field of a column of text quoted and a missing value written NA, if its header is quoted - as the workflow
 # writes its ultimate list - or else that of timedWrite, a field quoted only where needed and a blank one left blank,
@@ -68,7 +62,7 @@ signed_notes <- function (text, reviewed) {
 
 for (file in c(config$list, config$workingListOrig)) {
   path <- file.path("tabular_data", file)
-  rows <- read_text(path)
+  rows <- timedReadText(path, trim_ws = FALSE)
   text <- rows[[column]]
   reviewed <- rows[[reviewed_column]]
   todo <- which(str_trim(text) != "")

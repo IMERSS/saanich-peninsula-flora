@@ -1,0 +1,3 @@
+taxon_name,id,supplied_name,verdict,is_doubtful,is_persisting_or_waif,is_planted,follow_up,status_before,comment,reviewed_by,recorded_on
+Erythranthe nasuta,545973,Erythranthe nasuta,include,,,,,merged into Erythranthe sookensis,Distinct from E. sookensis,AS,2026-12-30
+Erythranthe sookensis,865336,Erythranthe sookensis,include,,,,,"on the checklist, with the records of Erythranthe nasuta",Distinct from E. nasuta,AS,2026-12-30

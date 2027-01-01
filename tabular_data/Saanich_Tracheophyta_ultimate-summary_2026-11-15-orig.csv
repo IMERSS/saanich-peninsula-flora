@@ -213,7 +213,8 @@ Epilobium tetragonum ssp. tetragonum,Epilobium tetragonum,56622,species,non-infr
 Epilobium torreyi,Epilobium torreyi,58949,species,non-infrataxon,voucher,unknown,native,unconfirmed,0.334,Tracheophyta
 Erythranthe moschata,Erythranthe moschata,453644,species,non-infrataxon,voucher,secure,native,unconfirmed,0.76,Tracheophyta
 Erythranthe ptilota,Erythranthe ptilota,771908,species,non-infrataxon,no_voucher,secure,native,new,0,Tracheophyta
-Erythranthe sookensis,Erythranthe sookensis; Erythranthe nasuta,545973,,non-infrataxon,voucher,secure,native,confirmed,0.006,Tracheophyta
+Erythranthe nasuta,Erythranthe nasuta,545973,,non-infrataxon,voucher,secure,native,confirmed,,Tracheophyta
+Erythranthe sookensis,Erythranthe sookensis,865336,,non-infrataxon,voucher,secure,native,unconfirmed,,Tracheophyta
 Erythronium revolutum,Erythronium revolutum,77081,species,non-infrataxon,no_voucher,secure,native,confirmed,0,Tracheophyta
 Euphorbia helioscopia,Euphorbia helioscopia,56292,species,non-infrataxon,voucher,unknown,exotic,new,0.037,Tracheophyta
 Euphorbia lathyris,Euphorbia lathyris,77114,species,non-infrataxon,no_voucher,unknown,exotic,confirmed,0,Tracheophyta

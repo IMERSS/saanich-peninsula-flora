@@ -18,7 +18,7 @@ source("scripts/project.R")
 #     assignBNames.js, is left as it was
 #
 # The EP is that of Solow's (1993) method as the site computes it for a population - see bioreportr.solowBayesFactor in
-# static/bioreportr/js/solow.js - over the period of all the dated records, as saanich.solowParams has it. Run after
+# static/bioreportr/js/solow.js - over the period of all the dated records, as bioreportr.storyPage.solowParams has it. Run after
 # scripts/prepare_obs.R and the preparation of the summary - see scripts/prepare_summary.R
 
 annotations_file <- "tabular_data/record-annotations.csv"
@@ -43,6 +43,9 @@ obs <- timedFread(obs_file) %>%
   mutate(decimalLatitude = suppressWarnings(as.numeric(decimalLatitude)),
          decimalLongitude = suppressWarnings(as.numeric(decimalLongitude)))
 
+# Those of the checklist's own taxa alone, without those kept off it, which scripts/prepare_set_aside.R brings in beside them
+if ("checklist" %in% names(obs)) obs <- obs %>% filter(checklist == "listed")
+
 years <- suppressWarnings(as.integer(substr(obs$eventDate, 1, 4)))
 baseline_year <- min(years, na.rm = TRUE)
 analysis_year <- max(years, na.rm = TRUE)
@@ -51,10 +54,10 @@ analysis_year <- max(years, na.rm = TRUE)
 annotated <- bind_rows(lapply(seq_len(nrow(annotations)), function (i) {
   a <- annotations[i, ]
   obs %>%
-    filter(taxon_name == a$taxon_name, !is.na(decimalLatitude), !is.na(decimalLongitude)) %>%
+    filter(identified_as(., a$scientificName), !is.na(decimalLatitude), !is.na(decimalLongitude)) %>%
     mutate(distance_m = round(haversine(a$latitude, a$longitude, decimalLatitude, decimalLongitude))) %>%
     filter(distance_m <= a$radius_m) %>%
-    transmute(occurrenceID, taxon_name, eventDate, recordedBy, distance_m, annotation = a$annotation,
+    transmute(occurrenceID, scientificName, eventDate, recordedBy, distance_m, annotation = a$annotation,
               excludeFromEP = as.logical(a$exclude_from_ep), note = a$note)
 })) %>% distinct(occurrenceID, .keep_all = TRUE)
 
@@ -64,14 +67,15 @@ timedWrite(annotated, annotated_file)
 # historical taxon found again since 2000, so that one found again only in records now suspended, e.g. of a planted
 # population, is "unconfirmed" again. Only these values on its line of the summary are changed
 suspended <- annotated %>% filter(excludeFromEP)
-taxa <- read_summary(taxa_file)
+# By the names shown, which are those of the records
+taxa <- timedFread(taxa_file)
 lines <- readLines(taxa_file, encoding = "UTF-8")
 
 ep_column <- which(names(taxa) == "solow_EP")
 status_column <- which(names(taxa) == "reportingStatus")
 
-for (taxon in unique(suspended$taxon_name)) {
-  kept <- obs %>% filter(taxon_name == taxon, !(occurrenceID %in% suspended$occurrenceID))
+for (taxon in unique(suspended$scientificName)) {
+  kept <- obs %>% filter(identified_as(., taxon), !(occurrenceID %in% suspended$occurrenceID))
   kept_years <- suppressWarnings(as.integer(substr(kept$eventDate, 1, 4)))
   kept_years <- kept_years[!is.na(kept_years)]
   ep <- round(solow_ep(kept_years, baseline_year, analysis_year), 3)
@@ -80,7 +84,7 @@ for (taxon in unique(suspended$taxon_name)) {
     new_status <- if (status == "confirmed" && !any(kept_years >= 2000)) "unconfirmed" else status
     lines[r + 1] <- set_field(lines[r + 1], ep_column, as.character(ep))
     lines[r + 1] <- set_field(lines[r + 1], status_column, new_status)
-    message(taxon, ", without ", sum(suspended$taxon_name == taxon), " suspended records: EP ", taxa$solow_EP[r], " -> ", ep,
+    message(taxon, ", without ", sum(suspended$scientificName == taxon), " suspended records: EP ", taxa$solow_EP[r], " -> ", ep,
             ", status ", status, " -> ", new_status)
   }
 }

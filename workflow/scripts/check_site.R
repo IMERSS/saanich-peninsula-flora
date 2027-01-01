@@ -19,7 +19,7 @@ agree <- function (what, now, site) {
   if (length(setdiff(site, now))) message("  only on the site: ", paste(setdiff(site, now), collapse = ", "))
   setequal(now, site)
 }
-of <- function (list, never = FALSE) working$Taxon[working$goes_to == list & (working$review_status == "never reviewed") == never]
+of <- function (list, never = FALSE) working$scientificName[working$goes_to == list & (working$review_status == "never reviewed") == never]
 group <- function (name) excluded$scientificName[excluded$group == name]
 agreed <- c(agree("Checklist", of("checklist"), summary$scientificName[summary$inSummary == "1"]),
             agree("Excluded", of("excluded"), group("excluded")),

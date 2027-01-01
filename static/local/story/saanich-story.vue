@@ -1,8 +1,6 @@
 <fluid-import src="../../bioreportr/sfc/bioreportr-storyPage.vue"></fluid-import>
 <!-- The story's data files, as its bioreportr.yaml names them - written by src/js/storyBuild.js -->
 <fluid-import src="../../story/bioreportr-storyData.vue"></fluid-import>
-<!-- The iNaturalist panels of the Top Contributions pane -->
-<script src="%@imerss/inat-components/dist/standalone.min.js" fluid-client data-fl-scope="global"></script>
 <!-- The atlas's panel, tiles and tooltips, and the panes shared with the other bioReportR stories, each rendering its
      section from its own template - see paneComponent in the front matter of content/story/Traces.Rmd, LostPlants.Rmd
      and Protected.Rmd -->
@@ -12,9 +10,6 @@
 <fluid-import src="../../bioreportr/sfc/bioreportr-storyPageProtectedAreas.vue"></fluid-import>
 <!-- The pane in memory of Harvey Janszen, which frames the areas of his checklists - see content/story/Remembering.Rmd -->
 <fluid-import src="../../bioreportr/sfc/bioreportr-storyPageRemembering.vue"></fluid-import>
-<!-- The rest particular to this story, which builds on the story page's own summaries in story.js -->
-<script src="../../bioreportr/js/story.js"></script>
-<script src="../js/saanich.js"></script>
 <script>
 "use strict";
 
@@ -25,70 +20,9 @@
 
 fluid.registerNamespace("saanich");
 
-// The proportion of the maximum count shown by each cell of the map's grid is scaled by a Weibull distribution, so
-// that the few cells with very many observations do not wash out the rest - see the legend
-saanich.weibullCount = (x, maxCount) => maxCount < 200 ? x : 1 - Math.exp(-Math.pow(x / 0.012, 0.5));
-
-saanich.inverseWeibullCount = (x, maxCount) => maxCount < 200 ? x : 0.012 * Math.pow(-Math.log(1 - x), 1 / 0.5);
-
 fluid.def("saanich.story", {
     $layers: ["bioreportr.storyPage", "bioreportr.storyData", "bioreportr.atlasPanel", "bioreportr.storyPageTraces", "bioreportr.storyPageLostPlants",
         "bioreportr.storyPageProtectedAreas", "bioreportr.storyPageRemembering"],
-    gridResolution: 1000,
-    // The regions which may filter the records - a category of protected area, or all the KBAs, is matched through rows
-    // of the region index giving each area or KBA the label of its group, see GroupField in scripts/intersectShapes.R
-    regionFilterFieldNames: ["BEC", "ProtectedArea", "KBA"],
-    // The extirpation risk analysis always runs over the period of the records - see bioreportr.recordFilters
-    solowParams: "$compute:saanich.solowParams({self}.recordPeriod)",
-    // The columns of the extirpation risk pane's table of taxa - what a searcher needs to choose a plant to look for: what
-    // it is, whether it has been seen recently, its extirpation probability, and how many of its records there are and
-    // can't be mapped. Its rank, introduction status and evidence are chosen by the filters instead, and its ids are the
-    // data's own, so none of those is a column
-    // The extirpation probability, the point of the pane, follows the name, so that it is seen in the narrow column
-    // without scrolling; the common name, which the plant's panel gives too, comes last
-    taxonColumns: [
-        {key: "scientificName", label: "Taxon name"},
-        {key: "solow_EP", label: "EP"},
-        {key: "reportingStatus", label: "Status", formatter: "bioreportr.atlas.formatStatus"},
-        {key: "n_obs", label: "Records"},
-        {key: "n_unmapped", label: "Unmapped", formatter: "saanich.formatUnmapped"},
-        {key: "commonName", label: "Common name"}
-    ],
-    // The columns of the table of records, ordered to bring forward what helps in finding the plant again and in assessing
-    // the record - the rest of each record's fields, e.g. its licence or GBIF id, are in the download of the records.
-    // This order is deliberately this story's own, serving the search for its "lost" plants, and is not the shared
-    // default: bioreportr.storyPage leaves recordColumns empty, for each story to give its own
-    recordColumns: [
-        {key: "eventDate", label: "Date", formatter: "saanich.formatDate"},
-        {key: "taxon_name", label: "Taxon"},
-        // Where to look: the place named, its position and how far from it the plant may be, and the elevation
-        {key: "locality", label: "Locality"},
-        {key: "decimalLatitude", label: "Latitude"},
-        {key: "decimalLongitude", label: "Longitude"},
-        {key: "coordinateUncertaintyInMeters", label: "Uncertainty (m)"},
-        {key: "elevation", label: "Elevation"},
-        // Who found it, and the evidence for it - a specimen, an observation or a list - by which it may be checked
-        {key: "recordedBy", label: "Recorder"},
-        {key: "basisOfRecord", label: "Record type"},
-        {key: "collectionCode", label: "Source"},
-        {key: "institutionCode", label: "Institution"},
-        {key: "catalogNumber", label: "Catalogue no."},
-        // Whether it was planted or escaped, by which a find may be weighed
-        {key: "establishmentMeans", label: "Establishment"},
-        {key: "occurrenceID", label: "Occurrence ID"}
-    ],
-    // The taxa of the summary with their counts of records with and without coordinates
-    summaryTaxa: "$compute:bioreportr.summaryTaxaRows({self}.taxa.allRows)",
-    annotatedTaxa: "$compute:saanich.annotateGeoref({self}.summaryTaxa, {self}.pkg)",
-    solowTaxa: {
-        $component: {
-            taxaFilters: {
-                $component: {
-                    allInput: "{storyPage}.annotatedTaxa"
-                }
-            }
-        }
-    },
     // The species of the Community Science pane, which open on the Atlas, are those of the taxon and places of its
     // panels - see paneOverrides below
     inatSpeciesQuery: {place_id: "81137,186747,186948,186945,202523,182730", taxon_id: 211194},
@@ -101,14 +35,7 @@ fluid.def("saanich.story", {
             }
         }
     },
-    // Populations are aggregated at 1000 m by default, the third of the radius slider's snap values
-    solowRadius: {
-        $component: {
-            defaultIndex: 2,
-            selectedIndex: 2
-        }
-    },
-    // The sources of that history, by the column of the file holding each, oldest first - each with the citation which
+    // The sources of the history of the curatorial notes on each taxon, by the column of the file holding each, oldest first - each with the citation which
     // follows its notes on the cards of the Lost Plants gallery, none for the reviewers, who sign their own notes
     curationHistorySources: [
         // Each with the year and words by which the Atlas names it among the lists before us, and the abbreviation by which
@@ -125,11 +52,6 @@ fluid.def("saanich.story", {
             year: "Today", description: "Critical review of each account", abbreviation: "Rev", oneByOne: true,
             noteLabel: "Critical note"}
     ],
-    // The extirpation risk pane opens on whichever species is at the top of its list, with the map fitted to its records
-    solowShown: "$compute:bioreportr.storyPage.isActive({self}.activePaneKey, Solow)",
-    selectTopSpecies: "$effect:saanich.selectTopSpecies({self}, {self}.solowShown, {self}.loaded, {self}.solowTaxa.taxaTable.displayRows)",
-    // true once the extirpation risk pane has been opened on its top species - see saanich.selectTopSpecies
-    topSpeciesSelected: {$transient: false},
     // The Download list panel names the story's whole area so, and its files so - see bioreportr-list.vue
     list: {
         $component: {
@@ -140,7 +62,9 @@ fluid.def("saanich.story", {
     },
     paneOverrides: {
         Traces: {
-            visibleMap: true
+            visibleMap: true,
+            // The timeline plays over dimmed satellite imagery - every other pane shares one pale base map
+            satellite: true
         },
         Remembering: {
             visibleMap: true,
@@ -174,18 +98,6 @@ fluid.def("saanich.story", {
                     desc: "Statistics of vascular plant observations on the Saanich Peninsula"
                 }]
             }]
-        }
-    },
-    map: {
-        $component: {
-            $layers: ["hortis.libreMap.withTiles", "hortis.libreMap.esriTiles"],
-            countTransform: "saanich.weibullCount",
-            // A selected record hides the grid only while few enough records are in view - see saanich.showMarkers
-            showMarkers: "$compute:saanich.showMarkers({self}.gridVisible, {self}.viewportObs.inView, {self}.markerThreshold, {self}.selectedRecord)",
-            inverseCountTransform: "saanich.inverseWeibullCount",
-            // The grid counts records of every type of evidence, not only observations
-            legendMarkup: `$compute:saanich.obsGridLegendMarkup({self}.obsQuantiser.grid, {self}.fillStops, {self}.legendStops,
-                {self}.maxObsCountOverride, {self}.inverseCountTransform, {self}.obsQuantiser.longResolution, {self}.obsQuantiser.baseLatitude)`
         }
     }
 });

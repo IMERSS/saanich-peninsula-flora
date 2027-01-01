@@ -771,6 +771,8 @@ bioreportr.traces.control = function (that, storyPage, map, events, active, load
 /* The map takes the whole column, dimmed so that the records stand out against it */
 .mxcw-leftPane.mxcw-traces-active .mxcw-map {
     height: 100% !important;
+    /* As dark as the dimmed imagery, so that the timeline can be read before it has loaded */
+    background-color: #10191d;
 }
 .mxcw-leftPane.mxcw-traces-active > .mxcw-data,
 .mxcw-leftPane.mxcw-traces-active > .resize-bar {

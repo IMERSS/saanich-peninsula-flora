@@ -3,7 +3,7 @@ library(stringr)
 
 source("scripts/utils.R")
 source("scripts/project.R")
-source("scripts/review_key.R")
+source("scripts/review_list.R")
 source("scripts/curatorial_rules.R")
 
 # Pool the decisions and notes of the curators of the Saanich Peninsula's vascular plants into one common review key, one row
@@ -20,8 +20,12 @@ source("scripts/curatorial_rules.R")
 #   unreviewedNames    the names of the penultimate catalogue which never reached the working list
 #   recordAnnotations  the records annotated, e.g. as planted, by scripts/apply_record_annotations.R. It is the one file here
 #                      which follows from the site's data, and bears on single records alone, never on what is on the checklist
+#   record_decisions   the decisions on single records, in workflow/keys, which scripts/consolidate_records.R applies
+#   scripts/taxon_names.csv and taxon_id_corrections.csv   the decisions on names which every project follows
 #   taxon-swaps.csv    the names given to iNaturalist's taxonomy in place of the checklist's - notes, since each taxon keeps its name
 #   static/curation    the community's notes
+#   reviewAnswers      the reviewers' answers, collected from the review list, once there are any. Each stands in place of any
+#                      decision above on its name
 # A name which E-Flora BC lists as not established in the province, in workflow/keys/BC_non_established_plants.csv, is a question for the
 # reviewers unless a verdict has answered it: a taxon of the checklist stays there until it is. Give the reviewers' reason for
 # keeping one in the column Kept.On.Checklist of that file, and it isn't asked again
@@ -77,7 +81,9 @@ from_review <- others %>% transmute(
   keptIn = config$workingListOrig)
 
 # The verdicts made outside the workflow, each with the flags it raises added to those raised already
-latest <- working[c("taxon_name", flags)]
+# A taxon which the working list lacks, being merged there into another, is known by the ultimate list
+latest <- bind_rows(working, checklist %>% filter(!taxon_name %in% working$taxon_name)) %>% select(taxon_name, link_taxon_id, all_of(flags)) %>%
+  mutate(across(everything(), blank_text))
 verdicts <- list()
 for (file in config$curatorialNotes) {
   notes <- read_text(file.path("tabular_data", file))
@@ -88,7 +94,7 @@ for (file in config$curatorialNotes) {
     latest[[flag]][row] <- ifelse(notes$verdict == "include", "", ifelse(excluding & notes[[flag]] == "yes", "yes", latest[[flag]][row]))
   }
   verdicts[[file]] <- notes %>% transmute(
-    name = taxon_name, taxonID = working$link_taxon_id[row],
+    name = taxon_name, taxonID = coalesce(checklist$link_taxon_id[match(taxon_name, checklist$taxon_name)], latest$link_taxon_id[row]),
     action = case_when(verdict == "include" ~ "accept", verdict == "undecided" ~ "note", TRUE ~ action_of(latest[row, ])),
     # A verdict without a comment carries out what the reviewers found, for the reasons they flagged
     reason = ifelse(comment == "", labels_of(latest[row, ]), comment), decidedBy = signed_by(reviewed_by), date = recorded_on, step = "review", keptIn = file)
@@ -149,14 +155,16 @@ from_notes <- notes %>% mutate(comment = strip_instruction(comment)) %>% filter(
             step = "review", keptIn = ifelse(name %in% working$taxon_name, config$workingListOrig, config$list))
 
 annotations <- if (file.exists(data_file("recordAnnotations"))) read_text(data_file("recordAnnotations")) else
-  tibble(taxon_name = character(), occurrenceID = character(), annotation = character(), note = character())
+  tibble(scientificName = character(), occurrenceID = character(), annotation = character(), note = character())
 site <- read_text("tabular_data/record-annotations.csv")
-stopifnot("Annotations of one taxon are by different curators" = !duplicated(site$taxon_name))
-by <- match(annotations$taxon_name, site$taxon_name)
-from_records <- annotations %>% transmute(name = taxon_name, recordID = record_id(occurrenceID), action = annotation, reason = note,
+stopifnot("Annotations of one taxon are by different curators" = !duplicated(site$scientificName))
+by <- match(annotations$scientificName, site$scientificName)
+from_records <- annotations %>% transmute(name = scientificName, recordID = observation_number(occurrenceID), action = annotation, reason = note,
   decidedBy = site$annotated_by[by], date = site$annotated_on[by], step = "record", keptIn = "record-annotations.csv")
 
-key <- finish_review_key(bind_rows(from_checklist, from_review, verdicts, from_catalogue, from_synonyms, from_swaps, from_notes,
-                                   from_records, community_notes()))
+key <- bind_rows(from_checklist, from_review, verdicts, from_catalogue, from_synonyms, from_swaps, from_notes, from_records,
+                 decided_names(checklist$taxon_name, checklist$link_taxon_id), record_decision_rows(),
+                 community_notes(decided_records = read_text("workflow/keys/record_decisions_applied.csv") %>% filter(action != "note") %>% pull(recordID))) %>%
+  apply_review_answers(config$reviewAnswers) %>% finish_review_key()
 timedWrite(key, "workflow/keys/common_review_key.csv")
 print(table(key$action, key$status))

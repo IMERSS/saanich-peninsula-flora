@@ -188,6 +188,9 @@ id,scientificName,seq,author,attribution,kind,date,verdict,comment
 636557,Elymus trachycaulus ssp. trachycaulus,2,Reviewers,none,assessment,"","","JM has seen at Rocky point in project area, salt marsh habitat."
 58949,Epilobium torreyi,1,James Miskelly,signed,assessment,"","","Note: ""One population has not been observed since 1966 and the other has not been observed since 1993. Neither site has been visited regularly and either may have been extirpated as recently as 2000."" (COSEWIC) Worth checking with latest CDC info. TL Some individuals of E. densiflorum grow lanky wtih flowers in leaf axils like E. torreyi - this is suspicious because at least one of the historical E. torreyi locations co-occured with E. densiflorum - could it have been misidentified all along?"
 453644,Erythranthe moschata,1,Terry Ludwar,signed,gloss,"","",Note: NY = The New York Botanical Garden Herbarium Recorded as synonym Mimulus moschatus
+545973,Erythranthe nasuta,1,Andrew Simon,signed,assessment,2026-12-30,include,Distinct from E. sookensis
+865336,Erythranthe sookensis,1,Terry Ludwar,signed,assessment,"","",Note: Occurrence appears as synonym Mimulus sookensis
+865336,Erythranthe sookensis,2,Andrew Simon,signed,assessment,2026-12-30,include,Distinct from E. nasuta
 77081,Erythronium revolutum,1,Terry Ludwar,signed,assessment,"","",Note: FSP = Flora of the Saanich Peninsula. A.F. Szczawinski and A.S. Harrison 1972
 77114,Euphorbia lathyris,1,Terry Ludwar,signed,assessment,"","","Note: Digital voucher specimen verbatim used. Consider using orthographic variant for species: ""lathyrus""."
 850784,Fallopia bohemica,1,Reviewers,none,assessment,"","",species rather than hybrid according to FPNW
@@ -298,7 +301,7 @@ id,scientificName,seq,author,attribution,kind,date,verdict,comment
 1377236,Vulpia microstachys var. pauciflora,1,Emma Menchions,signed,assessment,"","","only one var. found on coast. Not in FPNW, only in BC Flora. No reliable iNat observations, but somewhat recent vouchers"
 63690,Abies grandis,1,Terry Ludwar,signed,gloss,"","",NY = New York Botanical Garden Herbarium
 157924,Achillea filipendulina,1,Reviewers,none,assessment,"","","powerlineR/W, Francis-King P"
-52821,Achillea millefolium complex,1,Reviewers,none,assessment,"","",listed as Achillea millefolium complex
+1105043,Achillea millefolium complex,1,Reviewers,none,assessment,"","",listed as Achillea millefolium complex
 57048,Acmispon parviflorus,1,Terry Ludwar,signed,gloss,"","","Note: MACF = MacFadden Herbarium, California State University Fullerton"
 56859,Agoseris heterophylla var. heterophylla,1,Reviewers,none,assessment,"","","Note: ALTA-VP = University of Alberta Museums K.I. Beamish Victoria, Mill Hill 1966. A. Ceska Mount Work 1978. H. Roemer Mount Work near summit 1996."
 59088,Agrostis exarata,1,Terry Ludwar,signed,assessment,"","",Note: Agrostis inflata Scribn. synonym = Agrostis exarata. (Holotype)

@@ -124,7 +124,7 @@ added <- entries %>% select(-taxon) %>% inner_join(added_names, by = "entry") %>
 ## The taxonomy of the taxa
 
 working <- read_squished(config$commonWorkingList)
-unlisted <- added %>% filter(own_id == "" & !taxon %in% working$Taxon)
+unlisted <- added %>% filter(own_id == "" & !taxon %in% working$scientificName)
 if (nrow(unlisted)) stop("Neither in the working list nor given an id: ", paste(unlisted$taxon, collapse = ", "))
 # The id is that which the site uses, from the assignments of its taxa to the iNaturalist taxonomy. The working list's can be
 # the id of the species for one of its subspecies, or several ids, so is used only for a species which has one
@@ -135,10 +135,10 @@ assigned <- bind_rows(lapply(c(config$summaryAssigned, config$setAsideAssigned),
   filter(str_detect(id, "^[0-9]+$")) %>% distinct(taxon, .keep_all = TRUE)
 lower_rank <- "\\b(ssp|var|f)\\.\\s+([a-z-]+)"
 records <- bind_rows(identified, missed, added) %>% arrange(entry) %>%
-  mutate(listed_id = working$ID[match(taxon, working$Taxon)],
+  mutate(listed_id = working$taxonID[match(taxon, working$scientificName)],
          id = coalesce(na_if(own_id, ""), assigned$id[match(taxon, assigned$taxon)],
                        ifelse(str_detect(listed_id, "^[0-9]+$") & !str_detect(taxon, lower_rank), listed_id, NA), ""),
-         taxon_family = coalesce(na_if(own_family, ""), working$family[match(taxon, working$Taxon)], taxa$family[match(taxon, taxa$taxon_name)]),
+         taxon_family = coalesce(na_if(own_family, ""), working$family[match(taxon, working$scientificName)], taxa$family[match(taxon, taxa$taxon_name)]),
          taxon_rank = coalesce(taxa$taxon_rank[match(taxon, taxa$taxon_name)], ""))
 
 ## Darwin Core
